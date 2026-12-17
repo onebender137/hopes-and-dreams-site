@@ -129,6 +129,7 @@ class TelegramBot:
             "<b>/cancel_theme</b> - Drop pending theme proposal\n"
             "\n<b>🔍 RESEARCH &amp; INTEL</b>\n"
             "<b>/research [topic]</b> - PubMed search\n"
+            "<b>/learn [topic]</b> - Research + feed KB + add to topic pool\n"
             "<b>/news [topic]</b> - RSS news search\n"
             "<b>/affiliate [keyword]</b> - Amazon affiliate search\n"
             "<b>/check</b> - Monitor FB comments for replies\n"
@@ -957,6 +958,41 @@ class TelegramBot:
             await update.message.reply_text(f"No research found for: {topic}")
 
     @restricted
+    async def learn_cmd(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
+        """Handles the /learn command — research a topic via PubMed/NCBI, feed
+        full text into the KB, and add it to the learned topic pool."""
+        if not context.args:
+            await update.message.reply_text(
+                "Usage: /learn <topic>\n\n"
+                "Researches a topic via PubMed/NCBI, feeds the full text into the "
+                "knowledge base, and adds it to the topic pool so it (and related "
+                "subjects) start flowing into future posts."
+            )
+            return
+        topic = " ".join(context.args)
+        await update.message.reply_text(
+            f"🧠 Learning: {topic}\n"
+            "⏳ Researching via PubMed/NCBI + feeding the knowledge base...\n"
+            "This takes ~30-60s..."
+        )
+        try:
+            import learn_client
+            result = await asyncio.to_thread(learn_client.learn_topic, topic, 4, self.knowledge)
+        except Exception as e:
+            await update.message.reply_text(f"⚠️ /learn failed: {e}")
+            return
+        if not result.get("ok"):
+            await update.message.reply_text(f"⚠️ /learn failed: {result.get('error')}")
+            return
+        await update.message.reply_text(
+            f"✅ Learned: {topic}\n"
+            f"• Studies ingested: {result.get('studies', 0)} ({result.get('full_text', 0)} full-text)\n"
+            f"• New KB chunks: {result.get('chunks', 0)}\n"
+            f"• Added to the topic pool — it (and related subjects) will start flowing into posts.\n"
+            f"ℹ️ The publisher picks up related subjects on its next restart; the topic itself posts via learned-pool priority."
+        )
+
+    @restricted
     async def search_news(self, update: Update, context: ContextTypes.DEFAULT_TYPE):
         """Handles the /news command."""
         topic = " ".join(context.args) if context.args else "supplement"
@@ -1272,6 +1308,7 @@ class TelegramBot:
         application.add_handler(CommandHandler('pulse', self.get_pulse))
         application.add_handler(CommandHandler('check', self.trigger_check))
         application.add_handler(CommandHandler('research', self.search_research))
+        application.add_handler(CommandHandler('learn', self.learn_cmd))
         application.add_handler(CommandHandler('news', self.search_news))
         application.add_handler(CommandHandler('affiliate', self.search_affiliate))
         application.add_handler(CommandHandler('video', self.generate_video))

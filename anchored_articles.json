@@ -8,5 +8,1042 @@
     "tier": "premium",
     "data_bytes": 5078,
     "format": "stripped-text"
+  },
+  "2026-11-07-iv-dmt-kinetics-receptor-modulation-and-metabolic-saturation.html": {
+    "txid": "dd26b1b4cb423166720735395904deed88a293c1069bf4e31758f6040b065dfc",
+    "title": "IV DMT Kinetics: Receptor Modulation and Metabolic Saturation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-07-iv-dmt-kinetics-receptor-modulation-and-metabolic-saturation.html",
+    "anchored_at": "2026-11-07",
+    "content_sha256": "0500d98c5e1080c86d962f635ddae4bff4bd06e4355552c6ef2a899850b0a8d2"
+  },
+  "2026-11-07-kratom-dose-dependent-alkaloid-toxicity-thresholds.html": {
+    "txid": "4d7149c1047fa78d872f7fa32e758d79ac647ad5c9aa6d2d17def826b07e96ba",
+    "title": "Kratom Dose-Dependent Alkaloid Toxicity Thresholds",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-07-kratom-dose-dependent-alkaloid-toxicity-thresholds.html",
+    "anchored_at": "2026-11-07",
+    "content_sha256": "be9c7c9d68cbacf512b47d57b0d9fe0948b2760983c363e3f7c8fff27fb41da6"
+  },
+  "2026-11-08-metabolic-cost-of-context-switching-nootropic-stacks.html": {
+    "txid": "5fc8f5cfb3d40f1d4320018a69fa36b7eb97967f1738e56e6c0f4e8644ab7ca3",
+    "title": "Metabolic Cost of Context Switching: Nootropic Stacks &",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-08-metabolic-cost-of-context-switching-nootropic-stacks.html",
+    "anchored_at": "2026-11-08",
+    "content_sha256": "934709589f6c01acbbbb7a7a9530727b813e98b5e8338c215ccaa4fae8ace5af"
+  },
+  "2026-11-08-l-dopa-precision-preventing-dopamine-dysregulation-via-mao-b-titration.html": {
+    "txid": "9e5b9c3437f4adcb4978b8a78c3d978164955733d980994f708f7341b6c4ac44",
+    "title": "L-DOPA Precision: Preventing Dopamine Dysregulation via MAO-B Titration",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-08-l-dopa-precision-preventing-dopamine-dysregulation-via-mao-b-titration.html",
+    "anchored_at": "2026-11-08",
+    "content_sha256": "6a34193d6e8b72e3a4bbeef0d755334a1565493c1038fef3510946b75b5915f2"
+  },
+  "2026-11-08-mitochondrial-interactosome-dynamics-optimizing-glycolytic-enzyme.html": {
+    "txid": "8ce0d9c84147f3003e69a7811ceaa3fb365b7c402a2b5cfbbb347e852ab15cc3",
+    "title": "Mitochondrial Interactosome Dynamics: Optimizing Glycolytic Enzyme",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-08-mitochondrial-interactosome-dynamics-optimizing-glycolytic-enzyme.html",
+    "anchored_at": "2026-11-08",
+    "content_sha256": "bb1838f5e6642d5a2a7f234b29dcca6eef489227a90c899c8ac33da1f8fd83ae"
+  },
+  "2026-11-09-optimizing-cholinergic-tone-via-alpha-gpc-and-huperzine.html": {
+    "txid": "04f65a22fc2577d27b3014202564f29a07957311fe574af1b353946db0bc1def",
+    "title": "Optimizing Cholinergic Tone via Alpha GPC and Huperzine",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-09-optimizing-cholinergic-tone-via-alpha-gpc-and-huperzine.html",
+    "anchored_at": "2026-11-09",
+    "content_sha256": "cf162050f426a07e2eed7101ccbe2d944ecfa15bbcc94441fbde68b477d56042"
+  },
+  "2026-11-09-epigenetic-methylation-reversal-the-thirty-day-aging-backwards-protocol.html": {
+    "txid": "c5e4166221e6ea7a5d4a153b952fd55ea2b9a6466c5601389b4f97fda1758290",
+    "title": "Epigenetic Methylation Reversal: The Thirty-Day Aging Backwards Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-09-epigenetic-methylation-reversal-the-thirty-day-aging-backwards-protocol.html",
+    "anchored_at": "2026-11-09",
+    "content_sha256": "6d97a6ad3a52808ee088db69396dfabbbdd524c79b7947da38864cb72e4d2e2a"
+  },
+  "2026-11-09-nanofat-injection-superficial-layer-regeneration-and-senescence.html": {
+    "txid": "46b175b9816dfd8be292f1d488a41407a00ff7dd0446750273ab35599d8ba765",
+    "title": "Nanofat Injection: Superficial Layer Regeneration and Senescence",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-09-nanofat-injection-superficial-layer-regeneration-and-senescence.html",
+    "anchored_at": "2026-11-09",
+    "content_sha256": "f5b464ca9634aa88c8c1e1a828864ce69cbb882b7982c0c52dac401dffb683f2"
+  },
+  "2026-11-10-neurobiological-optimization-of-motor-precision-via-nicotinic.html": {
+    "txid": "0f6e31cc1d9c730f37889b46842acef72bbcc43988b7313330c873a07402242e",
+    "title": "Neurobiological Optimization of Motor Precision via Nicotinic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-10-neurobiological-optimization-of-motor-precision-via-nicotinic.html",
+    "anchored_at": "2026-11-10",
+    "content_sha256": "d67d77592cf87166362e16ae311a99613779104337365ec34768bf1e337c5e69"
+  },
+  "2026-11-10-modulating-cellular-energy-and-receptor-kinetics-in-neurological.html": {
+    "txid": "9dfd7e4c75ce6b2df4824450c3bdc17933d71746919de564ea63d650cdee2c2f",
+    "title": "Modulating Cellular Energy and Receptor Kinetics in Neurological",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-10-modulating-cellular-energy-and-receptor-kinetics-in-neurological.html",
+    "anchored_at": "2026-11-10",
+    "content_sha256": "cf04833a31b20669db0aa0a0fb6c9666ca77edd81e1157d7c4391c73953a00cb"
+  },
+  "2026-11-10-l-dopa-synergy-optimizing-dopaminergic-motor-control-and-receptor.html": {
+    "txid": "899d31f1f3acccf9d1eaa9d273e1ec6c92b0f6faff2d3d0cf48cd2e5f8482fb9",
+    "title": "L-DOPA Synergy: Optimizing Dopaminergic Motor Control and Receptor",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-10-l-dopa-synergy-optimizing-dopaminergic-motor-control-and-receptor.html",
+    "anchored_at": "2026-11-10",
+    "content_sha256": "1e347cb9062809ba0f3a73a2bb03f2221ff9255e0a3d4862f7f6fb469cc30138"
+  },
+  "2026-11-11-modulating-gi-transit-and-serotonin-the-pharmacology-of.html": {
+    "txid": "b9911beb0f9508466a80db198f126dc62e5dd0bf14706ef59c90a2a8575eaa23",
+    "title": "Modulating GI Transit and Serotonin: The Pharmacology of",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-11-modulating-gi-transit-and-serotonin-the-pharmacology-of.html",
+    "anchored_at": "2026-11-11",
+    "content_sha256": "b969f52723ccef71a6a8ef0e5aa11e67a024e03301a124c83b18b03d287b42ee"
+  },
+  "2026-11-11-circadian-body-temperature-drop-kinetics-optimizing-sleep-architecture.html": {
+    "txid": "300e85fe261cc7163b19b086cb0a30eacfbe14baa40da48f46f6990964f4e854",
+    "title": "Circadian Body Temperature Drop Kinetics: Optimizing Sleep Architecture",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-11-circadian-body-temperature-drop-kinetics-optimizing-sleep-architecture.html",
+    "anchored_at": "2026-11-11",
+    "content_sha256": "0a5aa077989ade909cec246ef5d50d4343da73dc43157561b50a5fbbb6064f79"
+  },
+  "2026-11-11-bioregulator-peptide-annual-capsule-course-protocol.html": {
+    "txid": "72934898430f631f66511aeeed2a61627de42663360cf72831374a9514ca444e",
+    "title": "Bioregulator Peptide Annual Capsule Course Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-11-bioregulator-peptide-annual-capsule-course-protocol.html",
+    "anchored_at": "2026-11-11",
+    "content_sha256": "176159a6a6d62839eec272d24d90b06aed2d903151181361a6770cac342e02a9"
+  },
+  "2026-11-12-iv-dmt-onset-kinetics-optimizing-plasma-peaks-and.html": {
+    "txid": "e2b23cdd083bdfb7b1245c09c7d3b50a9c5b1c3498f6aa15c2947e9d3c564744",
+    "title": "IV DMT Onset Kinetics: Optimizing Plasma Peaks and",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-12-iv-dmt-onset-kinetics-optimizing-plasma-peaks-and.html",
+    "anchored_at": "2026-11-12",
+    "content_sha256": "e077701fd639ef82a9504703511f7be25f3ccd5870efbf5244181a29200d2148"
+  },
+  "2026-11-12-mitochondrial-glycolytic-enzyme-modulation-and-cytoskeletal-integration.html": {
+    "txid": "90747bffcefe7e0dfc837cd5e1f158eb9884fd92f0434387863e7d46505b8787",
+    "title": "Mitochondrial Glycolytic Enzyme Modulation and Cytoskeletal Integration",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-12-mitochondrial-glycolytic-enzyme-modulation-and-cytoskeletal-integration.html",
+    "anchored_at": "2026-11-12",
+    "content_sha256": "ef32c48be7e52e411d9581019878f501be6b6df93a2c4cccc001604cb51c0ef9"
+  },
+  "2026-11-13-hypothalamic-thermogenesis-sympathetic-modulation-circadian.html": {
+    "txid": "afd6b2e1c9a9817b352d68240ca6733b10898927d7ef552a93fffc23c18d6e51",
+    "title": "Hypothalamic Thermogenesis: Sympathetic Modulation & Circadian",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-13-hypothalamic-thermogenesis-sympathetic-modulation-circadian.html",
+    "anchored_at": "2026-11-13",
+    "content_sha256": "9323b1a2c8e2ea8988385b924c1e93b911c704d124c2af6ee9c4ed96ae622ab0"
+  },
+  "2026-11-13-polysaccharide-modulation-the-biotechnological-profile-of-trametes.html": {
+    "txid": "0900069402a803dd91ea2e1bfdfbd4cf383204539e1742fa804d98e90a8c15f2",
+    "title": "Polysaccharide Modulation: The Biotechnological Profile of Trametes",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-13-polysaccharide-modulation-the-biotechnological-profile-of-trametes.html",
+    "anchored_at": "2026-11-13",
+    "content_sha256": "e6982051009035497c3990bdc35a4d01b79a5a7e23f3e69f7e2d029d5dfe5248"
+  },
+  "2026-11-13-kava-gaba-a-receptor-positive-allosteric-modulation-and-sleep.html": {
+    "txid": "2f2b4e186ae00a8c0f4318f012e14552562d63b797c1d1ecaabff32edf0bf20f",
+    "title": "Kava-GABA-A Receptor Positive Allosteric Modulation and Sleep",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-13-kava-gaba-a-receptor-positive-allosteric-modulation-and-sleep.html",
+    "anchored_at": "2026-11-13",
+    "content_sha256": "74aa40f0b1b524998df9978349715fc2f43de3e68ce1329231470498ecfd6dd1"
+  },
+  "2026-11-14-kratom-alkaloid-dose-response-thresholds-from-partial-agonism-to.html": {
+    "txid": "bd6627a01a5b6cb6d3190a51d4a943c55545c2df396bad7127890e3916e5c344",
+    "title": "Kratom Alkaloid Dose-Response Thresholds: From Partial Agonism to",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-14-kratom-alkaloid-dose-response-thresholds-from-partial-agonism-to.html",
+    "anchored_at": "2026-11-14",
+    "content_sha256": "cf776b976d3e705214a6b0b349fda720d4644d3d4ec81d25231ec3d2462e1da0"
+  },
+  "2026-11-14-reclassifying-aging-the-hyman-digital-longevity-framework.html": {
+    "txid": "958c8c246101a35304fe27c1414c3cf44b38acd08123875c96a38bb118f1df96",
+    "title": "Reclassifying Aging: The Hyman Digital Longevity Framework",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-14-reclassifying-aging-the-hyman-digital-longevity-framework.html",
+    "anchored_at": "2026-11-14",
+    "content_sha256": "9dfaa6f45cf5b1f006d6ac67deb826b4eb0651703a84028b6d2ad7213373f680"
+  },
+  "2026-11-14-coenzyme-q-electron-transport-bioenergetics.html": {
+    "txid": "24b4533d91b8419766a1691175c4247936fda8de9fba2cae4543a0faff75b6a4",
+    "title": "Coenzyme Q Electron Transport Bioenergetics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-14-coenzyme-q-electron-transport-bioenergetics.html",
+    "anchored_at": "2026-11-14",
+    "content_sha256": "1d784cdf576f02564b7e9293d5f1f22e103a57297d52f2ada9f5c2e132c4fc25"
+  },
+  "2026-11-15-optimizing-neurotransmitter-synthesis-via-l-tyrosine-and-nalt.html": {
+    "txid": "0eb2fb0e5f4c42ed1f3c102ec288d4741c221cd18b44dcf7d0aaff8577a48237",
+    "title": "Optimizing Neurotransmitter Synthesis via L-Tyrosine and NALT",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-15-optimizing-neurotransmitter-synthesis-via-l-tyrosine-and-nalt.html",
+    "anchored_at": "2026-11-15",
+    "content_sha256": "dc6eca5aab3bb87ceab99bb81afc1baefa3678d6429f1bec9b3efbe6f33d8735"
+  },
+  "2026-11-15-nicotine-toxicity-thresholds-optimizing-dose-velocity-for.html": {
+    "txid": "4b3daa87208ef7fe135984fb706baa441b8c9c3213e17325949214335fbb83b7",
+    "title": "Nicotine Toxicity Thresholds: Optimizing Dose Velocity for",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-15-nicotine-toxicity-thresholds-optimizing-dose-velocity-for.html",
+    "anchored_at": "2026-11-15",
+    "content_sha256": "03811c0688aaf364a51d95746f699d1a5a7039af0aa83f58079b437d2b55b00c"
+  },
+  "2026-11-15-optimizing-neuromuscular-tone-via-alkaloid-specific-receptor-modulation.html": {
+    "txid": "e86d2af7004119d4dc5aee199e5d442effb2d98602aca31526d1e0c8de7181cb",
+    "title": "Optimizing Neuromuscular Tone via Alkaloid-Specific Receptor Modulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-15-optimizing-neuromuscular-tone-via-alkaloid-specific-receptor-modulation.html",
+    "anchored_at": "2026-11-15",
+    "content_sha256": "13ef4b23d99b0a877d033ed1f1f30b827766203d2bee7d7d05a0dc46fd95eb9b"
+  },
+  "2026-11-16-trametes-versicolor-polysaccharide-driven-immunomodulation-for.html": {
+    "txid": "51aa5615ff10f7aaf46dcc9583db6e93f6d685dff8864858fc07ba3ef7d2dcfc",
+    "title": "Trametes Versicolor: Polysaccharide-Driven Immunomodulation for",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-16-trametes-versicolor-polysaccharide-driven-immunomodulation-for.html",
+    "anchored_at": "2026-11-16",
+    "content_sha256": "35b13784631ee26f4ad81ebecd8ec63394a5c2527e013da4b1e34cb9b4481ebc"
+  },
+  "2026-11-16-nanofat-graft-platelet-stem-cell-regeneration-paracrine-signaling.html": {
+    "txid": "b99c007fc59d9bd4316b8d8488ddf1b9101d7faeeaafd7cd264bbff1839615cc",
+    "title": "Nanofat Graft Platelet Stem Cell Regeneration: Paracrine Signaling",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-16-nanofat-graft-platelet-stem-cell-regeneration-paracrine-signaling.html",
+    "anchored_at": "2026-11-16",
+    "content_sha256": "029ea59de72bcf24e41e11609f491229cf69a630bf5e1ac3022a196a3077a52c"
+  },
+  "2026-11-16-iv-dmt-kinetic-profiles-decoupling-plasma-saturation-from.html": {
+    "txid": "b4500e8117cbaedeb582b964c20511132a9e047758a36b98c6cc2c9713f66b44",
+    "title": "IV DMT Kinetic Profiles: Decoupling Plasma Saturation from",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-16-iv-dmt-kinetic-profiles-decoupling-plasma-saturation-from.html",
+    "anchored_at": "2026-11-16",
+    "content_sha256": "9e22f3a9676ccd502cbd0229f95030d19bd8b5de6128682498c675342768a1ea"
+  },
+  "2026-11-17-endogenous-modulation-the-pharmacological-architecture-of-nootropic.html": {
+    "txid": "d3e1ae7bd67aff1aa4ccaa0df6d4e66cec9ac04d8af7870860210e3456419c52",
+    "title": "Endogenous Modulation: The Pharmacological Architecture of Nootropic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-17-endogenous-modulation-the-pharmacological-architecture-of-nootropic.html",
+    "anchored_at": "2026-11-17",
+    "content_sha256": "c7a726ade6b3808727a9a16e0e17c515c28a20fefb39b86f2bf14eb9f47e0696"
+  },
+  "2026-11-17-d1-receptor-dynamics-mastering-the-inverted-u-curve-for.html": {
+    "txid": "36dde018bdfc00ba7d25a7ad138f2ddf301e9f9af16ff6ea241d4d7b43a72100",
+    "title": "D1 Receptor Dynamics: Mastering the Inverted-U Curve for",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-17-d1-receptor-dynamics-mastering-the-inverted-u-curve-for.html",
+    "anchored_at": "2026-11-17",
+    "content_sha256": "153100cb277a7e00a01e29baf8743f9cbfa20cfe1996d2fefa4d41f063436dfc"
+  },
+  "2026-11-17-non-smoking-nicotine-pharmacokinetic-optimization-for-nootropic.html": {
+    "txid": "b335347dddd73987bc1894207f890996c2e447e5c32175d8d975d9ea2f8ca396",
+    "title": "Non-Smoking Nicotine: Pharmacokinetic Optimization for Nootropic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-17-non-smoking-nicotine-pharmacokinetic-optimization-for-nootropic.html",
+    "anchored_at": "2026-11-17",
+    "content_sha256": "643a9d5377b2a35860b31278f36d5c051c5f23ec5578a6b23a2bc22d73a5d55f"
+  },
+  "2026-11-18-coenzyme-q-electron-transport-coupling-mechanisms-and-membrane.html": {
+    "txid": "b07fe291568068916b3a56727d07dd0566b16f876330772ff672cdb233d48591",
+    "title": "Coenzyme Q Electron Transport Coupling: Mechanisms and Membrane",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-18-coenzyme-q-electron-transport-coupling-mechanisms-and-membrane.html",
+    "anchored_at": "2026-11-18",
+    "content_sha256": "7720baf881b35c54f8137be72885b32556000e1122cf62b34686e801c752500c"
+  },
+  "2026-11-18-nanofat-platelet-stem-cell-regenerative-grafting-paracrine-signaling.html": {
+    "txid": "bf60ea1becfae8763eb47ac6efb2f8b6fe349b66f9e388e607d4ec80b5ea9371",
+    "title": "Nanofat Platelet Stem Cell Regenerative Grafting: Paracrine Signaling",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-18-nanofat-platelet-stem-cell-regenerative-grafting-paracrine-signaling.html",
+    "anchored_at": "2026-11-18",
+    "content_sha256": "64b9a765ddf1dfbe22fa4771836b1d14ed5166d9c72faa3d3d688f4cdcee6382"
+  },
+  "2026-11-18-modulating-neural-pathways-for-sustained-cognitive-clarity.html": {
+    "txid": "bf73da2c25e1675f60e1953d09f33eb2231c6de79370d783c824fb984ceb80f5",
+    "title": "Modulating Neural Pathways for Sustained Cognitive Clarity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-18-modulating-neural-pathways-for-sustained-cognitive-clarity.html",
+    "anchored_at": "2026-11-18",
+    "content_sha256": "a376369e782b5d58d010172110f7308aabc456e464f84c11b55270e6f5ad9dfb"
+  },
+  "2026-11-19-cervical-sympathetic-dampening-optimizing-hrv-and-adrenal-dynamics.html": {
+    "txid": "223a92a597cffc7b2bf6849a171da7894f01646394013f328759f032aa489b30",
+    "title": "Cervical Sympathetic Dampening: Optimizing HRV and Adrenal Dynamics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-19-cervical-sympathetic-dampening-optimizing-hrv-and-adrenal-dynamics.html",
+    "anchored_at": "2026-11-19",
+    "content_sha256": "f9ccedd4212e8234335d941b971822a37f4903be45e7c0065cb71f2869b0aec6"
+  },
+  "2026-11-19-modulating-antigenotoxic-pathways-via-medicinal-mushroom-polysaccharides.html": {
+    "txid": "2b3b2e96d28c5ab6489dd151f125656781810dbe556866a53f18e81443e0e11c",
+    "title": "Modulating Antigenotoxic Pathways via Medicinal Mushroom Polysaccharides",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-19-modulating-antigenotoxic-pathways-via-medicinal-mushroom-polysaccharides.html",
+    "anchored_at": "2026-11-19",
+    "content_sha256": "e87d20c2ba57ba825cf9f05cd7ea1a5e512d89aae951c72d89e7fac9eb676a2e"
+  },
+  "2026-11-20-optimizing-pulsatile-ghrh-signaling-for-metabolic-efficiency-and.html": {
+    "txid": "4e1f3f49a72931a1769f3a3260484f412e145d80c17dd686cbb43e1e8d81d4fc",
+    "title": "Optimizing Pulsatile GHRH Signaling for Metabolic Efficiency and",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-optimizing-pulsatile-ghrh-signaling-for-metabolic-efficiency-and.html",
+    "anchored_at": "2026-11-20",
+    "content_sha256": "fd305a6291ed945caebe3843cbea9824d73542a18eaee5246d7660bb5edc1ac3"
+  },
+  "2026-11-20-mitochondrial-efficiency-and-the-seven-pillars-of-aging.html": {
+    "txid": "32441cb280d465d81823d27d9ed994ab533c38b4521af7bfa257098a97fcde14",
+    "title": "Mitochondrial Efficiency and the Seven Pillars of Aging",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-mitochondrial-efficiency-and-the-seven-pillars-of-aging.html",
+    "anchored_at": "2026-11-20",
+    "content_sha256": "700c4660e690f42f06c52298ae45d9999bb379a7361149f4ed35c403f692ddc6"
+  },
+  "2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html": {
+    "txid": "ff519e0626f47909f4680e9b7f7f88f425fef0f0a9d29ab91a124c41b8adfa83",
+    "title": "Asprey Mitochondrial Dynamics: Reversing SAMD via Biochemical",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html",
+    "anchored_at": "2026-11-20",
+    "content_sha256": "8d19609e017af68a288e5d2e004196e6b9a2464461a793dbdcb4cebd36bc73f7"
+  },
+  "2026-11-21-ligand-purity-and-pharmacokinetic-optimization-in-low-dose-oral.html": {
+    "txid": "a741487f06ff06f9716f66b830c3baaecaa080194133d3d5a11c20abf0728b92",
+    "title": "Ligand Purity and Pharmacokinetic Optimization in Low-Dose Oral",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-21-ligand-purity-and-pharmacokinetic-optimization-in-low-dose-oral.html",
+    "anchored_at": "2026-11-21",
+    "content_sha256": "494f511f424735cedbfe59e1e331f78bc12e770b78d206a05f7189c2215ca523"
+  },
+  "2026-11-21-tyrosine-to-dopa-engineering-homeostatic-dopamine-synthesis.html": {
+    "txid": "ed6c25cbab16a6b9ec6cf87befe4aeaad3671ef21e371dc536450dcc5905197c",
+    "title": "Tyrosine-to-DOPA: Engineering Homeostatic Dopamine Synthesis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-21-tyrosine-to-dopa-engineering-homeostatic-dopamine-synthesis.html",
+    "anchored_at": "2026-11-21",
+    "content_sha256": "0eec102670907f24b78d74575f7fcdb54b340c6ec65f57ac8f016f4b7eddb7b3"
+  },
+  "2026-11-22-epigenetic-trajectory-analysis-precision-longevity-frameworks.html": {
+    "txid": "48c524998eae105e59bfbf3968a2243a1629f8fdc2dab9d39ac168d67688f36d",
+    "title": "Epigenetic Trajectory Analysis: Precision Longevity Frameworks",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-22-epigenetic-trajectory-analysis-precision-longevity-frameworks.html",
+    "anchored_at": "2026-11-22",
+    "content_sha256": "c9d1e18a361b69b3fc4af201b8e589099cd7c10f2fe2a24e74dbfc6f5208075a"
+  },
+  "2026-11-22-molecular-isolation-of-medicinal-mushroom-bioactives-for-targeted.html": {
+    "txid": "71b4af03cedcfb4512c74f4b69dbe05a64d3c461acd9b81de7319b10a346a6a3",
+    "title": "Molecular Isolation of Medicinal Mushroom Bioactives for Targeted",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-22-molecular-isolation-of-medicinal-mushroom-bioactives-for-targeted.html",
+    "anchored_at": "2026-11-22",
+    "content_sha256": "474eecea6a22a7da0cff964b182ea8d0d6aaa5390d29901fb1bdcfcbeca1dfae"
+  },
+  "2026-11-22-optimizing-cerebral-perfusion-and-neuroplasticity-for-silicon-valley.html": {
+    "txid": "d1e7d0b7184527aff59dcebd536720abcc4cdafaae036b0138204439e409e6ce",
+    "title": "Optimizing Cerebral Perfusion and Neuroplasticity for Silicon Valley",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-22-optimizing-cerebral-perfusion-and-neuroplasticity-for-silicon-valley.html",
+    "anchored_at": "2026-11-22",
+    "content_sha256": "567b0cea521e6389c54b05cd5a78f54873b6c672be41315b8649c63da8fdddc7"
+  },
+  "2026-11-23-agmatine-sulfate-neuromodulatory-synergy-and-mitochondrial.html": {
+    "txid": "8b8cbdcf90abd937f2c766b68f9051f730cfadfa4eb07652d7d1d9ff968c3443",
+    "title": "Agmatine Sulfate: Neuromodulatory Synergy and Mitochondrial",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-23-agmatine-sulfate-neuromodulatory-synergy-and-mitochondrial.html",
+    "anchored_at": "2026-11-23",
+    "content_sha256": "fed96537e9e9f6be113e4df9e2fa5297b9f57c2518e4babd28a4adac1814693e"
+  },
+  "2026-11-23-nanofat-stem-cell-regeneration-paracrine-signaling-and-senescence.html": {
+    "txid": "d0aad566b00cd6ab7533a0e8e3096f763143423e0c75bb4e427a7ceb41d5a11d",
+    "title": "Nanofat Stem Cell Regeneration: Paracrine Signaling and Senescence",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-23-nanofat-stem-cell-regeneration-paracrine-signaling-and-senescence.html",
+    "anchored_at": "2026-11-23",
+    "content_sha256": "bc43eeeee68ac4f8e19b389b1547a5fd5bdd3c7b74c36adc725de17165f03ca5"
+  },
+  "2026-11-24-finger-tap-motor-precision-metrics-and-neuromuscular-integrity.html": {
+    "txid": "3a8d17eea6476a7a2581aa91549a6ef571e15aa09c8d78031e488ef990e72dee",
+    "title": "Finger Tap Motor Precision Metrics and Neuromuscular Integrity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-24-finger-tap-motor-precision-metrics-and-neuromuscular-integrity.html",
+    "anchored_at": "2026-11-24",
+    "content_sha256": "7357703d7bda10c13b3cb3dace095c8844df1fabec39b5feb02fd39927c0c9a8"
+  },
+  "2026-11-24-astaxanthin-mitochondrial-efficiency-and-substrate-shifting-in-athletes.html": {
+    "txid": "17aa325e82a5c15cdd01027e53c36324f930eb837e6e1df5b9c785260166e97c",
+    "title": "Astaxanthin Mitochondrial Efficiency and Substrate Shifting in Athletes",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-24-astaxanthin-mitochondrial-efficiency-and-substrate-shifting-in-athletes.html",
+    "anchored_at": "2026-11-24",
+    "content_sha256": "9dd27d3ded744e2514aa4d8b007ec893f1098932008a7938c1009c5567f57905"
+  },
+  "2026-11-24-optimizing-dmt-intravenous-pharmacokinetics-bolus-dynamics-and.html": {
+    "txid": "a410f05a46bc397085680c34992ab523264e325199699eb674f63f161d1c4491",
+    "title": "Optimizing DMT Intravenous Pharmacokinetics: Bolus Dynamics and",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-24-optimizing-dmt-intravenous-pharmacokinetics-bolus-dynamics-and.html",
+    "anchored_at": "2026-11-24",
+    "content_sha256": "d07d4664b21a319aac91f116597bd4bfcb4bcb87bbd43016666679c691eda95d"
+  },
+  "2026-11-25-inonotus-obliquus-precision-isolation-of-anticancer-triterpenes.html": {
+    "txid": "8c0ba2aa00a34b81dbb8560360f2499dd7e6a86a4bdf9b7ffd0c30e84ae5ae1d",
+    "title": "Inonotus Obliquus: Precision Isolation of Anticancer Triterpenes",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-25-inonotus-obliquus-precision-isolation-of-anticancer-triterpenes.html",
+    "anchored_at": "2026-11-25",
+    "content_sha256": "7640660a226871567ea7a4be82fb378051fe1a1ce04048887d623f0c4ee84d01"
+  },
+  "2026-11-25-nootropics-neurological-disease-repair-mechanisms.html": {
+    "txid": "cdae4f32ffafc24600ac8495bb5d127a04dec6b3bf75b4077b874b3612f4ba3b",
+    "title": "Nootropics Neurological Disease Repair Mechanisms",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-25-nootropics-neurological-disease-repair-mechanisms.html",
+    "anchored_at": "2026-11-25",
+    "content_sha256": "61b92a3c3d4186cc867c7c0857a891085a22add8deb6cf59e211ab6d1dc264cb"
+  },
+  "2026-11-26-agmatine-sulfate-multifaceted-neuroprotection-and-synaptic-plasticity.html": {
+    "txid": "49b02e5f190d819a99dc063936b0936b73703707013ac98400969290c057f230",
+    "title": "Agmatine Sulfate: Multifaceted Neuroprotection and Synaptic Plasticity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-26-agmatine-sulfate-multifaceted-neuroprotection-and-synaptic-plasticity.html",
+    "anchored_at": "2026-11-26",
+    "content_sha256": "3cc398f114026607ccb554435dcdddca52759ef41da423bc8dded273aedae2b8"
+  },
+  "2026-11-27-dopamine-dysregulation-syndrome-balancing-the-inverted-u-curve.html": {
+    "txid": "c7e7b1fb7f98be589202bf0cb889d75d1db9df0e5fd14e768ecebf55439bfc3e",
+    "title": "Dopamine Dysregulation Syndrome: Balancing The Inverted-U Curve",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-27-dopamine-dysregulation-syndrome-balancing-the-inverted-u-curve.html",
+    "anchored_at": "2026-11-27",
+    "content_sha256": "e33a04f0730002448781352cf0f3714bf4e3f2a328298a46ea1ead63b25a19dd"
+  },
+  "2026-11-27-optimizing-bioregulator-peptide-annual-capsule-dosage-cyomaxes-vs.html": {
+    "txid": "4c728c79f9e5a69a9e8535b42fced31be473a4c469be449b94669a8a98ee1a49",
+    "title": "Optimizing Bioregulator Peptide Annual Capsule Dosage: Cyomaxes vs",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-27-optimizing-bioregulator-peptide-annual-capsule-dosage-cyomaxes-vs.html",
+    "anchored_at": "2026-11-27",
+    "content_sha256": "709e288f4069af99313913242b0af258e489af7c406fe8f177e376cd5c866734"
+  },
+  "2026-11-28-coenzyme-q-homolog-dynamics-in-occipital-cortex-aging.html": {
+    "txid": "83288a79d6847b9eb9b63fb34e6030751d332521b60bc3ab4bf02833e4daf121",
+    "title": "Coenzyme Q Homolog Dynamics in Occipital Cortex Aging",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-28-coenzyme-q-homolog-dynamics-in-occipital-cortex-aging.html",
+    "anchored_at": "2026-11-28",
+    "content_sha256": "f3785c2f994aa12d43c01f2a9992f87edd32d329cfeb2a5d71bfc8a41ddd0d4f"
+  },
+  "2026-11-28-the-hyman-digital-longevity-roadmap-modulating-hallmarks-of.html": {
+    "txid": "6da7727373a1fb970225ce074d3f4085285f063258163b2a09df85638b9a9a2f",
+    "title": "The Hyman Digital Longevity Roadmap: Modulating Hallmarks of",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-28-the-hyman-digital-longevity-roadmap-modulating-hallmarks-of.html",
+    "anchored_at": "2026-11-28",
+    "content_sha256": "d97cb5348644c0f724b4a430d7d8d81db15f707787d0126857d6d25b6e6c2734"
+  },
+  "2026-11-29-trametes-versicolor-polysaccharide-chemo-prevention-immunomodulatory.html": {
+    "txid": "6239fd7c7d24143d824b81916c73f33d936dca6620a0acac521a29cac4d5b2f6",
+    "title": "Trametes Versicolor Polysaccharide Chemo-Prevention: Immunomodulatory",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-29-trametes-versicolor-polysaccharide-chemo-prevention-immunomodulatory.html",
+    "anchored_at": "2026-11-29",
+    "content_sha256": "672877ee7d386a3e4e53f3b2a9f92ca32e94ea5e9ba7edd8bcccb3b6e5209f4d"
+  },
+  "2026-11-29-n-acetylcysteine-modulating-glutamatergic-tone-and-redox-homeostasis.html": {
+    "txid": "77a28abd49d26304ebd3567b970857e95e506f65bf0fda324abdc4541d5b7ac0",
+    "title": "N-acetylcysteine: Modulating Glutamatergic Tone and Redox Homeostasis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-29-n-acetylcysteine-modulating-glutamatergic-tone-and-redox-homeostasis.html",
+    "anchored_at": "2026-11-29",
+    "content_sha256": "ace9fc227a6824c044eaae98d4a2a0328ab07244a472db0f4f00dda587347d32"
+  },
+  "2026-11-30-agmatine-sulfate-multimodal-neuromodulation-neuroprotective-synergy.html": {
+    "txid": "668e8c46e47a72425f9676036662f9f474d5e038e26b932ba39e0f974b840e1e",
+    "title": "Agmatine Sulfate: Multimodal Neuromodulation & Neuroprotective Synergy",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-30-agmatine-sulfate-multimodal-neuromodulation-neuroprotective-synergy.html",
+    "anchored_at": "2026-11-30",
+    "content_sha256": "03f09ee569f4e4fccf9caff04ef7931ed810313c123d27df1879949d566eb8d0"
+  },
+  "2026-11-30-optimizing-endogenous-growth-hormone-pulsatility-via-ghrh-mimetics.html": {
+    "txid": "309de2a3c728a25a8437cd8cc7f5792079304ddaf1c6f4cd3f1375142c46dbe2",
+    "title": "Optimizing Endogenous Growth Hormone Pulsatility via GHRH Mimetics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-30-optimizing-endogenous-growth-hormone-pulsatility-via-ghrh-mimetics.html",
+    "anchored_at": "2026-11-30",
+    "content_sha256": "91b7e3beab1e63f08b527f8d9889dd6a7b4b6c1c58b185d96bc705f0f3164e1d"
+  },
+  "2026-11-30-coenzyme-q-electron-transport-biophysics-and-bioenergetic-optimization.html": {
+    "txid": "3cda084caed640ca4b5639b9802b22e4141ce1f701a7de103c5e24309ce979e4",
+    "title": "Coenzyme Q Electron Transport: Biophysics and Bioenergetic Optimization",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-30-coenzyme-q-electron-transport-biophysics-and-bioenergetic-optimization.html",
+    "anchored_at": "2026-11-30",
+    "content_sha256": "3c0aba46385345eef0dbe6083004685a6f8b95d70a7697369f1616604f10db08"
+  },
+  "2026-12-01-dopamine-receptor-variance-and-sensation-seeking-phenotypes.html": {
+    "txid": "1f2e787c40730c2fefbb3de1933c54f00ec0083f628848731ec60d67df7e9d73",
+    "title": "Dopamine Receptor Variance and Sensation-Seeking Phenotypes",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-01-dopamine-receptor-variance-and-sensation-seeking-phenotypes.html",
+    "anchored_at": "2026-12-01",
+    "content_sha256": "67e938d221f91c9d16acae15514d6a8daac0a9170eb4b87bd8ce7462db7b4bb0"
+  },
+  "2026-12-01-kratom-s-mu-agonist-pathway-dose-dependent-appetite-suppression-and.html": {
+    "txid": "12ae94b054515619fc23d352209d7a17bb68d08a8d0e81b3ca5ae97a99e3ff00",
+    "title": "Kratom\u2019s Mu-Agonist Pathway: Dose-Dependent Appetite Suppression and",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-01-kratom-s-mu-agonist-pathway-dose-dependent-appetite-suppression-and.html",
+    "anchored_at": "2026-12-01",
+    "content_sha256": "da75c988736308fd07aa83a489111801e0adcd6d48ae5b3c7929d68918d91af5"
+  },
+  "2026-12-01-optimizing-glutaminergic-signaling-and-receptor-kinetics-in-nootropic.html": {
+    "txid": "5b40431a8e724f8fcff1d283a6a5a6b2c52fc6529238e00398c899e824f4d804",
+    "title": "Optimizing Glutaminergic Signaling and Receptor Kinetics in Nootropic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-01-optimizing-glutaminergic-signaling-and-receptor-kinetics-in-nootropic.html",
+    "anchored_at": "2026-12-01",
+    "content_sha256": "a5d428cad8bddb0919427bb56a879535773bf1c22ab8c7287d70a025c488435c"
+  },
+  "2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html": {
+    "txid": "93c03c27122bcef50cf39e0d776e9477678910ee1996b98bfc97c63edbcf4878",
+    "title": "Lingzi Mushroom Anticancer Complementary Therapy: Beta-Glucan",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html",
+    "anchored_at": "2026-12-02",
+    "content_sha256": "2eed2961926dcd839eede8d3f7126520a9818899f5d3e1de65bf11784d481eed"
+  },
+  "2026-12-02-nutmeg-natural-sugar-oneirogenic-timing-modulating-glycemia-for.html": {
+    "txid": "e0cbbcabb5225f91c367b483e69f08bd9607b59d8661cce31cc37c9770f5c866",
+    "title": "Nutmeg Natural Sugar Oneirogenic Timing: Modulating Glycemia for",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-nutmeg-natural-sugar-oneirogenic-timing-modulating-glycemia-for.html",
+    "anchored_at": "2026-12-02",
+    "content_sha256": "fdc2ea5c650d6d641357fb06f9a1624b4ab9396a5f56924728731ed9e8345c35"
+  },
+  "2026-12-02-estrogen-replacement-and-accelerated-aging-correction.html": {
+    "txid": "0893da88c23344d1c8388f2129eea32df284047190aaa385f0dce8fa25d44163",
+    "title": "Estrogen Replacement and Accelerated Aging Correction",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-estrogen-replacement-and-accelerated-aging-correction.html",
+    "anchored_at": "2026-12-02",
+    "content_sha256": "7f50d26b36ceeb01b2a7361c914bf95f2a559142ecd0cedc14d5a47b3182705a"
+  },
+  "2026-11-01-adenosine-mediated-mitochondrial-optimization-in-ophiocordyceps.html": {
+    "txid": "local-fa70033854235242...",
+    "title": "2026 11 01 Adenosine Mediated Mitochondrial Optimization In Ophiocordyceps",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-01-adenosine-mediated-mitochondrial-optimization-in-ophiocordyceps.html",
+    "anchored_at": "2026-12-17T15:07:29+00:00",
+    "content_sha256": "fa70033854235242f1ca0d28098cc59bd2d75ff35dd83f723f7b8062cdb24881",
+    "tier": "premium"
+  },
+  "2026-11-01-mitragynine-7-hydroxymitragynine-alkaloid-pharmacokinetics-and.html": {
+    "txid": "local-70a9ac9ec021a30d...",
+    "title": "2026 11 01 Mitragynine 7 Hydroxymitragynine Alkaloid Pharmacokinetics And",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-01-mitragynine-7-hydroxymitragynine-alkaloid-pharmacokinetics-and.html",
+    "anchored_at": "2026-12-17T15:08:10+00:00",
+    "content_sha256": "70a9ac9ec021a30d0fd7da1690caf62db339208a7d97a89d232f70b6b5e9218a",
+    "tier": "premium"
+  },
+  "2026-11-01-pineal-dmt-blast-as-post-mortal-resuscitation-mechanism.html": {
+    "txid": "local-bac254b36c0f336a...",
+    "title": "2026 11 01 Pineal Dmt Blast As Post Mortal Resuscitation Mechanism",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-01-pineal-dmt-blast-as-post-mortal-resuscitation-mechanism.html",
+    "anchored_at": "2026-12-17T15:08:50+00:00",
+    "content_sha256": "bac254b36c0f336a1608d279267645ed8d48fdb7e44e73b5d9467102d0899b68",
+    "tier": "premium"
+  },
+  "2026-11-02-agmatine-sulfate-neuromodulatory-mechanisms-and-mitochondrial.html": {
+    "txid": "bsv-5908b8251dd1e422...",
+    "title": "2026 11 02 Agmatine Sulfate Neuromodulatory Mechanisms And Mitochondrial",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-02-agmatine-sulfate-neuromodulatory-mechanisms-and-mitochondrial.html",
+    "anchored_at": "2026-12-17T15:08:52+00:00",
+    "content_sha256": "5908b8251dd1e422f23b8c506fdc484545f423a2a4fb6b65ad69853be0b42b5f",
+    "tier": "premium"
+  },
+  "2026-11-02-mitochondrial-respiration-rate-limiting-steps.html": {
+    "txid": "bsv-5d06056f85bb9088...",
+    "title": "2026 11 02 Mitochondrial Respiration Rate Limiting Steps",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-02-mitochondrial-respiration-rate-limiting-steps.html",
+    "anchored_at": "2026-12-17T15:08:53+00:00",
+    "content_sha256": "5d06056f85bb9088085ccd4fb5c9616394eb9be60d0216f98929d51d9c103b29",
+    "tier": "premium"
+  },
+  "2026-11-02-nac-precision-redox-modulation-and-glutamate-homeostasis.html": {
+    "txid": "bsv-32ef7471309aa8e5...",
+    "title": "2026 11 02 Nac Precision Redox Modulation And Glutamate Homeostasis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-02-nac-precision-redox-modulation-and-glutamate-homeostasis.html",
+    "anchored_at": "2026-12-17T15:08:55+00:00",
+    "content_sha256": "32ef7471309aa8e5d0c32c351262e0d003f9655cf8c7c40dba2f34e0fdb1282d",
+    "tier": "premium"
+  },
+  "2026-11-03-d1-receptor-inverted-u-dynamics-optimizing-prefrontal-efficacy.html": {
+    "txid": "bsv-92e293912b9d1543...",
+    "title": "2026 11 03 D1 Receptor Inverted U Dynamics Optimizing Prefrontal Efficacy",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-03-d1-receptor-inverted-u-dynamics-optimizing-prefrontal-efficacy.html",
+    "anchored_at": "2026-12-17T15:08:56+00:00",
+    "content_sha256": "92e293912b9d1543f968ab7a781b7127f2f28e8d94869633d1f9ba07e1c11234",
+    "tier": "premium"
+  },
+  "2026-11-03-estrogen-replacement-menopause-accelerated-aging-protocol.html": {
+    "txid": "bsv-97e9fc11a39e552a...",
+    "title": "2026 11 03 Estrogen Replacement Menopause Accelerated Aging Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-03-estrogen-replacement-menopause-accelerated-aging-protocol.html",
+    "anchored_at": "2026-12-17T15:08:57+00:00",
+    "content_sha256": "97e9fc11a39e552ae3105c300edaa650dd0db51696b4ff2eb75a6a20da749e09",
+    "tier": "premium"
+  },
+  "2026-11-03-osmotic-modulation-of-the-pituitary-adrenal-axis-the-sodium.html": {
+    "txid": "local-d517a47a8b706c02...",
+    "title": "2026 11 03 Osmotic Modulation Of The Pituitary Adrenal Axis The Sodium",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-03-osmotic-modulation-of-the-pituitary-adrenal-axis-the-sodium.html",
+    "anchored_at": "2026-12-17T15:09:37+00:00",
+    "content_sha256": "d517a47a8b706c02b6c03c7b5414f00262bd7739c305e6ccb5d4ab32793328de",
+    "tier": "premium"
+  },
+  "2026-11-04-ganoderma-lucidum-immunomodulatory-oncology-and-the-gut-brain-axis.html": {
+    "txid": "local-23830a2f152acade...",
+    "title": "2026 11 04 Ganoderma Lucidum Immunomodulatory Oncology And The Gut Brain Axis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-04-ganoderma-lucidum-immunomodulatory-oncology-and-the-gut-brain-axis.html",
+    "anchored_at": "2026-12-17T15:10:15+00:00",
+    "content_sha256": "23830a2f152acade7741ccc071944c4c2af824e73d06c9182c3abe87ce84989f",
+    "tier": "premium"
+  },
+  "2026-11-04-mesolimbic-dopamine-modulation-optimizing-nicotine-s-nootropic-profile.html": {
+    "txid": "local-841bb2d7c73410a5...",
+    "title": "2026 11 04 Mesolimbic Dopamine Modulation Optimizing Nicotine S Nootropic Profile",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-04-mesolimbic-dopamine-modulation-optimizing-nicotine-s-nootropic-profile.html",
+    "anchored_at": "2026-12-17T15:10:55+00:00",
+    "content_sha256": "841bb2d7c73410a5ef9bebf778ca5bc36a6b0411177470c800b898bca5a36fe6",
+    "tier": "premium"
+  },
+  "2026-11-04-nac-disulfide-reducing-peptide-mucolytic-activity.html": {
+    "txid": "local-c0b1bdaaba8b8204...",
+    "title": "2026 11 04 Nac Disulfide Reducing Peptide Mucolytic Activity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-04-nac-disulfide-reducing-peptide-mucolytic-activity.html",
+    "anchored_at": "2026-12-17T15:11:34+00:00",
+    "content_sha256": "c0b1bdaaba8b8204ff1a83770320994328bad6ef27f0dab2118748514dab253b",
+    "tier": "premium"
+  },
+  "2026-11-05-n-acetylcysteine-redox-dynamics-and-glutamatergic-modulation.html": {
+    "txid": "local-79b1c2762377ccb4...",
+    "title": "2026 11 05 N Acetylcysteine Redox Dynamics And Glutamatergic Modulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-05-n-acetylcysteine-redox-dynamics-and-glutamatergic-modulation.html",
+    "anchored_at": "2026-12-17T15:12:13+00:00",
+    "content_sha256": "79b1c2762377ccb44013593d5324b8c048a720449953fd28c7c4af4572f0ab75",
+    "tier": "premium"
+  },
+  "2026-11-06-agmatine-sulfate-nmda-modulation-and-mitochondrial-cytoprotection.html": {
+    "txid": "local-710293c2ea22b31d...",
+    "title": "2026 11 06 Agmatine Sulfate Nmda Modulation And Mitochondrial Cytoprotection",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-06-agmatine-sulfate-nmda-modulation-and-mitochondrial-cytoprotection.html",
+    "anchored_at": "2026-12-17T15:12:52+00:00",
+    "content_sha256": "710293c2ea22b31de7a30db68bd51c6d67cd033475fdb5d58aead1452ad8138e",
+    "tier": "premium"
+  },
+  "2026-11-06-modulating-inflammation-via-fungal-polysaccharide-specificity.html": {
+    "txid": "local-b6b04a379d5e3513...",
+    "title": "2026 11 06 Modulating Inflammation Via Fungal Polysaccharide Specificity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-06-modulating-inflammation-via-fungal-polysaccharide-specificity.html",
+    "anchored_at": "2026-12-17T15:12:53+00:00",
+    "content_sha256": "b6b04a379d5e35133e79f296d84b90a396762ff368f8ab89374dea87ae3a7ccf",
+    "tier": "premium"
+  },
+  "2026-11-07-thermoregulation-and-cortical-arousal-optimizing-sleep-architecture.html": {
+    "txid": "local-924004b624c70630...",
+    "title": "2026 11 07 Thermoregulation And Cortical Arousal Optimizing Sleep Architecture",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-07-thermoregulation-and-cortical-arousal-optimizing-sleep-architecture.html",
+    "anchored_at": "2026-12-17T15:13:31+00:00",
+    "content_sha256": "924004b624c706307d31536f1d2c5f616537bcd2318d14c9354d7c67181111ea",
+    "tier": "premium"
+  },
+  "2026-11-12-pure-nicotine-dose-dependent-mitochondrial-biogenesis-and-cognitive.html": {
+    "txid": "local-970c13ca81152aff...",
+    "title": "2026 11 12 Pure Nicotine Dose Dependent Mitochondrial Biogenesis And Cognitive",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-12-pure-nicotine-dose-dependent-mitochondrial-biogenesis-and-cognitive.html",
+    "anchored_at": "2026-12-17T15:14:10+00:00",
+    "content_sha256": "970c13ca81152affc94e64bc115010f24a4c6742191cf8dc0dd708f2c72978e2",
+    "tier": "premium"
+  },
+  "2026-11-19-dual-alkaloid-mu-opioid-agonist-dynamics-in-mitragyna-speciosa.html": {
+    "txid": "local-1174303bbf0531c9...",
+    "title": "2026 11 19 Dual Alkaloid Mu Opioid Agonist Dynamics In Mitragyna Speciosa",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-19-dual-alkaloid-mu-opioid-agonist-dynamics-in-mitragyna-speciosa.html",
+    "anchored_at": "2026-12-17T15:14:49+00:00",
+    "content_sha256": "1174303bbf0531c9077875fa506d4d44494d3ded69825ca2d8c80f5114f9f9c9",
+    "tier": "premium"
+  },
+  "2026-11-21-optimizing-neural-signal-to-noise-ratios-for-sustained-cognitive-stamina.html": {
+    "txid": "local-e640e29d3e2dfcf9...",
+    "title": "2026 11 21 Optimizing Neural Signal To Noise Ratios For Sustained Cognitive Stamina",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-21-optimizing-neural-signal-to-noise-ratios-for-sustained-cognitive-stamina.html",
+    "anchored_at": "2026-12-17T15:15:28+00:00",
+    "content_sha256": "e640e29d3e2dfcf9e10d5a727d3bacf15d1a1b4965b5b6110dad874f94b42b3d",
+    "tier": "premium"
+  },
+  "2026-11-23-n-acetylcysteine-modulating-glutamate-homeostasis-and-mitochondrial.html": {
+    "txid": "local-0825af25a7c48a91...",
+    "title": "2026 11 23 N Acetylcysteine Modulating Glutamate Homeostasis And Mitochondrial",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-23-n-acetylcysteine-modulating-glutamate-homeostasis-and-mitochondrial.html",
+    "anchored_at": "2026-12-17T15:16:07+00:00",
+    "content_sha256": "0825af25a7c48a91123fb6fbb5805bd35f43bbfccb78cd7e28dc47c911b96785",
+    "tier": "premium"
+  },
+  "2026-11-23-the-benefits-of-thc-edible-and-yoga-stretching.html": {
+    "txid": "local-05658e9e862feeef...",
+    "title": "2026 11 23 The Benefits Of Thc Edible And Yoga Stretching",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-23-the-benefits-of-thc-edible-and-yoga-stretching.html",
+    "anchored_at": "2026-12-17T15:16:47+00:00",
+    "content_sha256": "05658e9e862feeef59d6bedeaedf94d3893ab1cfe615fccd3a64525c221b5a41",
+    "tier": "premium"
+  },
+  "2026-11-25-l-dopa-dosage-dynamics-mitigating-dopamine-dysregulation-syndrome.html": {
+    "txid": "local-3b78d8867f98e9e8...",
+    "title": "2026 11 25 L Dopa Dosage Dynamics Mitigating Dopamine Dysregulation Syndrome",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-25-l-dopa-dosage-dynamics-mitigating-dopamine-dysregulation-syndrome.html",
+    "anchored_at": "2026-12-17T15:17:26+00:00",
+    "content_sha256": "3b78d8867f98e9e8b0d51c8548e59da38883162e19dcb55e36660d848b0e0bf1",
+    "tier": "premium"
+  },
+  "2026-11-26-n-acetylcysteine-dynamic-thiol-modulation-and-glutamate-homeostasis.html": {
+    "txid": "local-1ea0b444d77e1acb...",
+    "title": "2026 11 26 N Acetylcysteine Dynamic Thiol Modulation And Glutamate Homeostasis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-26-n-acetylcysteine-dynamic-thiol-modulation-and-glutamate-homeostasis.html",
+    "anchored_at": "2026-12-17T15:18:05+00:00",
+    "content_sha256": "1ea0b444d77e1acb114c06c8a1a286af52af295117ff5463a5c0b16042a7536c",
+    "tier": "premium"
+  },
+  "2026-11-26-pharmacokinetic-modulation-of-pure-nicotine-sustained-nootropic.html": {
+    "txid": "local-ca99b710050cb377...",
+    "title": "2026 11 26 Pharmacokinetic Modulation Of Pure Nicotine Sustained Nootropic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-26-pharmacokinetic-modulation-of-pure-nicotine-sustained-nootropic.html",
+    "anchored_at": "2026-12-17T15:18:44+00:00",
+    "content_sha256": "ca99b710050cb3779ef74cad9522972b63d376130aa101c8f926dfa10e1ff41a",
+    "tier": "premium"
+  },
+  "2026-11-27-galantamine-protocol-acetylcholinesterase-inhibition-for-episodic.html": {
+    "txid": "local-2b6e0cab8da54f7c...",
+    "title": "2026 11 27 Galantamine Protocol Acetylcholinesterase Inhibition For Episodic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-27-galantamine-protocol-acetylcholinesterase-inhibition-for-episodic.html",
+    "anchored_at": "2026-12-17T15:19:22+00:00",
+    "content_sha256": "2b6e0cab8da54f7c542799945b700f3e06b6ec5419e1dfac5043900f13fc5463",
+    "tier": "premium"
+  },
+  "2026-11-28-cerebral-hemodynamics-and-neuroprotective-pathways-in-nootropic-efficacy.html": {
+    "txid": "local-0d8f18fd777ffc1e...",
+    "title": "2026 11 28 Cerebral Hemodynamics And Neuroprotective Pathways In Nootropic Efficacy",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-28-cerebral-hemodynamics-and-neuroprotective-pathways-in-nootropic-efficacy.html",
+    "anchored_at": "2026-12-17T15:20:02+00:00",
+    "content_sha256": "0d8f18fd777ffc1e2bd93f7f6dd91864a65633988b67a913a059571c744a7ca8",
+    "tier": "premium"
+  },
+  "2026-11-29-neuromodulation-and-circadian-alignment-via-muscimol-enhanced-nutmeg.html": {
+    "txid": "local-3429f1b842fa7929...",
+    "title": "2026 11 29 Neuromodulation And Circadian Alignment Via Muscimol Enhanced Nutmeg",
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-29-neuromodulation-and-circadian-alignment-via-muscimol-enhanced-nutmeg.html",
+    "anchored_at": "2026-12-17T15:20:42+00:00",
+    "content_sha256": "3429f1b842fa79293bab0e7f33d511490e95a1977eba4966a2a7effa533d5697",
+    "tier": "premium"
+  },
+  "2026-12-03-agmatine-sulfate-nmda-antagonism-and-polyamine-neuroprotection.html": {
+    "txid": "local-de7cf61e6d24ec6d...",
+    "title": "2026 12 03 Agmatine Sulfate Nmda Antagonism And Polyamine Neuroprotection",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-03-agmatine-sulfate-nmda-antagonism-and-polyamine-neuroprotection.html",
+    "anchored_at": "2026-12-17T15:21:20+00:00",
+    "content_sha256": "de7cf61e6d24ec6d8a214d4268457921ef5ac6a7244f2f591bb516ef85a78b3e",
+    "tier": "premium"
+  },
+  "2026-12-03-mitochondrial-methylation-epigenetic-suppression-and-bioenergetic.html": {
+    "txid": "local-fb7d272622821224...",
+    "title": "2026 12 03 Mitochondrial Methylation Epigenetic Suppression And Bioenergetic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-03-mitochondrial-methylation-epigenetic-suppression-and-bioenergetic.html",
+    "anchored_at": "2026-12-17T15:21:59+00:00",
+    "content_sha256": "fb7d272622821224efd77a8170fae25c53b3b270f09e33e94784cf9643350210",
+    "tier": "premium"
+  },
+  "2026-12-03-nac-pharmacological-architecture-and-neurological-leverage.html": {
+    "txid": "local-74a6c763bddc0b32...",
+    "title": "2026 12 03 Nac Pharmacological Architecture And Neurological Leverage",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-03-nac-pharmacological-architecture-and-neurological-leverage.html",
+    "anchored_at": "2026-12-17T15:22:38+00:00",
+    "content_sha256": "74a6c763bddc0b322b83708c432095a29cd628f33c1c8f91c1cc4f8e4dcf452a",
+    "tier": "premium"
+  },
+  "2026-12-04-auditory-hemodynamic-modulation-reducing-sympathetic-load-through.html": {
+    "txid": "local-ecca7c5e956ee96a...",
+    "title": "2026 12 04 Auditory Hemodynamic Modulation Reducing Sympathetic Load Through",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-04-auditory-hemodynamic-modulation-reducing-sympathetic-load-through.html",
+    "anchored_at": "2026-12-17T15:23:18+00:00",
+    "content_sha256": "ecca7c5e956ee96a4c58e01ba2c7b1f91c0eacfe810a6d19ba2404db5db755af",
+    "tier": "premium"
+  },
+  "2026-12-04-beta-glucan-immunomodulation-reishi-and-maitake-anticancer-synergy.html": {
+    "txid": "local-7c2ed8e5505e5089...",
+    "title": "2026 12 04 Beta Glucan Immunomodulation Reishi And Maitake Anticancer Synergy",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-04-beta-glucan-immunomodulation-reishi-and-maitake-anticancer-synergy.html",
+    "anchored_at": "2026-12-17T15:23:57+00:00",
+    "content_sha256": "7c2ed8e5505e50897bedd78f104bb1e015b4edf1d2de5062d28f1b93df438316",
+    "tier": "premium"
+  },
+  "2026-12-04-mitragynine-neuroendocrine-modulation-of-satiety-and-dopaminergic.html": {
+    "txid": "local-3fe24cc8c6c173c5...",
+    "title": "2026 12 04 Mitragynine Neuroendocrine Modulation Of Satiety And Dopaminergic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-04-mitragynine-neuroendocrine-modulation-of-satiety-and-dopaminergic.html",
+    "anchored_at": "2026-12-17T15:24:36+00:00",
+    "content_sha256": "3fe24cc8c6c173c568bf4aaf2c1d8934c70cb6df35185c0ca2117ae2166e2dae",
+    "tier": "premium"
+  },
+  "2026-12-05-iv-dmt-pharmacokinetics-decoupling-autonomic-response-from-subjective.html": {
+    "txid": "local-95863c90b0752de1...",
+    "title": "2026 12 05 Iv Dmt Pharmacokinetics Decoupling Autonomic Response From Subjective",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-05-iv-dmt-pharmacokinetics-decoupling-autonomic-response-from-subjective.html",
+    "anchored_at": "2026-12-17T15:25:15+00:00",
+    "content_sha256": "95863c90b0752de189f66f08ebf304d3b5c9103c1b77c698d381ccbf812e01d0",
+    "tier": "premium"
+  },
+  "2026-12-05-optimizing-endogenous-gh-release-via-ghrh-pulsatile-signaling.html": {
+    "txid": "local-28521dba747d82fe...",
+    "title": "2026 12 05 Optimizing Endogenous Gh Release Via Ghrh Pulsatile Signaling",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-05-optimizing-endogenous-gh-release-via-ghrh-pulsatile-signaling.html",
+    "anchored_at": "2026-12-17T15:25:54+00:00",
+    "content_sha256": "28521dba747d82fe7bf9c992872747c8e4a2ee091d555dd2e148562662cac25c",
+    "tier": "premium"
+  },
+  "2026-12-05-optimizing-nicotinic-receptor-saturation-via-low-dose-three-day.html": {
+    "txid": "local-9c116a8083b29bfe...",
+    "title": "2026 12 05 Optimizing Nicotinic Receptor Saturation Via Low Dose Three Day",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-05-optimizing-nicotinic-receptor-saturation-via-low-dose-three-day.html",
+    "anchored_at": "2026-12-17T15:26:34+00:00",
+    "content_sha256": "9c116a8083b29bfe875b7aff02b12939c7e808490a26b8d9c1a157c8c9d3cc4b",
+    "tier": "premium"
+  },
+  "2026-12-06-modulating-neurotrophic-factors-for-synaptic-plasticity-and-memory.html": {
+    "txid": "local-8bb11872c17bbbd8...",
+    "title": "2026 12 06 Modulating Neurotrophic Factors For Synaptic Plasticity And Memory",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-06-modulating-neurotrophic-factors-for-synaptic-plasticity-and-memory.html",
+    "anchored_at": "2026-12-17T15:27:13+00:00",
+    "content_sha256": "8bb11872c17bbbd852a0a47a542a1bc9a713991fc737ccc107277bb6f9bb8f32",
+    "tier": "premium"
+  },
+  "2026-12-06-optimizing-intrinsic-coq-electron-transport-and-bioenergetic.html": {
+    "txid": "local-ff2ead5dd7c3e484...",
+    "title": "2026 12 06 Optimizing Intrinsic Coq Electron Transport And Bioenergetic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-06-optimizing-intrinsic-coq-electron-transport-and-bioenergetic.html",
+    "anchored_at": "2026-12-17T15:27:51+00:00",
+    "content_sha256": "ff2ead5dd7c3e484ef78f04d3fdc4e47d4982d8088b80201f276d6484f0f3b3e",
+    "tier": "premium"
+  },
+  "2026-12-06-polysaccharide-dose-efficacy-balance-receptor-saturation-and-metabolic.html": {
+    "txid": "local-fd27b0ec71f64deb...",
+    "title": "2026 12 06 Polysaccharide Dose Efficacy Balance Receptor Saturation And Metabolic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-06-polysaccharide-dose-efficacy-balance-receptor-saturation-and-metabolic.html",
+    "anchored_at": "2026-12-17T15:28:30+00:00",
+    "content_sha256": "fd27b0ec71f64deb008cc82cf95cee8a0573b80b516ef56441d45505d23181df",
+    "tier": "premium"
+  },
+  "2026-12-07-bioregulator-peptide-dynamics-intramuscular-injection-vs-oral-capsule.html": {
+    "txid": "local-3a3d339bb84b0f58...",
+    "title": "2026 12 07 Bioregulator Peptide Dynamics Intramuscular Injection Vs Oral Capsule",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-07-bioregulator-peptide-dynamics-intramuscular-injection-vs-oral-capsule.html",
+    "anchored_at": "2026-12-17T15:29:09+00:00",
+    "content_sha256": "3a3d339bb84b0f581696a049de512f008f8d3d8b5257639b7f4fe236f7a63e50",
+    "tier": "premium"
+  },
+  "2026-12-07-low-dose-pure-nicotine-optimizing-neural-circuitry-for-motor.html": {
+    "txid": "local-37fafc55e8be3f6f...",
+    "title": "2026 12 07 Low Dose Pure Nicotine Optimizing Neural Circuitry For Motor",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-07-low-dose-pure-nicotine-optimizing-neural-circuitry-for-motor.html",
+    "anchored_at": "2026-12-17T15:29:48+00:00",
+    "content_sha256": "37fafc55e8be3f6f3c5ca3750e9be533e4e1cb123677d4810ad637a6510ac3ec",
+    "tier": "premium"
+  },
+  "2026-12-07-optimizing-dopamine-synthesis-via-n-acetyl-l-tyrosine.html": {
+    "txid": "local-853ef322e5e519e1...",
+    "title": "2026 12 07 Optimizing Dopamine Synthesis Via N Acetyl L Tyrosine",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-07-optimizing-dopamine-synthesis-via-n-acetyl-l-tyrosine.html",
+    "anchored_at": "2026-12-17T15:30:27+00:00",
+    "content_sha256": "853ef322e5e519e1dfaab8ba6fde3319619099530fe92ef169faf6dd7e675192",
+    "tier": "premium"
+  },
+  "2026-12-08-methylation-epigenetic-suppression-decoding-the-biological-clock.html": {
+    "txid": "local-87e5c458bea6d173...",
+    "title": "2026 12 08 Methylation Epigenetic Suppression Decoding The Biological Clock",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-08-methylation-epigenetic-suppression-decoding-the-biological-clock.html",
+    "anchored_at": "2026-12-17T15:31:06+00:00",
+    "content_sha256": "87e5c458bea6d173a6aa13338050ecfedf83512f486e13402fbea00d3670de13",
+    "tier": "premium"
+  },
+  "2026-12-08-mitragynine-precision-modulation-of-anxiety-via-mu-opioid-and.html": {
+    "txid": "local-c92e7f09a746e295...",
+    "title": "2026 12 08 Mitragynine Precision Modulation Of Anxiety Via Mu Opioid And",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-08-mitragynine-precision-modulation-of-anxiety-via-mu-opioid-and.html",
+    "anchored_at": "2026-12-17T15:31:44+00:00",
+    "content_sha256": "c92e7f09a746e295bf73c55775ce71a9f4288155ef9c2ce371bfd499ab2920d8",
+    "tier": "premium"
+  },
+  "2026-12-08-osmotic-modulation-and-inversion-dynamics-in-hpa-axis.html": {
+    "txid": "local-da3f6139547c0269...",
+    "title": "2026 12 08 Osmotic Modulation And Inversion Dynamics In Hpa Axis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-08-osmotic-modulation-and-inversion-dynamics-in-hpa-axis.html",
+    "anchored_at": "2026-12-17T15:32:23+00:00",
+    "content_sha256": "da3f6139547c0269496b5f062fee5bb3f6702ada4381a515d2d4591ed0c93a45",
+    "tier": "premium"
+  },
+  "2026-12-09-nanofat-stromal-vascular-fraction-modulating-senescence-and.html": {
+    "txid": "local-89db4bca813d6c3b...",
+    "title": "2026 12 09 Nanofat Stromal Vascular Fraction Modulating Senescence And",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-09-nanofat-stromal-vascular-fraction-modulating-senescence-and.html",
+    "anchored_at": "2026-12-17T15:33:03+00:00",
+    "content_sha256": "89db4bca813d6c3b56680390d1e187c5a04f47a2479668548df95be29ac67d88",
+    "tier": "premium"
+  },
+  "2026-12-09-pineal-inmt-dynamics-neuroprotective-dmt-signaling-in-liminal.html": {
+    "txid": "local-8ff0fc42bd5502b2...",
+    "title": "2026 12 09 Pineal Inmt Dynamics Neuroprotective Dmt Signaling In Liminal",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-09-pineal-inmt-dynamics-neuroprotective-dmt-signaling-in-liminal.html",
+    "anchored_at": "2026-12-17T15:33:41+00:00",
+    "content_sha256": "8ff0fc42bd5502b2586b939afcf4c4ddfc2fcb6cac2830a2983ff0eb363d0f83",
+    "tier": "premium"
+  },
+  "2026-12-09-sympathetic-regulation-and-cognitive-throughput-in-executive-performance.html": {
+    "txid": "local-ff12b9c5671bbf0b...",
+    "title": "2026 12 09 Sympathetic Regulation And Cognitive Throughput In Executive Performance",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-09-sympathetic-regulation-and-cognitive-throughput-in-executive-performance.html",
+    "anchored_at": "2026-12-17T15:34:20+00:00",
+    "content_sha256": "ff12b9c5671bbf0b77798b2be8f9eef92f6de61cfcb43200fa09a71c7210fd66",
+    "tier": "premium"
+  },
+  "2026-12-10-coenzyme-q-extramitochondrial-electron-transport.html": {
+    "txid": "local-2717f692a48cedcd...",
+    "title": "2026 12 10 Coenzyme Q Extramitochondrial Electron Transport",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-10-coenzyme-q-extramitochondrial-electron-transport.html",
+    "anchored_at": "2026-12-17T15:34:58+00:00",
+    "content_sha256": "2717f692a48cedcd540fc41a3e78d8ff6383c4ff423d517e066884a8748cc0ee",
+    "tier": "premium"
+  },
+  "2026-12-10-mitragyna-speciosa-receptor-dynamics-from-adrenergic-stimulation-to.html": {
+    "txid": "local-806122a01d789f02...",
+    "title": "2026 12 10 Mitragyna Speciosa Receptor Dynamics From Adrenergic Stimulation To",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-10-mitragyna-speciosa-receptor-dynamics-from-adrenergic-stimulation-to.html",
+    "anchored_at": "2026-12-17T15:35:37+00:00",
+    "content_sha256": "806122a01d789f026acfeacd19a13204daaabcfd92a64ac20e0264ccd993b6cd",
+    "tier": "premium"
+  },
+  "2026-12-10-nicotinic-acetylcholine-receptor-modulation-transdermal-vs-combustion.html": {
+    "txid": "local-f3ba13da28ec1629...",
+    "title": "2026 12 10 Nicotinic Acetylcholine Receptor Modulation Transdermal Vs Combustion",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-10-nicotinic-acetylcholine-receptor-modulation-transdermal-vs-combustion.html",
+    "anchored_at": "2026-12-17T15:36:17+00:00",
+    "content_sha256": "f3ba13da28ec162979d47e27e0127f2a6321e22bd6177dab4e2d3c9d07169018",
+    "tier": "premium"
+  },
+  "2026-12-11-alpha-gpc-cholinergic-precision-and-systemic-neural-optimization.html": {
+    "txid": "local-f46283583daf491c...",
+    "title": "2026 12 11 Alpha Gpc Cholinergic Precision And Systemic Neural Optimization",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-11-alpha-gpc-cholinergic-precision-and-systemic-neural-optimization.html",
+    "anchored_at": "2026-12-17T15:36:55+00:00",
+    "content_sha256": "f46283583daf491c51e1eaeb1aa60a7876a67357fedcab5a34cd6fbacff0348b",
+    "tier": "premium"
+  },
+  "2026-12-11-dopamine-receptor-dosage-thresholds-for-dysregulation.html": {
+    "txid": "local-3a727134edc920ec...",
+    "title": "2026 12 11 Dopamine Receptor Dosage Thresholds For Dysregulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-11-dopamine-receptor-dosage-thresholds-for-dysregulation.html",
+    "anchored_at": "2026-12-17T15:37:34+00:00",
+    "content_sha256": "3a727134edc920ec488457f4f4c039c1c4ab0db226ffd9d07042d1ee8a4ec030",
+    "tier": "premium"
+  },
+  "2026-12-11-molecular-isolation-of-medicinal-mushroom-bioactives.html": {
+    "txid": "local-e061182cc6b3218f...",
+    "title": "2026 12 11 Molecular Isolation Of Medicinal Mushroom Bioactives",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-11-molecular-isolation-of-medicinal-mushroom-bioactives.html",
+    "anchored_at": "2026-12-17T15:38:13+00:00",
+    "content_sha256": "e061182cc6b3218ff1e4c9e3930389aca680708bfd5bcdeb6820efe586fd9884",
+    "tier": "premium"
+  },
+  "2026-12-12-epigenetic-reprogramming-via-methylation-signatures.html": {
+    "txid": "local-9d512e899dc773f1...",
+    "title": "2026 12 12 Epigenetic Reprogramming Via Methylation Signatures",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-12-epigenetic-reprogramming-via-methylation-signatures.html",
+    "anchored_at": "2026-12-17T15:38:52+00:00",
+    "content_sha256": "9d512e899dc773f17fd2d1970bceb9bb95aab4cb6eedaaf6e8733900e03edd5f",
+    "tier": "premium"
+  },
+  "2026-12-12-ghrh-endogenous-growth-hormone-cycle-signaling.html": {
+    "txid": "local-c793240913e1c9ad...",
+    "title": "2026 12 12 Ghrh Endogenous Growth Hormone Cycle Signaling",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-12-ghrh-endogenous-growth-hormone-cycle-signaling.html",
+    "anchored_at": "2026-12-17T15:39:31+00:00",
+    "content_sha256": "c793240913e1c9ad2ca7c2868bf97d325e9b1248faf73f7ccdf1abbb7e7ca7b4",
+    "tier": "premium"
+  },
+  "2026-12-12-neural-signal-to-noise-optimization-sustained-nootropic-stacking-for.html": {
+    "txid": "local-c577e0c081b6a416...",
+    "title": "2026 12 12 Neural Signal To Noise Optimization Sustained Nootropic Stacking For",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-12-neural-signal-to-noise-optimization-sustained-nootropic-stacking-for.html",
+    "anchored_at": "2026-12-17T15:40:11+00:00",
+    "content_sha256": "c577e0c081b6a4165177c980013282a335bfcd096bb7242eb745a602143b3d33",
+    "tier": "premium"
+  },
+  "2026-12-13-dmt-sixth-sense-inter-dimensional-perception.html": {
+    "txid": "local-927cd8474284acc6...",
+    "title": "2026 12 13 Dmt Sixth Sense Inter Dimensional Perception",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-13-dmt-sixth-sense-inter-dimensional-perception.html",
+    "anchored_at": "2026-12-17T15:40:50+00:00",
+    "content_sha256": "927cd8474284acc63b7dbb00063bec7b65b54a443e2d6844e55ec1671b36ab43",
+    "tier": "premium"
+  },
+  "2026-12-13-dual-alkaloid-dynamics-optimizing-mitragynine-and-7-hydroxymitragynine.html": {
+    "txid": "local-e84f72a86daa81f9...",
+    "title": "2026 12 13 Dual Alkaloid Dynamics Optimizing Mitragynine And 7 Hydroxymitragynine",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-13-dual-alkaloid-dynamics-optimizing-mitragynine-and-7-hydroxymitragynine.html",
+    "anchored_at": "2026-12-17T15:41:28+00:00",
+    "content_sha256": "e84f72a86daa81f9edf0338a377e77af41c24804dccac65b0d12d4a49670c2f1",
+    "tier": "premium"
+  },
+  "2026-12-13-optimizing-circadian-descent-via-brown-adipose-thermogenesis.html": {
+    "txid": "local-6861edb8f13369fc...",
+    "title": "2026 12 13 Optimizing Circadian Descent Via Brown Adipose Thermogenesis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-13-optimizing-circadian-descent-via-brown-adipose-thermogenesis.html",
+    "anchored_at": "2026-12-17T15:42:07+00:00",
+    "content_sha256": "6861edb8f13369fc3b2fc31807f75c50d08df70d1ec14bea73d0cce023395ec7",
+    "tier": "premium"
+  },
+  "2026-12-14-dopaminergic-tuning-optimizing-prefrontal-working-memory-via-the.html": {
+    "txid": "local-a00bc3dd721bea15...",
+    "title": "2026 12 14 Dopaminergic Tuning Optimizing Prefrontal Working Memory Via The",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-14-dopaminergic-tuning-optimizing-prefrontal-working-memory-via-the.html",
+    "anchored_at": "2026-12-17T15:42:47+00:00",
+    "content_sha256": "a00bc3dd721bea156314482c1efbb21d318e6c2dce2ea15168253bc50a2bdb4c",
+    "tier": "premium"
+  },
+  "2026-12-14-mitochondrial-reticulum-optimization-via-bioregulator-stacking.html": {
+    "txid": "local-65c053ec95324b7e...",
+    "title": "2026 12 14 Mitochondrial Reticulum Optimization Via Bioregulator Stacking",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-14-mitochondrial-reticulum-optimization-via-bioregulator-stacking.html",
+    "anchored_at": "2026-12-17T15:43:26+00:00",
+    "content_sha256": "65c053ec95324b7e6b378d249319e593d802b1ca6bdd17723c25f404a5df3abd",
+    "tier": "premium"
+  },
+  "2026-12-14-noopept-and-membrane-fluidity-in-synaptic-plasticity.html": {
+    "txid": "local-8a13100d1ac053d9...",
+    "title": "2026 12 14 Noopept And Membrane Fluidity In Synaptic Plasticity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-14-noopept-and-membrane-fluidity-in-synaptic-plasticity.html",
+    "anchored_at": "2026-12-17T15:44:04+00:00",
+    "content_sha256": "8a13100d1ac053d9d926dc9fa2a73792d13807d0bd5ea503c3aaeb8b42ae32a4",
+    "tier": "premium"
+  },
+  "2026-12-15-modulating-intracellular-signaling-via-peptide-disulfide-reduction.html": {
+    "txid": "local-583dae09757115aa...",
+    "title": "2026 12 15 Modulating Intracellular Signaling Via Peptide Disulfide Reduction",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-15-modulating-intracellular-signaling-via-peptide-disulfide-reduction.html",
+    "anchored_at": "2026-12-17T15:44:43+00:00",
+    "content_sha256": "583dae09757115aa18f3cfaefa42a12794d6cf5249fcbff7496bdb6bfc0368e4",
+    "tier": "premium"
+  },
+  "2026-12-15-neurochemical-modulation-and-sustained-cognitive-acuity-in.html": {
+    "txid": "local-1e1271411ddc8bc3...",
+    "title": "2026 12 15 Neurochemical Modulation And Sustained Cognitive Acuity In",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-15-neurochemical-modulation-and-sustained-cognitive-acuity-in.html",
+    "anchored_at": "2026-12-17T15:45:22+00:00",
+    "content_sha256": "1e1271411ddc8bc3e5ca4656da240cdd7b12b47d8d6e32fc0d6c5b9511b30ce6",
+    "tier": "premium"
+  },
+  "2026-12-15-opioid-receptor-modulation-mitragynine-s-impact-on-appetite-regulation.html": {
+    "txid": "local-780f18b81cfdc810...",
+    "title": "2026 12 15 Opioid Receptor Modulation Mitragynine S Impact On Appetite Regulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-15-opioid-receptor-modulation-mitragynine-s-impact-on-appetite-regulation.html",
+    "anchored_at": "2026-12-17T15:46:01+00:00",
+    "content_sha256": "780f18b81cfdc810d415292415c925ae885a92090d8579271eccb6f8f4d86b6b",
+    "tier": "premium"
+  },
+  "2026-12-16-mesolimbic-dopamine-density-and-the-sensation-seeking-phenotype.html": {
+    "txid": "local-096d5f7e85ff89a9...",
+    "title": "2026 12 16 Mesolimbic Dopamine Density And The Sensation Seeking Phenotype",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-16-mesolimbic-dopamine-density-and-the-sensation-seeking-phenotype.html",
+    "anchored_at": "2026-12-17T15:46:40+00:00",
+    "content_sha256": "096d5f7e85ff89a9000c5c01a98327273293a833f1e80dbfde0aefa2e57d69ab",
+    "tier": "premium"
+  },
+  "2026-12-16-neurobiological-modulation-of-physiological-addiction-glutamate.html": {
+    "txid": "local-723cfa2dd2285ad0...",
+    "title": "2026 12 16 Neurobiological Modulation Of Physiological Addiction Glutamate",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-16-neurobiological-modulation-of-physiological-addiction-glutamate.html",
+    "anchored_at": "2026-12-17T15:47:19+00:00",
+    "content_sha256": "723cfa2dd2285ad014fa060f278a2eae0e74dd4feec97dbed6498fd44800d439",
+    "tier": "premium"
+  },
+  "2026-12-16-reversing-metabolic-senescence-via-mitochondrial-efficiency-and.html": {
+    "txid": "local-cdada8da1003e760...",
+    "title": "2026 12 16 Reversing Metabolic Senescence Via Mitochondrial Efficiency And",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-16-reversing-metabolic-senescence-via-mitochondrial-efficiency-and.html",
+    "anchored_at": "2026-12-17T15:47:57+00:00",
+    "content_sha256": "cdada8da1003e76065da32ffc2bb5e1842f83d171794f4e006661a22dcce9357",
+    "tier": "premium"
+  },
+  "2026-12-17-circadian-thermoregulation-cold-exposure-and-melatonin-dynamics.html": {
+    "txid": "local-0594246dfc3ed7d9...",
+    "title": "2026 12 17 Circadian Thermoregulation Cold Exposure And Melatonin Dynamics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-17-circadian-thermoregulation-cold-exposure-and-melatonin-dynamics.html",
+    "anchored_at": "2026-12-17T15:48:36+00:00",
+    "content_sha256": "0594246dfc3ed7d9e93166aa05aa938ad001c7afdd41d750d1b5efacae2eae9d",
+    "tier": "premium"
+  },
+  "2026-12-17-kratom-risk-assessment-decoupling-alkaloid-efficacy-from-polysubstance.html": {
+    "txid": "local-29d331f7262869be...",
+    "title": "2026 12 17 Kratom Risk Assessment Decoupling Alkaloid Efficacy From Polysubstance",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-17-kratom-risk-assessment-decoupling-alkaloid-efficacy-from-polysubstance.html",
+    "anchored_at": "2026-12-17T15:49:16+00:00",
+    "content_sha256": "29d331f7262869be9494efda06986e310af632e7b3828978e3fe99d27320c342",
+    "tier": "premium"
   }
 }

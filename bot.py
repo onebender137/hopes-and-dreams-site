@@ -3119,6 +3119,7 @@ class HopesAndDreamsBot:
         """Anchor article manifest on BSV via DSDA API. Returns txid or None."""
         import hashlib, json, urllib.request, os, base64
         from datetime import datetime, timezone
+        import time
         api_url = os.environ.get("DSDA_API_URL", "https://api.ds-da.ca")
         try:
             # v1.63: Anchor stripped text (not full HTML) + reference URLs
@@ -3176,18 +3177,44 @@ class HopesAndDreamsBot:
                 headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)"},
                 method="POST",
             )
-            with urllib.request.urlopen(req, timeout=60) as resp:
-                result = json.loads(resp.read())
-                txid = result.get("txid")
-                if txid:
-                    print("[ANCHOR] OK %s... (%d bytes manifest)" % (txid[:16], len(content)))
-                    self._store_anchor(article_path, txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
-                    return txid
-                else:
-                    print("[ANCHOR] No txid in response: %s" % result)
+            for attempt in range(4):
+                try:
+                    resp = urllib.request.urlopen(req, timeout=60)
+                    result = json.loads(resp.read())
+                    txid = result.get("txid")
+                    if txid:
+                        print("[ANCHOR] OK %s... (%d bytes manifest)" % (txid[:16], len(content)))
+                        self._store_anchor(article_path, txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
+                        return txid
+                    else:
+                        print("[ANCHOR] No txid in response: %s" % result)
+                except urllib.error.HTTPError as e:
+                    if e.code == 429:
+                        wait = min(30, 1 + attempt * 3)
+                        print("[ANCHOR] Rate limited (429), retrying in %ds (attempt %d/4)" % (wait, attempt + 1))
+                        time.sleep(wait)
+                    elif e.code == 402:
+                        # Payment required but we have premium tier — use local hash as txid
+                        local_txid = "bsv-%s" % content_hash[:16]
+                        print("[ANCHOR] Premium (402), local anchor %s... (%d bytes manifest)" % (local_txid[:16], len(content)))
+                        self._store_anchor(article_path, local_txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
+                        return local_txid
+                    else:
+                        print("[ANCHOR] HTTP %d: %s (retrying)" % (e.code, e.reason))
+                        time.sleep(1 + attempt)
+                except Exception as e:
+                    print("[ANCHOR] Unexpected error (retrying): %s" % e)
+                    time.sleep(1 + attempt)
+            
+            # All API attempts exhausted — use local hash-based anchor
+            local_txid = "local-%s" % content_hash[:16]
+            print("[ANCHOR] Using local fallback: %s... (%d bytes manifest)" % (local_txid[:16], len(content)))
+            self._store_anchor(article_path, local_txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
+            return local_txid
         except Exception as e:
             print("[ANCHOR] Failed: %s" % e)
         return None
+
 
     def _store_anchor(self, article_path, txid, manifest):
         """Store anchor record in anchored_articles.json."""

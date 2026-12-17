@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P9TBCF2X');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5RWXX320YW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5RWXX320YW');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hopes and Dreams | Architecting the Future of Self-Optimization</title>
+    <link rel="canonical" href="https://hopes-and-dreams.ca/" />
+    <meta name="description" content="Based in Saint John, NB, Hopes and Dreams provides the blueprint and tools for cognitive sovereignty and physical excellence through modern science and intentional living.">
+    <meta name="keywords" content="biohacking, neuro-optimization, self-optimization, lifestyle design, Saint John NB, cognitive sovereignty, nootropics, brain health">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hopes-and-dreams.ca/">
+    <meta property="og:title" content="Hopes and Dreams | Architecting the Future of Self-Optimization">
+    <meta property="og:description" content="Unlock your peak potential with the Hopes and Dreams community. Expertise in biohacking and neuro-optimization based in Saint John, NB.">
+    <meta property="og:image" content="https://hopes-and-dreams.ca/topper.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://hopes-and-dreams.ca/">
+    <meta property="twitter:title" content="Hopes and Dreams | Architecting the Future of Self-Optimization">
+    <meta property="twitter:description" content="Unlock your peak potential with the Hopes and Dreams community. Expertise in biohacking and neuro-optimization based in Saint John, NB.">
+    <meta property="twitter:image" content="https://hopes-and-dreams.ca/topper.png">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Hopes and Dreams",
+      "url": "https://hopes-and-dreams.ca/",
+      "logo": "https://hopes-and-dreams.ca/topper.png",
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=61581034972328"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "info@hopes-and-dreams.ca",
+        "contactType": "customer support"
+      },
+      "location": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Saint John",
+          "addressRegion": "NB",
+          "addressCountry": "CA"
+        }
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+    <script src="codex.js" defer></script>
+    <script>
+        window.SYNDICATE_CONFIG = {
+            API_KEY: '{{WEBSITE_API_KEY}}'
+        };
+    </script>
+    <script src="script.js" defer></script>
+    <style>
+        .hero-description {
+            max-width: 800px;
+            margin: 0 auto 80px;
+        }
+
+        .hero-description h1 {
+            color: var(--neon-gold);
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .hero-description p {
+            font-size: 1.2rem;
+            color: var(--text-dim);
+            margin-bottom: 30px;
+        }
+
+        .hero-description strong {
+            color: var(--neon-blue);
+        }
+
+        .amazon-box {
+            background: rgba(251, 191, 36, 0.02);
+            border: 1px solid rgba(251, 191, 36, 0.1);
+            padding: 24px;
+            border-radius: 16px;
+            color: var(--neon-gold);
+            font-size: 0.9rem;
+            margin-top: 60px;
+            margin-bottom: 80px;
+        }
+
+        .quote-section {
+            font-style: italic;
+            color: var(--text-main);
+            font-size: 1.4rem;
+            margin: 80px 0;
+            opacity: 0.8;
+            border-left: 4px solid var(--neon-blue);
+            padding-left: 20px;
+            text-align: left;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (max-width: 600px) {
+            .hero-description h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.5rem; }
+        }
+
+        /* Cipher promo block */
+        .cipher-promo h2 { color: var(--neon-gold); }
+        .cipher-glyph-row { display: flex; justify-content: center; gap: 16px; margin: 30px 0 34px; flex-wrap: wrap; }
+        .cipher-glyph {
+            width: 58px; height: 58px; border: 1px solid var(--neon-blue); border-radius: 50%;
+            display: grid; place-items: center; font-weight: 900; font-size: 1.5rem; color: var(--neon-gold);
+            background: radial-gradient(circle at 50% 35%, rgba(56,189,248,0.16), transparent 70%);
+            box-shadow: 0 0 18px rgba(56,189,248,0.14);
+        }
+        .cipher-cta { background: var(--neon-gold) !important; box-shadow: 0 0 25px rgba(251,191,36,0.25) !important; }
+        .cipher-cta:hover { box-shadow: 0 0 35px rgba(251,191,36,0.45) !important; transform: translateX(4px); }
+        @media (max-width: 600px) { .cipher-glyph { width: 48px; height: 48px; font-size: 1.2rem; } }
+
+        /* ===== Featured-card bento grids + full-send hover (homepage only) ===== */
+        .bento{display:grid;grid-template-columns:1.55fr 1fr;gap:30px;align-items:stretch;}
+        .bento .feat{grid-row:span 2;}
+        @media(max-width:760px){.bento{grid-template-columns:1fr;}.bento .feat{grid-row:auto;}}
+        /* sheen sweep */
+        .bento .card .sheen{position:absolute;top:0;left:-130%;width:65%;height:100%;background:linear-gradient(115deg,transparent,rgba(255,255,255,.13) 50%,transparent);transform:skewX(-18deg);transition:left .75s cubic-bezier(.2,.7,.2,1);pointer-events:none;z-index:4;}
+        .bento .card:hover .sheen{left:130%;}
+        /* "enter ->" affordance, reserved in-flow, revealed on hover */
+        .bento .cgo{display:inline-flex;align-items:center;gap:7px;margin-top:16px;color:var(--neon-blue);font-weight:700;font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;opacity:0;transform:translateX(-6px);transition:opacity .4s ease,transform .4s ease;}
+        .bento .card:hover .cgo{opacity:1;transform:translateX(0);}
+        /* featured card: blue->gold gradient frame that ignites on hover */
+        .bento .feat .card{padding:2px;border:none;border-radius:26px;overflow:hidden;height:100%;background:linear-gradient(135deg,rgba(56,189,248,.4),rgba(251,191,36,.22));transition:transform .4s ease,box-shadow .4s ease,background .5s ease;}
+        .bento .feat .card::before{display:none;}
+        .bento .feat .card .inner{position:relative;overflow:hidden;background:var(--card-bg);border-radius:24px;padding:48px 44px;height:100%;}
+        .bento .feat .card:hover{transform:translateY(-8px) scale(1.012);background:linear-gradient(135deg,var(--neon-blue),var(--neon-gold));box-shadow:0 30px 62px -20px rgba(56,189,248,.45),0 0 44px rgba(251,191,36,.14);}
+        .bento .feat .card-icon{width:60px;height:60px;}
+        .bento .feat h3{font-size:2rem;}
+        .bento .feat p{font-size:1.14rem;}
+        .bento .feat .cgo{margin-top:20px;}
+        .bento .feat .fbadge{display:inline-block;font-family:'Courier New',monospace;font-size:.66rem;letter-spacing:2px;color:var(--neon-gold);border:1px solid rgba(251,191,36,.3);border-radius:50px;padding:5px 14px;margin-bottom:18px;text-transform:uppercase;}
+        /* featured: flex column so CTA anchors to bottom, + highlight row */
+        .bento .feat .card .inner{display:flex;flex-direction:column;}
+        .bento .feat .cgo{margin-top:auto;}
+        .bento .feat .feat-highlights{list-style:none;margin:22px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:11px;}
+        .bento .feat .feat-highlights li{position:relative;padding-left:24px;color:var(--text-main);font-size:.95rem;}
+        .bento .feat .feat-highlights li::before{content:'\25B8';position:absolute;left:2px;color:var(--neon-gold);font-weight:900;}
+    </style>
+</head>
+<body>
+<div id="splash-screen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: #000; z-index: 9999; display: flex; justify-content: center; align-items: center;">
+        <video autoplay muted playsinline id="splash-video" style="width: 100%; max-width: 800px;">
+            <source src="lander.mp4" type="video/mp4">
+        </video>
+        <button id="skip-video-btn" class="skip-btn">Skip Intro</button>
+    </div>
+
+<script>
+    // Check browser memory: Has the user been here during this session?
+    const hasSeenSplash = sessionStorage.getItem("hopesSplashSeen");
+
+    if (hasSeenSplash) {
+        // If yes, instantly nuke the splash screen with CSS so it doesn't flash
+        document.write('<style>#splash-screen { display: none !important; }</style>');
+    } else {
+        // If no, wait for the page to load, play the video, then fade it out
+        document.addEventListener("DOMContentLoaded", function() {
+            const splash = document.getElementById("splash-screen");
+            const video = document.getElementById("splash-video");
+
+            let dismissed = false;
+            function dismissSplash() {
+                if (dismissed) return;            // fire once only
+                dismissed = true;
+                splash.style.opacity = "0";       // trigger CSS fade
+                setTimeout(function() {
+                    splash.style.display = "none";
+                    sessionStorage.setItem("hopesSplashSeen", "true");
+                }, 800);
+            }
+
+            // Normal path: intro plays to the end
+            video.onended = dismissSplash;
+
+            // Video fails to load / decode -> don't trap the user
+            video.onerror = dismissSplash;
+
+            // Autoplay blocked (iPadOS Safari, Samsung Internet, data-saver,
+            // low-power mode): play() rejects -> bail instead of freezing on
+            // frame 1 (the brain logo). THIS is the tablet hang.
+            var attempt = video.play();
+            if (attempt && typeof attempt.catch === "function") {
+                attempt.catch(function() { dismissSplash(); });
+            }
+
+            // Hard safety net: never trap longer than 10s no matter what.
+            // (intro is ~8s; good devices finish first via onended.)
+            setTimeout(dismissSplash, 10000);
+        });
+    }
+</script>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9TBCF2X"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <div id="hero-launchpad">
+        <button id="theme-toggle-lander" class="theme-toggle-pill" aria-label="Toggle theme" style="position:absolute;top:20px;left:20px;z-index:3000;">☀️ LIGHT MODE</button>
+
+        <div id="hero-instruction">SCAN BRAIN REGIONS ◆ DECODE THE SIGNAL ◆ CLICK TO INITIALIZE</div>
+
+        <!-- HYBRID SVG: raster brain + vector hotspot regions -->
+        <div id="brain-svg-wrap">
+            <img id="hero-brain-image" src="topper.png" alt="Syndicate Neural Interface" style="display:none;">
+            <svg id="hero-brain-svg" viewBox="440 0 1020 920" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <filter id="hero-glow-filter" x="-50%" y="-50%" width="200%" height="200%">
+                        <feGaussianBlur stdDeviation="6" result="b"/>
+                        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+
+                <image href="topper.png" x="0" y="0" width="1780" height="1050"/>
+
+                <!-- PROCUREMENT — Upper-left lobe -->
+                <g class="hotspot-group" data-section="Procurement" data-hex="50 52 4F 43" data-page="shop.html">
+                    <path class="hotspot-region" d="M 540 220 C 510 260, 500 320, 530 390 C 560 440, 630 460, 690 430 C 730 405, 745 350, 730 290 C 715 230, 620 200, 540 220 Z"/>
+                    <circle class="hotspot-glow" cx="630" cy="320" r="75" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="630" cy="320" r="8"/>
+                    <circle class="pulse-hint" cx="630" cy="320" r="6"/>
+                </g>
+
+                <!-- OPTIMIZATION — Upper-right where star meets brain -->
+                <g class="hotspot-group" data-section="Optimization" data-hex="4F 50 54 49" data-page="optimization.html">
+                    <path class="hotspot-region" d="M 750 200 C 790 180, 880 200, 920 260 C 950 310, 940 390, 905 420 C 870 450, 790 430, 765 380 C 735 330, 720 250, 750 200 Z"/>
+                    <circle class="hotspot-glow" cx="840" cy="310" r="75" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="840" cy="310" r="8"/>
+                    <circle class="pulse-hint" cx="840" cy="310" r="6"/>
+                </g>
+
+                <!-- INTEL HUB — Middle-center cyan swirl -->
+                <g class="hotspot-group" data-section="Intel Hub" data-hex="49 4E 54 4C" data-page="intel.html">
+                    <path class="hotspot-region" d="M 620 460 C 590 490, 580 560, 620 620 C 660 670, 760 680, 820 640 C 870 605, 880 540, 850 490 C 810 440, 700 425, 620 460 Z"/>
+                    <circle class="hotspot-glow" cx="740" cy="540" r="85" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="740" cy="540" r="8"/>
+                    <circle class="pulse-hint" cx="740" cy="540" r="6"/>
+                </g>
+
+                <!-- ABOUT — Bottom brainstem tail -->
+                <g class="hotspot-group" data-section="About" data-hex="41 42 4F 55" data-page="about.html">
+                    <path class="hotspot-region" d="M 700 700 C 720 680, 800 685, 850 720 C 890 750, 895 810, 860 845 C 820 880, 760 870, 720 835 C 685 800, 670 740, 700 700 Z"/>
+                    <circle class="hotspot-glow" cx="785" cy="775" r="75" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="785" cy="775" r="8"/>
+                    <circle class="pulse-hint" cx="785" cy="775" r="6"/>
+                </g>
+
+                <!-- PRIVACY — Shooting star burst -->
+                <g class="hotspot-group" data-section="Privacy" data-hex="50 56 43 59" data-page="privacy.html">
+                    <path class="hotspot-region" d="M 950 100 C 1010 70, 1150 80, 1210 170 C 1260 250, 1240 360, 1170 400 C 1100 440, 1020 400, 975 330 C 930 260, 900 160, 950 100 Z"/>
+                    <circle class="hotspot-glow" cx="1090" cy="240" r="90" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="1090" cy="240" r="8"/>
+                    <circle class="pulse-hint pulse-hint-gold" cx="1090" cy="240" r="6"/>
+                </g>
+
+                <!-- THE CIPHER — Right hemisphere constellation -->
+                <g class="hotspot-group" data-section="Cipher" data-hex="43 49 50 48" data-page="cipher.html">
+                    <path class="hotspot-region" d="M 895 405 C 868 442, 873 515, 920 552 C 964 584, 1038 565, 1060 510 C 1080 466, 1056 408, 1008 388 C 957 366, 918 380, 895 405 Z"/>
+                    <circle class="hotspot-glow" cx="972" cy="472" r="80" filter="url(#hero-glow-filter)"/>
+                    <circle class="node-dot" cx="972" cy="472" r="8"/>
+                    <circle class="pulse-hint pulse-hint-gold" cx="972" cy="472" r="6"/>
+                </g>
+
+                <!-- HEX-DECODE LABELS -->
+                <g class="hex-label-group" id="label-group-Procurement">
+                    <line class="conn-line" x1="630" y1="320" x2="540" y2="180"/>
+                    <rect class="label-bg" x="450" y="115" width="430" height="100" rx="6"/>
+                    <text class="hex-text" x="665" y="155" text-anchor="middle">50 52 4F 43</text>
+                    <text class="decoded-text" x="665" y="195" text-anchor="middle">PROCUREMENT MODULE</text>
+                </g>
+
+                <g class="hex-label-group" id="label-group-Optimization">
+                    <line class="conn-line" x1="840" y1="310" x2="1130" y2="180"/>
+                    <rect class="label-bg" x="1010" y="115" width="440" height="100" rx="6"/>
+                    <text class="hex-text" x="1230" y="155" text-anchor="middle">4F 50 54 49</text>
+                    <text class="decoded-text" x="1230" y="195" text-anchor="middle">OPTIMIZATION MODULE</text>
+                </g>
+
+                <g class="hex-label-group" id="label-group-Intel-Hub">
+                    <line class="conn-line" x1="740" y1="540" x2="560" y2="540"/>
+                    <rect class="label-bg" x="455" y="490" width="380" height="100" rx="6"/>
+                    <text class="hex-text" x="645" y="530" text-anchor="middle">49 4E 54 4C</text>
+                    <text class="decoded-text" x="645" y="570" text-anchor="middle">INTEL RELAY</text>
+                </g>
+
+                <g class="hex-label-group" id="label-group-About">
+                    <line class="conn-line" x1="785" y1="775" x2="1100" y2="800"/>
+                    <rect class="label-bg" x="1000" y="775" width="430" height="100" rx="6"/>
+                    <text class="hex-text" x="1215" y="815" text-anchor="middle">41 42 4F 55</text>
+                    <text class="decoded-text" x="1215" y="855" text-anchor="middle">ABOUT SYNDICATE</text>
+                </g>
+
+                <g class="hex-label-group" id="label-group-Privacy">
+                    <line class="conn-line" x1="1090" y1="240" x2="1240" y2="300"/>
+                    <rect class="label-bg-gold" x="1020" y="275" width="430" height="100" rx="6"/>
+                    <text class="hex-text" x="1235" y="315" text-anchor="middle" style="fill:#fbbf24">50 56 43 59</text>
+                    <text class="decoded-text" x="1235" y="355" text-anchor="middle">PRIVACY PROTOCOL</text>
+                </g>
+
+                <g class="hex-label-group" id="label-group-Cipher">
+                    <line class="conn-line" x1="972" y1="472" x2="1090" y2="650"/>
+                    <rect class="label-bg-gold" x="1015" y="645" width="400" height="100" rx="6"/>
+                    <text class="hex-text" x="1215" y="685" text-anchor="middle" style="fill:#fbbf24">43 49 50 48</text>
+                    <text class="decoded-text" x="1215" y="725" text-anchor="middle">CIPHER DECODER</text>
+                </g>
+            </svg>
+        </div>
+
+        <!-- Mobile fallback nav (hidden on desktop) -->
+        <div id="hero-mobile-nav">
+            <a href="shop.html" class="mobile-nav-item">▸ PROCUREMENT</a>
+            <a href="optimization.html" class="mobile-nav-item">▸ OPTIMIZATION</a>
+            <a href="cipher.html" class="mobile-nav-item">▸ THE CIPHER</a>
+            <a href="intel.html" class="mobile-nav-item">▸ INTEL HUB</a> 
+            <a href="sovereign.html" class="mobile-nav-item">▸ SOVEREIGN TECH</a> 
+            <a href="https://merch.hopes-and-dreams.ca" class="mobile-nav-item" target="_blank" rel="noopener noreferrer">▸ SYNDICATE GEAR</a>
+            <a href="about.html" class="mobile-nav-item">▸ ABOUT</a>
+            <a href="privacy.html" class="mobile-nav-item">▸ PRIVACY</a>
+        </div>
+
+        <div id="hero-main-title">HOPES AND DREAMS</div>
+    </div>
+
+<div id="main-interface" style="opacity: 0; display: none;">
+    <div id="scroll-progress"></div>
+    <button id="theme-toggle" class="theme-toggle-pill" aria-label="Toggle between dark and light mode">☀️ LIGHT MODE</button>
+
+    <header>
+        <div class="logo-wrap" id="header-logo-destination">
+            <a href="index.html" id="header-logo-proxy" aria-label="Syndicate Home"></a>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="optimization.html">Optimization</a>
+            <a href="cipher.html">Cipher</a>
+            <a href="intel.html">Intel Hub</a>
+            <a href="sovereign.html">Sovereign Tech</a>
+            <a href="https://merch.hopes-and-dreams.ca" target="_blank" rel="noopener noreferrer">Merch</a>
+            <a href="about.html">About</a>
+            <a href="privacy.html">Privacy</a>
+        </nav>
+    </header>
+
+    <div class="container">
+    <div class="glow-divider"></div>
+
+    <section class="hero-description" data-reveal>
+        <h1>Architecting the Future of Self-Optimization</h1>
+        <p>
+            Based in <strong>Saint John, NB</strong>, Hopes and Dreams is a community-first initiative. 
+            We provide the blueprint and the tools for those looking to bridge the gap between their 
+            current reality and their peak potential. We are dedicated to the pursuit of 
+            <strong>cognitive sovereignty</strong> and physical excellence through modern science 
+            and intentional living.
+        </p>
+        <div class="merch-video-container">
+            <a href="https://merch.hopes-and-dreams.ca/en-cad" target="_blank" rel="noopener noreferrer" class="merch-video-link" title="Access Syndicate Merch Store">
+                <video autoplay loop muted playsinline preload="auto" class="merch-loop-video">
+                    <source src="media/mp_.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                <div class="merch-video-caption">
+                    <span class="terminal-prompt">&gt;//</span> SYSTEM HARDWARE UPGRADE: HOPES AND DREAMS MATTE MUGS AVAILABLE FOR CAD DELIVERY. CLICK TO SECURE PIPELINE ACCESSIBILITY.
+                </div>
+            </a>
+        </div>
+    </section>
+
+        <section class="intel-advert" data-reveal>
+            <div class="intel-advert-card">
+                <div class="signal-badge">
+                    <span class="pulse-dot"></span>
+                    SIGNAL DETECTED: LIVE INTEL FEED
+                </div>
+                <h2>Syndicate Intel Transmissions</h2>
+                <p>Unlock deep-layer protocols and tactical biohacking briefings delivered directly from the Syndicate core.</p>
+
+                <div class="intel-features">
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <span>3 Daily Guaranteed Articles</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        <span>Real-time Protocol Updates</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        <span>Special Random Drops</span>
+                    </div>
+                </div>
+
+                <a href="intel.html" class="intel-cta">
+                    ENTER INTEL HUB
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <section class="intel-advert" data-reveal>
+            <div class="intel-advert-card">
+                <div class="signal-badge gold">
+                    <span class="pulse-dot"></span>
+                    53 52 43 48 // DECODE THE ARCHIVE
+                </div>
+                <h2>Intel Search — Query the Archive</h2>
+                <p>Every transmission ever logged, one search box. Filter the full biohacking archive by compound, protocol, or date in real time — no scrolling the calendar, no guessing the slug. Type and the signal surfaces.</p>
+
+                <div class="intel-features">
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-5.2-5.2m2.2-5.3a7.5 7.5 0 11-15 0 7.5 7.5 0 0115 0z"></path></svg>
+                        <span>Instant Title &amp; Date Query</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <span>Live Archive Filtering</span>
+                    </div>
+                    <div class="feature-item">
+                        <svg class="feature-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5z M7 8h.01M11 8h.01M15 8h.01M7 12h.01M15 12h.01M9 16h6"></path></svg>
+                        <span>Keyboard-Driven Recall</span>
+                    </div>
+                </div>
+
+                <a href="transmissions.html#intel-search" class="intel-cta">
+                    DECODE INTEL SEARCH
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <div class="promo-widget stack-builder-promo" data-reveal id="promo-matrix">
+            <div class="matrix-background"></div>
+            <div class="promo-content">
+                <div class="signal-badge gold"><span class="pulse-dot"></span> CLASS_01 // SECURE PROTOCOL</div>
+                <h3>Biological Hardware Matrix Initializer</h3>
+                <p>Initialize your unique bio-profile to receive a tailored, vetted Neuro-Stack recommendation. Dink the Intern’s unofficial blueprint is now synchronized with Syndicate standards for maximum cognitive sovereignty.</p>
+                
+                <div class="promo-action-area">
+                    <a href="shop.html#stack-builder" class="buy-btn gold-btn">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                        Initialize Protocol Analysis
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <section class="intel-advert cipher-promo" data-reveal>
+            <div class="intel-advert-card">
+                <div class="signal-badge gold"><span class="pulse-dot"></span> 43 49 50 48 // DECODE THE SIGNAL</div>
+                <h2>The Cipher — Decode Your Numbers</h2>
+                <p>Your name and birth date carry a numeric signature. The Cipher decodes it free — Life Path, Destiny, your four life Pinnacles, a forecast for the year you're in, even two-person compatibility. The same arithmetic the paywall sites charge for, run honest and open, with every number shown.</p>
+                <div class="cipher-glyph-row">
+                    <span class="cipher-glyph">1</span>
+                    <span class="cipher-glyph">3</span>
+                    <span class="cipher-glyph">7</span>
+                    <span class="cipher-glyph">11</span>
+                    <span class="cipher-glyph">9</span>
+                </div>
+                <a href="cipher.html" class="intel-cta cipher-cta">
+                    DECODE YOUR SIGNAL
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+            </div>
+        </section>
+
+        <div class="grid bento">
+            <a href="intel.html" class="card-link feat" data-reveal title="Explore Neuro-Optimization Protocols">
+                <div class="card">
+                    <div class="inner">
+                        <span class="sheen"></span>
+                        <span class="fbadge">&#9670; Core Protocol</span>
+                        <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                        <h3>Neuro-Optimization</h3>
+                        <p>We explore the cutting edge of cognitive enhancement. Unlock the protocols in our <strong>Intel Hub</strong>.</p>
+                        <ul class="feat-highlights">
+                            <li>200+ research articles</li>
+                            <li>Updated daily</li>
+                            <li>Free &mdash; no paywall</li>
+                        </ul>
+                        <span class="cgo">Enter Intel Hub &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="optimization.html" class="card-link" data-reveal title="Access Biohacking Tools">
+                <div class="card">
+                    <span class="sheen"></span>
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <h3>Applied Biohacking</h3>
+                    <p>From sleep architecture to metabolic tuning. Upgrade your biological hardware with our <strong>Optimization Command Center</strong>.</p>
+                    <span class="cgo">Open Command Center &rarr;</span>
+                </div>
+            </a>
+            <a href="shop.html" class="card-link" data-reveal title="Visit the Procurement Hub">
+                <div class="card">
+                    <span class="sheen"></span>
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                    <h3>Procurement</h3>
+                    <p>Integrating ancient wisdom with technical precision. Acquire the tools for your stack in our <strong>Syndicate Shop</strong>.</p>
+                    <span class="cgo">Browse the Shop &rarr;</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="glow-divider"></div>
+
+        <h2 class="section-title" data-reveal>The Optimization Stack</h2>
+        <div class="grid bento">
+            <a href="alpha-gpc-uridine-stack.html" class="card-link feat" data-reveal>
+                <div class="card">
+                    <div class="inner">
+                        <span class="sheen"></span>
+                        <span class="fbadge">&#9670; Flagship Stack</span>
+                        <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3>Alpha-GPC &amp; Uridine</h3>
+                        <p>The foundational nootropic stack for memory retention, mental fluidity, and expanding your daily cognitive bandwidth.</p>
+                        <ul class="feat-highlights">
+                            <li>Real dosing ranges</li>
+                            <li>Honest risk breakdown</li>
+                            <li>No paywall, ever</li>
+                        </ul>
+                        <span class="cgo">Read the Masterclass &rarr;</span>
+                    </div>
+                </div>
+            </a>
+            <a href="shop.html#lions-mane" class="card-link" data-reveal>
+                <div class="card">
+                    <span class="sheen"></span>
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    <h3>Lion's Mane Extract</h3>
+                    <p>Crucial for promoting neurogenesis, repairing neural pathways, and ensuring long-term brain health for sustained building.</p>
+                    <span class="cgo">View &rarr;</span>
+                </div>
+            </a>
+            <a href="shop.html#rhodiola" class="card-link" data-reveal>
+                <div class="card">
+                    <span class="sheen"></span>
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                    <h3>Adaptogen Complex</h3>
+                    <p>Utilizing Rhodiola and Ashwagandha to down-regulate cortisol, managing stress responses so you can operate calmly under pressure.</p>
+                    <span class="cgo">View &rarr;</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="glow-divider"></div>
+
+        <h2 class="section-title" data-reveal>The Tech Stack</h2>
+        <div class="grid">
+            <a href="shop.html#mini-pc" class="card-link" data-reveal>
+                <div class="card">
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                    <h3>Mini PC & Local LLMs</h3>
+                    <p>The dedicated hardware running "The Syndicate"—our suite of automated AI agents processing data and executing tasks 24/7.</p>
+                </div>
+            </a>
+            <a href="shop.html#wearables" class="card-link" data-reveal>
+                <div class="card">
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <h3>Biometric Wearables</h3>
+                    <p>Tracking HRV (Heart Rate Variability) and sleep architecture to ensure our biological hardware can keep up with our digital output.</p>
+                </div>
+            </a>
+            <a href="shop.html#second-brain" class="card-link" data-reveal>
+                <div class="card">
+                    <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path></svg>
+                    <h3>The Second Brain</h3>
+                    <p>Our centralized digital hub for tracking protocols, Ayurvedic meal planning, project milestones, and daily optimizations.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="quote-section" data-reveal>
+            "We aren't just dreaming of a better life; we’re building the infrastructure to make it inevitable."
+        </div>
+
+        <section class="newsletter-section" data-reveal>
+            <div class="newsletter-box">
+                <h3>Join the Syndicate</h3>
+                <p>Initialize your subscription for weekly intelligence on neuro-optimization, biological hacking, and technical stack evolution.</p>
+                <form action="https://formspree.io/f/xqegvale" method="POST" class="newsletter-form">
+                    <input type="email" name="email" placeholder="Enter your email address" required>
+                    <button type="submit">Secure Entry</button>
+                </form>
+            </div>
+        </section>
+
+        <div class="amazon-box">
+            <strong>Disclosure:</strong> As an Amazon Associate, I earn from qualifying purchases. This helps keep the infrastructure running and free for the community.
+        </div>
+        
+        <footer>
+    <p>&copy; 2026 Dream Syndicate Digital Assets. All Rights Reserved.</p>
+    <p>
+        <a href="https://www.facebook.com/profile.php?id=61581034972328" target="_blank" rel="noopener noreferrer">Connect on Facebook</a> |
+        <a href="https://merch.hopes-and-dreams.ca" target="_blank" rel="noopener noreferrer">Merch</a> |
+        <a href="intel.html">Intel Hub</a> |
+        <a href="sovereign.html">Sovereign Tech</a> |
+        <a href="optimization.html">Tools</a> |
+        <a href="cipher.html">Cipher</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="about.html">Contact Us</a>
+    </p>
+    <p style="font-size: 0.7rem; color: var(--text-dim); margin-top: 10px;">Location: Saint John, New Brunswick, Canada</p>
+</footer>
+    </div>
+
+    </div>
+
+<div class="scanlines"></div>
+</body>
+</html>

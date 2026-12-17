@@ -245,6 +245,7 @@ def dispatch_command(command: str) -> list:
         "confirm_theme": "confirm_theme_cmd",
         "cancel_theme": "cancel_theme_cmd",
         "research": "search_research",
+        "learn": "learn_cmd",
         "news": "search_news",
         "affiliate": "search_affiliate",
         "status": "get_status",
