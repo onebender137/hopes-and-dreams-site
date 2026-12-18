@@ -3115,6 +3115,42 @@ class HopesAndDreamsBot:
             print("FB monitor loop stopped.")
 
 
+    def _get_payment_token(self, api_url, force=False):
+        """Get a valid DSDA payment token (cached + refreshed on expiry).
+
+        The /api/anchor endpoint requires a payment_token (2026-12-02 gate).
+        We mint one via /api/bot-token (authenticated by HOPES_BOT_SECRET) +
+        cache it in payment_token.json until it nears expiry.
+        """
+        import os, json, time, urllib.request
+        base_dir = os.path.dirname(os.path.abspath(__file__))
+        cache_path = os.path.join(base_dir, "payment_token.json")
+        if not force:
+            try:
+                c = json.load(open(cache_path))
+                if c.get("payment_token") and c.get("expires_at", 0) > time.time() + 60:
+                    return c["payment_token"]
+            except Exception:
+                pass
+        secret = os.environ.get("HOPES_BOT_SECRET", "")
+        req = urllib.request.Request(
+            api_url + "/api/bot-token", data=b"{}",
+            headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)",
+                     "X-Hopes-Bot": secret}, method="POST")
+        resp = urllib.request.urlopen(req, timeout=60)
+        r = json.loads(resp.read())
+        tok = r.get("payment_token")
+        if not tok:
+            raise RuntimeError("bot-token returned no token: %s" % r)
+        try:
+            with open(cache_path, "w") as f:
+                json.dump({"payment_token": tok,
+                           "expires_at": r.get("expires_at", time.time() + 3600),
+                           "amount_sat": r.get("amount_sat", 0)}, f)
+        except Exception:
+            pass
+        return tok
+
     def _anchor_article(self, article_path, title, url):
         """Anchor article manifest on BSV via DSDA API. Returns txid or None."""
         import hashlib, json, urllib.request, os, base64
@@ -3171,6 +3207,8 @@ class HopesAndDreamsBot:
                 "creator": "hopes-bot",
                 "tier": "premium",
             }
+            # 2026-12-02: /api/anchor now requires a payment_token (402 gate).
+            payload["payment_token"] = self._get_payment_token(api_url)
             req = urllib.request.Request(
                 api_url + "/api/anchor",
                 data=json.dumps(payload).encode(),
@@ -3194,11 +3232,18 @@ class HopesAndDreamsBot:
                         print("[ANCHOR] Rate limited (429), retrying in %ds (attempt %d/4)" % (wait, attempt + 1))
                         time.sleep(wait)
                     elif e.code == 402:
-                        # Payment required but we have premium tier — use local hash as txid
-                        local_txid = "bsv-%s" % content_hash[:16]
-                        print("[ANCHOR] Premium (402), local anchor %s... (%d bytes manifest)" % (local_txid[:16], len(content)))
-                        self._store_anchor(article_path, local_txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
-                        return local_txid
+                        # Token expired / balance too low — refresh the token + retry
+                        print("[ANCHOR] 402 (payment token), refreshing + retrying (attempt %d/4)" % (attempt + 1))
+                        try:
+                            payload["payment_token"] = self._get_payment_token(api_url, force=True)
+                            req = urllib.request.Request(
+                                api_url + "/api/anchor",
+                                data=json.dumps(payload).encode(),
+                                headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)"},
+                                method="POST")
+                        except Exception as te:
+                            print("[ANCHOR] token refresh failed: %s" % te)
+                        time.sleep(1 + attempt)
                     else:
                         print("[ANCHOR] HTTP %d: %s (retrying)" % (e.code, e.reason))
                         time.sleep(1 + attempt)
