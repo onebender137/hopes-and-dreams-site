@@ -3189,7 +3189,6 @@ class HopesAndDreamsBot:
                 "Date: " + date_str,
                 "Author: Lead Technical Researcher",
                 "Site: https://hopes-and-dreams.ca",
-                "Community: https://www.facebook.com/profile.php?id=61581034972328",
                 "Article: " + url,
                 "---",
                 "",
@@ -3429,8 +3428,9 @@ def main():
     elif args.fb_only:
         bot.run_fb_loop()
     elif args.run:
-        fb_thread = threading.Thread(target=bot.run_fb_loop, daemon=True)
-        fb_thread.start()
+        # Facebook loop disabled 2026-12-20 (180-day ban, dropping FB)
+        # fb_thread = threading.Thread(target=bot.run_fb_loop, daemon=True)
+        # fb_thread.start()
         run_telegram_bot(bot)
     else:
         parser.print_help()

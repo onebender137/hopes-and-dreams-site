@@ -1237,32 +1237,32 @@
     "content_sha256": "8c0d91dac96e0b25866fddfbd5a16de8c87a358a60826e79080455aaa5e564b5"
   },
   "2026-09-20-understanding-the-dopamine-synthesis-pathway.html": {
-    "txid": "6c1e3174c3afc94c364ec123f6d685f18161178cc6162c62e650a808edb8a9e2",
+    "txid": "local-fce65a41e2b454eb",
     "title": "Understanding the Dopamine Synthesis Pathway",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-understanding-the-dopamine-synthesis-pathway.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "65e6bb7e701b58cb5a85b00469f6c92eb381f1f7946d1de1e30f529846b7947c"
+    "content_sha256": "fce65a41e2b454eb4a19bf4e8b2b1ceb128905f70e42a39be5e826ee26783e3d"
   },
   "2026-09-20-nicotines-cognitive-enhancement-protocol.html": {
-    "txid": "fa70185610e4979ffa8aa4439059b22221169fae8e84d4d9b517c0f8cba87db7",
+    "txid": "local-e5a9baaec400c398",
     "title": "Nicotines Cognitive Enhancement Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-nicotines-cognitive-enhancement-protocol.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "ad0eaf69663484016c21b9c7414b63c4a01d08753b5be6d6e3bf030dd1058e8b"
+    "content_sha256": "e5a9baaec400c39846a2f4c94371130e7a1f3d658f8f7a83fa4b498a19b91cfc"
   },
   "2026-09-20-neurotransmitter-modulation-with-valerian-root.html": {
-    "txid": "800523fe36aa96ac506772fc07c66788c83be156f9d3129fcf120bc41097e9fe",
+    "txid": "local-317d2934c5410cc2",
     "title": "Neurotransmitter Modulation with Valerian Root",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-neurotransmitter-modulation-with-valerian-root.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "8c94e06987191197d0fa032edb9c3b5eed559b4ed1c4f43722efa30c2f69c76e"
+    "content_sha256": "317d2934c5410cc204d49189e6bd4136ba2950ad5806b4e4d7fc117ddce658eb"
   },
   "2026-09-20-enhancing-professional-clarity-with-nootropics.html": {
-    "txid": "4351e8d56641a265b490b0519187048f747762e83334f7f4c53618d71e88e0dd",
+    "txid": "local-b00d4c43d7d9f638",
     "title": "Enhancing Professional Clarity with Nootropics",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-enhancing-professional-clarity-with-nootropics.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "d562fbf958108ca525017356cdbfd3f80902ce7ee6da1553a7257442f96ab653"
+    "content_sha256": "b00d4c43d7d9f63837be7a8b4fecf18af3fb62ebdc20ede279e634295a1783b1"
   },
   "2026-12-17-inonotus-obliquus-modulating-immune-thresholds-and-enzymatic-signaling.html": {
     "txid": "local-7bbd7da38d8c5c75",
@@ -1363,11 +1363,11 @@
     "content_sha256": "94fa77c9206895a509e5a5db6463006dc3f8624410f6c3cb8e7d10da70e87421"
   },
   "2026-09-02-hmb-muscle-protection-pathways.html": {
-    "txid": "ab56910eeeb92adde93643c15470004166d5e015dde891737b002c912bbb7bf8",
+    "txid": "local-6b7bd03d92fa43b8",
     "title": "HMB Muscle-Protection Pathways",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-02-hmb-muscle-protection-pathways.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "a134d72a9ac2b580ecbec87486e7be58266d15d5fda5e408fccfa2074fa85fd1"
+    "content_sha256": "6b7bd03d92fa43b839b6067132c3281b15f86fdc58a3c700b70f5373cee0ef68"
   },
   "2026-09-08-enhancing-motor-function-with-nicotine-the-finger-tap.html": {
     "txid": "local-b246a663f62cc09b",
@@ -1406,11 +1406,11 @@
     "content_sha256": "21c5246622573d85899670429fa5b24a6e075a607c2efa6908b00a9ceec2d674"
   },
   "2026-09-02-creatine-supplementation-protocols.html": {
-    "txid": "4641a583be4fb7a7455f4c221662dcba947646fcf8ef7d1d0689a215eb16633f",
+    "txid": "local-0803f42d3d070cfe",
     "title": "Creatine Supplementation Protocols",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-02-creatine-supplementation-protocols.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "5fca7ea451c91600c3f6e0e9fb0071bb3c98b4d5630491d6c10891c3239d9751"
+    "content_sha256": "0803f42d3d070cfeb27be2f1c15570ac0ff2a68f33339903847d3ffd8e7c75f7"
   },
   "2026-09-04-choline-bitartrate-dream-cofactor.html": {
     "txid": "5478279eaba3bab8d8afe34eeacafb263b3fb32c864999aa4711e1e6d763f75b",
@@ -1448,7 +1448,7 @@
     "content_sha256": "a6f165388899d7f62328bacb5209f62491ba235a420360d81adace600b87cb78"
   },
   "2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html": {
-    "txid": "local-0ebb026a3d57c718",
+    "txid": "adc7672c464c71e72bd7e69de8cd51b28729e2135d74039f4364b43b470e9d62",
     "title": "NAC: Thiol Dynamics, Glutamate Modulation, and Blood-Brain B",
     "url": "https://hopes-and-dreams.ca/articles/2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html",
     "anchored_at": "2026-12-20",
@@ -1503,5 +1503,47 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-07-kratoms-impact-on-sexual-function.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "2c0eca12ac37f1328f1dc32fcf5ad6a075d647aa4c76b2df06c928305c621f66"
+  },
+  "2026-10-27-agmatine-sulfate-neuromodulation-and-mitochondrial-neuroprotection.html": {
+    "txid": "1b625a5ce48ec773c905058516cdd880581d7c9bdcb4c231c07afac3ae785c7a",
+    "title": "Agmatine Sulfate: Neuromodulation and Mitochondrial Neuropro",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-27-agmatine-sulfate-neuromodulation-and-mitochondrial-neuroprotection.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "53e7d923d7382c85bd5ef8aacaac6483d41b5c357f1b3c18e8dca31503155b6d"
+  },
+  "2026-10-27-agmatine-sulfate-and-nac.html": {
+    "txid": "f1412677e0f7776ecc6824eb694beb2d63d616c82019f4b145eaff83adda53b0",
+    "title": "Agmatine Sulfate and NAC: A Multi-Receptor Approach to Neuro",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-27-agmatine-sulfate-and-nac.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "dc0c857aff0d3f62bf7d580e23a00280c846e780ba13e39c5fd626c1b8ee102e"
+  },
+  "2026-10-26-optimizing-cognitive-signal-to-noise-ratios-through-neuroprotective.html": {
+    "txid": "c8cc47794e74a364029192264c1701f2b09b7632f2f4a6010c32868eb0a4f247",
+    "title": "Optimizing Cognitive Signal-to-Noise Ratios Through Neuropro",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-26-optimizing-cognitive-signal-to-noise-ratios-through-neuroprotective.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "cb3040e4940f081b6206d73c969b4fb874950bd37706792ae0d97504c2f2befc"
+  },
+  "2026-10-26-hi-c-chromatin-topology-mapping-3d-genomic-architecture-for.html": {
+    "txid": "local-93ddd3822551a57b",
+    "title": "Hi-C Chromatin Topology: Mapping 3D Genomic Architecture for",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-26-hi-c-chromatin-topology-mapping-3d-genomic-architecture-for.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "93ddd3822551a57b244f550c8ad0c05287f7bfdcba87aa204c462fed379ab9e3"
+  },
+  "2026-08-31-saffron-crocin-sleep-quality.html": {
+    "txid": "local-8f44eec537be9100",
+    "title": "Saffron Crocin Sleep Quality",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-31-saffron-crocin-sleep-quality.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "8f44eec537be9100b82ea50fd1b3514e9ffbb18d0edd7b9bbf10a2346e3a7c14"
+  },
+  "2026-09-07-ghk-cu-the-master-regulator-of-wound-healing-and.html": {
+    "txid": "local-8755c0eb2ed7b0f9",
+    "title": "GHK-Cu: The Master Regulator of Wound Healing and",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-07-ghk-cu-the-master-regulator-of-wound-healing-and.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "8755c0eb2ed7b0f958e4f6397cab1837770eb59e92b4503c673eb6a76d068bda"
   }
 }

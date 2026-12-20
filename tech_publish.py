@@ -104,9 +104,7 @@ TEMPLATE = """<!DOCTYPE html>
 
   <footer>
     <p>&copy; {year} Dream Syndicate Digital Assets. All Rights Reserved.</p>
-    <p>
-      <a href="https://www.facebook.com/profile.php?id=61581034972328" target="_blank" rel="noopener noreferrer">Connect on Facebook</a> |
-      <a href="https://merch.hopes-and-dreams.ca" target="_blank" rel="noopener noreferrer">Merch</a> |
+    <p><a href="https://merch.hopes-and-dreams.ca" target="_blank" rel="noopener noreferrer">Merch</a> |
       <a href="../intel.html">Intel Hub</a> |
       <a href="../sovereign.html">Sovereign Tech</a> |
       <a href="../privacy.html">Privacy Policy</a> |
