@@ -1331,11 +1331,17 @@ class HopesAndDreamsBot:
                 fb_message = f"{self._short_title(topic).upper()}\n\n{tip_content}"
                 
                 # --- NEW ARMOR BLOCK ---
-                try:
-                    result = self.fb.post_to_page(fb_message, image_path=image_path)
-                except Exception as e:
-                    print(f"[{datetime.now()}] EXECUTIVE WARNING: Facebook API crashed or lagged: {e}")
-                    result = None
+                import os as _os
+                fb_enabled = _os.environ.get("FB_ENABLED", "true").lower() != "false"
+                result = None
+                if fb_enabled:
+                    try:
+                        result = self.fb.post_to_page(fb_message, image_path=image_path)
+                    except Exception as e:
+                        print(f"[{datetime.now()}] EXECUTIVE WARNING: Facebook API crashed or lagged: {e}")
+                        result = None
+                else:
+                    print(f"[{datetime.now()}] FB disabled (FB_ENABLED=false), skipping post_to_page.")
 
                 # 5. Website Transmission Uplink (RUNS NO MATTER WHAT)
                 print(f"[{datetime.now()}] EXECUTIVE EXECUTION: Initiating website transmission uplink...")

@@ -1244,11 +1244,11 @@
     "content_sha256": "fce65a41e2b454eb4a19bf4e8b2b1ceb128905f70e42a39be5e826ee26783e3d"
   },
   "2026-09-20-nicotines-cognitive-enhancement-protocol.html": {
-    "txid": "local-e5a9baaec400c398",
+    "txid": "local-015ec6f763983de3",
     "title": "Nicotines Cognitive Enhancement Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-nicotines-cognitive-enhancement-protocol.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "e5a9baaec400c39846a2f4c94371130e7a1f3d658f8f7a83fa4b498a19b91cfc"
+    "content_sha256": "015ec6f763983de3a895b44411fd85eefba24a351a796d21b253fbdf2ac11a63"
   },
   "2026-09-20-neurotransmitter-modulation-with-valerian-root.html": {
     "txid": "local-317d2934c5410cc2",
@@ -1258,11 +1258,11 @@
     "content_sha256": "317d2934c5410cc204d49189e6bd4136ba2950ad5806b4e4d7fc117ddce658eb"
   },
   "2026-09-20-enhancing-professional-clarity-with-nootropics.html": {
-    "txid": "local-b00d4c43d7d9f638",
+    "txid": "local-bc176678a74172ae",
     "title": "Enhancing Professional Clarity with Nootropics",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-enhancing-professional-clarity-with-nootropics.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "b00d4c43d7d9f63837be7a8b4fecf18af3fb62ebdc20ede279e634295a1783b1"
+    "content_sha256": "bc176678a74172ae7bc61214cf4a324159dcac4b7053b62c8b7522fe99a9ae0a"
   },
   "2026-12-17-inonotus-obliquus-modulating-immune-thresholds-and-enzymatic-signaling.html": {
     "txid": "local-7bbd7da38d8c5c75",
@@ -1272,11 +1272,11 @@
     "content_sha256": "7bbd7da38d8c5c755a113e35f81c3817c3442adbb2e3fb22e40f17381fe3a769"
   },
   "2026-09-19-optimizing-sleep-quality-with-temperature-drop-protocols.html": {
-    "txid": "local-b533915e2146519a",
+    "txid": "local-d3d870a1ebf58c0f",
     "title": "Optimizing Sleep Quality with Temperature Drop Protocols",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-19-optimizing-sleep-quality-with-temperature-drop-protocols.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "b533915e2146519a7cd22394efe1c09fe5f08524440afefa80d1559f1aa77bc3"
+    "content_sha256": "d3d870a1ebf58c0fc74b0f129b1657c65afcf09d5833dee907ca9053ad664bbb"
   },
   "2026-09-19-optimizing-mitochondrial-electron-transport-chain-activity.html": {
     "txid": "local-99469e125eb343c3",
@@ -1406,11 +1406,11 @@
     "content_sha256": "21c5246622573d85899670429fa5b24a6e075a607c2efa6908b00a9ceec2d674"
   },
   "2026-09-02-creatine-supplementation-protocols.html": {
-    "txid": "local-0803f42d3d070cfe",
+    "txid": "local-410b629392b1dd74",
     "title": "Creatine Supplementation Protocols",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-02-creatine-supplementation-protocols.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "0803f42d3d070cfeb27be2f1c15570ac0ff2a68f33339903847d3ffd8e7c75f7"
+    "content_sha256": "410b629392b1dd74b6b272c305def5bb698c21f7f427b778bd2d2b1c72bc86d2"
   },
   "2026-09-04-choline-bitartrate-dream-cofactor.html": {
     "txid": "5478279eaba3bab8d8afe34eeacafb263b3fb32c864999aa4711e1e6d763f75b",
@@ -1420,11 +1420,11 @@
     "content_sha256": "d08f49f0a482722d1f7e4a230ed1faa43cc40383b3c042dfc7d24a1699911931"
   },
   "2026-09-02-beta-alanine-endurance-mechanisms.html": {
-    "txid": "b48497d84d8966c7c2c4a7949aa7b96d691b2d9954c9f1e222c07882ea50fba3",
+    "txid": "local-58cecab742c3bb1d",
     "title": "Beta-Alanine Endurance Mechanisms",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-02-beta-alanine-endurance-mechanisms.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "563def7499a5a86de63ff82b25d401b3aa942fb9bce1491b7f539e435ee8a5d8"
+    "content_sha256": "58cecab742c3bb1da3bd995d6e3f9fed8218e1401edfe3d1f45598c1e15ebc10"
   },
   "2026-09-04-alpha-gpc-rem-dream-intensity.html": {
     "txid": "fa7ccd0ca5c484db1194a5b7799386d6ed71762d6af80d55b897d747d1b022eb",
@@ -1533,17 +1533,31 @@
     "content_sha256": "93ddd3822551a57b244f550c8ad0c05287f7bfdcba87aa204c462fed379ab9e3"
   },
   "2026-08-31-saffron-crocin-sleep-quality.html": {
-    "txid": "local-8f44eec537be9100",
+    "txid": "local-9f94238df627cfa4",
     "title": "Saffron Crocin Sleep Quality",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-31-saffron-crocin-sleep-quality.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "8f44eec537be9100b82ea50fd1b3514e9ffbb18d0edd7b9bbf10a2346e3a7c14"
+    "content_sha256": "9f94238df627cfa45216c28c427c5c50a1408d78ea7a7a0da470fc62e4e9fc7c"
   },
   "2026-09-07-ghk-cu-the-master-regulator-of-wound-healing-and.html": {
-    "txid": "local-8755c0eb2ed7b0f9",
+    "txid": "local-8ae0696f996c63c5",
     "title": "GHK-Cu: The Master Regulator of Wound Healing and",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-07-ghk-cu-the-master-regulator-of-wound-healing-and.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "8755c0eb2ed7b0f958e4f6397cab1837770eb59e92b4503c673eb6a76d068bda"
+    "content_sha256": "8ae0696f996c63c52f4eb123d6ced45d517f08e870860ef2742a084c12ecd1e8"
+  },
+  "2026-08-31-glycine-nmda-modulation-for-deep-sleep.html": {
+    "txid": "local-18211fa579dfdc0d",
+    "title": "Glycine NMDA Modulation for Deep Sleep",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-31-glycine-nmda-modulation-for-deep-sleep.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "18211fa579dfdc0d3cdbb7d6041234ed0e6cb972a4b12a851847b496f77d82a4"
+  },
+  "2026-09-07-biohacking-resilience-protocols-enhancing-stress-tolerance-and.html": {
+    "txid": "local-6f1bf61744fc3292",
+    "title": "Biohacking Resilience Protocols: Enhancing Stress Tolerance ",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-07-biohacking-resilience-protocols-enhancing-stress-tolerance-and.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "6f1bf61744fc32921d0958cfb66cda3939cbde2fa3145bdd40fb5e5f3fb241ae"
   }
 }
