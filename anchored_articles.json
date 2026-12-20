@@ -1237,28 +1237,28 @@
     "content_sha256": "8c0d91dac96e0b25866fddfbd5a16de8c87a358a60826e79080455aaa5e564b5"
   },
   "2026-09-20-understanding-the-dopamine-synthesis-pathway.html": {
-    "txid": "local-65e6bb7e701b58cb",
+    "txid": "6c1e3174c3afc94c364ec123f6d685f18161178cc6162c62e650a808edb8a9e2",
     "title": "Understanding the Dopamine Synthesis Pathway",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-understanding-the-dopamine-synthesis-pathway.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "65e6bb7e701b58cb5a85b00469f6c92eb381f1f7946d1de1e30f529846b7947c"
   },
   "2026-09-20-nicotines-cognitive-enhancement-protocol.html": {
-    "txid": "local-ad0eaf6966348401",
+    "txid": "fa70185610e4979ffa8aa4439059b22221169fae8e84d4d9b517c0f8cba87db7",
     "title": "Nicotines Cognitive Enhancement Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-nicotines-cognitive-enhancement-protocol.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "ad0eaf69663484016c21b9c7414b63c4a01d08753b5be6d6e3bf030dd1058e8b"
   },
   "2026-09-20-neurotransmitter-modulation-with-valerian-root.html": {
-    "txid": "local-8c94e06987191197",
+    "txid": "800523fe36aa96ac506772fc07c66788c83be156f9d3129fcf120bc41097e9fe",
     "title": "Neurotransmitter Modulation with Valerian Root",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-neurotransmitter-modulation-with-valerian-root.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "8c94e06987191197d0fa032edb9c3b5eed559b4ed1c4f43722efa30c2f69c76e"
   },
   "2026-09-20-enhancing-professional-clarity-with-nootropics.html": {
-    "txid": "local-d562fbf958108ca5",
+    "txid": "4351e8d56641a265b490b0519187048f747762e83334f7f4c53618d71e88e0dd",
     "title": "Enhancing Professional Clarity with Nootropics",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-20-enhancing-professional-clarity-with-nootropics.html",
     "anchored_at": "2026-12-20",
@@ -1453,5 +1453,55 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "0ebb026a3d57c7187a0f077a71cc428653f046f89b30253099df4b738d52c345"
+  },
+  "2026-09-08-enhancing-memory-repair-with-nootropics.html": {
+    "txid": "e5871f0a0519d57cb2c68e7387018d31b4d23c779f3ae3c636adc3523f02bf99",
+    "title": "Enhancing Memory Repair with Nootropics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-08-enhancing-memory-repair-with-nootropics.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "07ada467657a8a6faf2a2d05118192604016135eefc707d575f3b223fc8e4ecf"
+  },
+  "2026-12-20-synergistic-neuroprotection-via-agmatine-sulfate-modulation.html": {
+    "txid": "b0530cc59ab435d3bf50737a09edb7d357910bcea2351f6714e0aa3d7f01ca62",
+    "title": "Agmatine Sulfate Neuroprotection",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-20-synergistic-neuroprotection-via-agmatine-sulfate-modulation.html",
+    "published": "2026-12-20",
+    "content_sha256": "7f15417886e6b5bbb533b8db889e13539d76bf6328a7c9e51267e7e5a5947d9d",
+    "anchored_at": "2026-12-20"
+  },
+  "2026-09-03-dasatinib-quercetin-senolytic-combination.html": {
+    "txid": "1b2e66e0786f93afbbfddb93ffcc44380e29283fa90655f4ba5b1263c90e5ca8",
+    "title": "Dasatinib Quercetin Senolytic Combination",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-03-dasatinib-quercetin-senolytic-combination.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "ab95baa26631e5b9a80a480915d3917ff83d54dd092488de6e5f62f75d1888e0"
+  },
+  "2026-09-01-magnesium-l-threonate-recovery-stack.html": {
+    "txid": "14bb2731757519a71792f63018455ab19d3ba4d89ce9b2e10bdb1d95948bd760",
+    "title": "Magnesium L-Threonate Recovery Stack",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-01-magnesium-l-threonate-recovery-stack.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "f5b60d0e7a17fabc82ac19c302c62ba8b45a3826f359e12a70d4c5a72dc4d86b"
+  },
+  "2026-09-03-berberine-ampk-activation.html": {
+    "txid": "local-77390c84200763c6",
+    "title": "Berberine AMPK Activation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-03-berberine-ampk-activation.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "77390c84200763c6b22b7b5463fa8f4f4ab7367fc87c494a08a7b734c227d5aa"
+  },
+  "2026-09-01-curcumin-phytosome-inflammation-resolution.html": {
+    "txid": "local-4e06583fd4c68c93",
+    "title": "Curcumin Phytosome Inflammation Resolution",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-01-curcumin-phytosome-inflammation-resolution.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "4e06583fd4c68c9301d2a8a92f8d1e8ee23e0d973ccab76a8582198ff4c09fe8"
+  },
+  "2026-09-07-kratoms-impact-on-sexual-function.html": {
+    "txid": "local-2c0eca12ac37f132",
+    "title": "Kratoms Impact on Sexual Function",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-07-kratoms-impact-on-sexual-function.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "2c0eca12ac37f1328f1dc32fcf5ad6a075d647aa4c76b2df06c928305c621f66"
   }
 }
