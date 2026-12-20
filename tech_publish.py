@@ -172,7 +172,7 @@ def extract_title(md):
 
 def slugify(s):
     s = re.sub(r"[^\w\s-]", "", s.lower()).strip()
-    return re.sub(r"[\s_-]+", "-", s)[:60] or "article"
+    return re.sub(r"[\s_-]+", "-", s)[:85] or "article"
 
 
 def main():

@@ -818,7 +818,7 @@ body.light-mode .theme-toggle-pill {
 
 /* --- SYNDICATE COMMAND CENTER ELEMENTS --- */
 .article-container {
-    max-width: 800px;
+    max-width: 960px;
     margin: 0 auto;
     padding: 0 24px 100px;
     position: relative;

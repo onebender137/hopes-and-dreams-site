@@ -28,7 +28,7 @@ BUILD_LOG_SYSTEM = (
 def slugify(s):
     # must match tech_publish.py's slugify exactly
     s = re.sub(r"[^\w\s-]", "", s.lower()).strip()
-    return re.sub(r"[\s_-]+", "-", s)[:60] or "article"
+    return re.sub(r"[\s_-]+", "-", s)[:85] or "article"
 
 
 
