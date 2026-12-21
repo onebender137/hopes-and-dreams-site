@@ -1370,11 +1370,11 @@
     "content_sha256": "6b7bd03d92fa43b839b6067132c3281b15f86fdc58a3c700b70f5373cee0ef68"
   },
   "2026-09-08-enhancing-motor-function-with-nicotine-the-finger-tap.html": {
-    "txid": "local-b246a663f62cc09b",
+    "txid": "local-eab8b9a6b0854381",
     "title": "Enhancing Motor Function with Nicotine: The Finger Tap",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-08-enhancing-motor-function-with-nicotine-the-finger-tap.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "b246a663f62cc09b89c218d5aa805186c3a24c3537c8c63384632c99b924789d"
+    "anchored_at": "2026-12-21",
+    "content_sha256": "eab8b9a6b085438117eb19cfaff9d6849e14323ffd5221fcb5d2114e3f14875d"
   },
   "2026-09-05-kratom-alkaloids-mechanisms-and-therapeutic-properties.html": {
     "txid": "fee116923ac4ddd1c443a263a7e469a5902826532efa86867c574e5fb1d8a29c",
@@ -1427,11 +1427,11 @@
     "content_sha256": "58cecab742c3bb1da3bd995d6e3f9fed8218e1401edfe3d1f45598c1e15ebc10"
   },
   "2026-09-04-alpha-gpc-rem-dream-intensity.html": {
-    "txid": "local-be72d6409f96ee91",
+    "txid": "ecef95228cba763a26b8bcb0d8b894d299a08682308579a34539ab8d6c0de897",
     "title": "Alpha-GPC REM Dream Intensity",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-04-alpha-gpc-rem-dream-intensity.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "be72d6409f96ee91a109db92b95df635e0615d5777ec41ae7495fbca312be6fd"
+    "anchored_at": "2026-12-21",
+    "content_sha256": "6f60acd90ba9b7442167f2c127c580c4260aea84834a6ef0ce526768fe940664"
   },
   "2026-09-01-omega-3-spm-resolvins.html": {
     "txid": "local-dd3f2552865bdb4d",
@@ -1441,11 +1441,11 @@
     "content_sha256": "dd3f2552865bdb4d6a657ae382a95b1eaf82e8e7ae76be1709bb290a256e6688"
   },
   "2026-09-03-glycine-nac-methionine-restriction-mimetic.html": {
-    "txid": "local-5509e5ddec666f10",
+    "txid": "local-de9d2cd115a9db9f",
     "title": "Glycine + NAC Methionine Restriction Mimetic",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-03-glycine-nac-methionine-restriction-mimetic.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "5509e5ddec666f1089fcf6ab8746e98924ff52a94e4c93c9140610dfc7fb455e"
+    "anchored_at": "2026-12-21",
+    "content_sha256": "de9d2cd115a9db9f55678c948320b4149f8cad402d511aa7859cf463064271dd"
   },
   "2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html": {
     "txid": "adc7672c464c71e72bd7e69de8cd51b28729e2135d74039f4364b43b470e9d62",
@@ -1799,5 +1799,103 @@
     "published": "2026-12-21",
     "content_sha256": "f3ba0256a0e39289ad56d36c4b967895498553cdcd859c35d7400990e83cf83d",
     "anchored_at": "2026-12-21"
+  },
+  "2026-07-18-lions-mane-neurogenesis-protocols.html": {
+    "txid": "a1185fb4eefe36bfa699f3fb312c3903e0501a0c1a562f9dc58e350c515652f5",
+    "title": "Lions Mane Neurogenesis Protocols",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-18-lions-mane-neurogenesis-protocols.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "d7aa62505fb20d3e3c23fba7e484cb651152858d1e3f1ef042cb64cd3b67efc1"
+  },
+  "2026-07-18-agarikon-antiviral-triterpenoids.html": {
+    "txid": "6ecd2f0433134aa0e82cf8229fbd564c5110b745c7f4a311237dd986260dc344",
+    "title": "Agarikon Antiviral Triterpenoids",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-18-agarikon-antiviral-triterpenoids.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "52c0f56b1ab816ebf78c4b0f492dee2f4a45bc76d15451065e59694aa6a309f3"
+  },
+  "2026-07-17-tongkat-ali-testosterone-recovery.html": {
+    "txid": "1652be1887c54e61079579078d0d1b709a374a9cd85c35e370cdd7ca56c7983a",
+    "title": "Tongkat Ali Testosterone Recovery",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-tongkat-ali-testosterone-recovery.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "89d02e7414c41403bd66324dcb15d668a489cb4de9ac12226d216ce6c0e58ba4"
+  },
+  "2026-07-17-tart-cherry-sleep-inflammation.html": {
+    "txid": "d2af04fbb7a7f0342834bb736f6573a07e4a0fcc4c25d0e7b3ac57048186d165",
+    "title": "Tart Cherry Sleep & Inflammation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-tart-cherry-sleep-inflammation.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "d8240ed30ace74793e66d974e62dbabbd19a321b3f931ea24444910a43ec56e0"
+  },
+  "2026-07-17-sauna-heat-shock-protein-activation.html": {
+    "txid": "7ab3def2961aecd94f2a8a84777d876db511e1816d05938452f6485814ee290a",
+    "title": "Sauna Heat Shock Protein Activation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-sauna-heat-shock-protein-activation.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "58ff33626670cae77651dd256432c307d8ab84df2eeb24f61364fc836bd7db0c"
+  },
+  "2026-07-17-pine-bark-extract-powerhouse-antioxidant-for-brain-health.html": {
+    "txid": "affa40cfa6c25b9a749536e71f4188695b321b14ee82ba7e9af3e8918aa52954",
+    "title": "Pine Bark Extract: Powerhouse Antioxidant For Brain Health",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-pine-bark-extract-powerhouse-antioxidant-for-brain-health.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "a30d97037e3da5f97d88d4a59b2de7b917c5c15211f8628e203f22fec2fc2e20"
+  },
+  "2026-07-17-haritaki-and-pine-bark-extract-synergy.html": {
+    "txid": "2655fb8c60aa31659cd55eec04ae0a13a1e2bec9b05f763eeada7fcc4d8bba5b",
+    "title": "Haritaki And Pine Bark Extract Synergy",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-haritaki-and-pine-bark-extract-synergy.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "26c4527deee1013f24e664e50dadf9a259eebd8558822974031144d420ce4608"
+  },
+  "2026-07-09-pramiracetam-high-affinity-choline-uptake.html": {
+    "txid": "86703c167f00f935eba5ba81d7e6ac52b53db7065f12ca65d5b9d5c0fe05ca15",
+    "title": "Pramiracetam High-Affinity Choline Uptake",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-09-pramiracetam-high-affinity-choline-uptake.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "9e695fe29c1fde383ead916be040bc12a204f79cfb7fed159bdcfa4d1b639668"
+  },
+  "2026-10-15-enhancing-cognitive-function-with-nootropics.html": {
+    "txid": "5f4db83804fa6447d92b3a4e8c77ef727e10ca98ce1a0794af69d3db05911945",
+    "title": "Enhancing Cognitive Function with Nootropics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-15-enhancing-cognitive-function-with-nootropics.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "f7343e81feb6b2e434b19bf8d195a2cad24c5448a578e2dd2b4eababa357859a"
+  },
+  "2026-09-08-mechanisms-of-focus-enhancement-nootropics.html": {
+    "txid": "a7078429f7080ddf409f9d20df9f862519fb63fb000ded17121ef2ee198ac8c1",
+    "title": "Mechanisms of Focus Enhancement Nootropics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-08-mechanisms-of-focus-enhancement-nootropics.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "a4c26d57ac7a7cb500b65e10d67ca7cf87a8e4b9f8470d5165edc53964ccda11"
+  },
+  "2026-07-09-noopept-synaptic-plasticity.html": {
+    "txid": "72fe1fe1ea9c55556a78de619dd73de988a26f66daf09b883eff9ddab2e97824",
+    "title": "Noopept Synaptic Plasticity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-09-noopept-synaptic-plasticity.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "d8b2b99f2207bf97c86d854f785faae7fdb42b9777384ce0e94c24cc80a1b263"
+  },
+  "2026-07-17-haritaki-ancient-antioxidant-powerhouse.html": {
+    "txid": "local-5f5bdf91779253e0",
+    "title": "Haritaki: Ancient Antioxidant Powerhouse",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-17-haritaki-ancient-antioxidant-powerhouse.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "5f5bdf91779253e0a2a77b3db699e47607f211b9b49cf5da4087a3b34fc88862"
+  },
+  "2026-10-14-pharmacological-profile-of-kratom-effects-and-side-effects.html": {
+    "txid": "local-7af083e59a53abf2",
+    "title": "Pharmacological Profile of Kratom: Effects and Side Effects",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-14-pharmacological-profile-of-kratom-effects-and-side-effects.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "7af083e59a53abf244b06974ae18ff6dfb9c181ee45355a5e2eea791e9d239f1"
+  },
+  "2026-07-09-modafinil-histaminergic-wakefulness.html": {
+    "txid": "local-7606b3048af8839b",
+    "title": "Modafinil Histaminergic Wakefulness",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-09-modafinil-histaminergic-wakefulness.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "7606b3048af8839b24e4e33f725ea118853a63c814318a2bffe5514d1f5353b3"
   }
 }

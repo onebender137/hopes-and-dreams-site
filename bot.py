@@ -3267,48 +3267,70 @@ class HopesAndDreamsBot:
 
 
     def _retry_local_anchors(self):
-        """Background sweeper: re-anchor any articles with local/bsv hash txids.
+        """Background sweeper: re-anchor any articles missing a real BSV txid.
 
-        Runs every 5 minutes. Finds manifest entries with local-* or bsv-*
-        txids, re-anchors them with a fresh payment token, updates the
-        article badge + manifest, and pushes to git.
+        Runs every 5 minutes. Two passes:
+        1. Manifest entries with local-* or bsv-* txids
+        2. Article files NOT in the manifest at all (anchor returned None)
+
+        Re-anchors with a fresh payment token, updates badge + manifest,
+        pushes to git.
         """
-        import json, os, re, time
+        import json, os, re, time, glob
         try:
             store_path = os.path.join(self.base_dir, "anchored_articles.json")
-            if not os.path.exists(store_path):
+            store = {}
+            if os.path.exists(store_path):
+                store = json.load(open(store_path))
+
+            # Pass 1: local/bsv entries in manifest
+            todo = {}
+            for k, v in store.items():
+                if str(v.get("txid", "")).startswith(("local-", "bsv-")):
+                    todo[k] = v
+
+            # Pass 2: article files not in manifest at all
+            articles_dir = os.path.join(self.base_dir, "articles")
+            for f in glob.glob(os.path.join(articles_dir, "*.html")):
+                key = os.path.basename(f)
+                if key not in store:
+                    # Check if it already has a real badge (safety)
+                    html = open(f).read()
+                    if re.search(r'whatsonchain\.com/tx/[0-9a-f]{64}', html):
+                        continue  # already has real badge
+                    todo[key] = {"title": key[:40], "url": f"https://hopes-and-dreams.ca/articles/{key}"}
+
+            if not todo:
                 return
-            store = json.load(open(store_path))
-            locals_ = {k: v for k, v in store.items()
-                       if str(v.get("txid", "")).startswith(("local-", "bsv-"))}
-            if not locals_:
-                return
-            print(f"[ANCHOR-RETRY] Found {len(locals_)} local anchor(s), attempting re-anchor...")
+
+            # Process most-recent-first (sort by file mtime desc)
+            def _mtime(k):
+                p = os.path.join(self.base_dir, "articles", k)
+                return os.path.getmtime(p) if os.path.exists(p) else 0
+            todo = dict(sorted(todo.items(), key=lambda x: _mtime(x[0]), reverse=True))
+
+            print(f"[ANCHOR-RETRY] Found {len(todo)} article(s) needing real anchor...")
             fixed = 0
-            for key, entry in locals_.items():
+            for key, entry in list(todo.items())[:10]:  # max 10 per cycle
                 article_path = os.path.join(self.base_dir, "articles", key)
                 if not os.path.exists(article_path):
                     continue
                 title = entry.get("title", key[:40])
                 url = entry.get("url", f"https://hopes-and-dreams.ca/articles/{key}")
                 try:
-                    # Re-anchor (gets fresh token internally)
                     new_txid = self._anchor_article(f"articles/{key}", title, url)
                     if new_txid and not str(new_txid).startswith(("local-", "bsv-")):
-                        # Update badge in article
                         self._inject_bsv_badge(f"articles/{key}", new_txid)
-                        # Update manifest (already done by _anchor_article)
-                        # Push to git
                         self._git_push_changes(f"BSV anchor retry: {new_txid[:16]}...")
                         fixed += 1
                         print(f"[ANCHOR-RETRY] Fixed {key[:50]} -> {new_txid[:16]}...")
                     else:
-                        print(f"[ANCHOR-RETRY] Still local for {key[:50]} (will retry next cycle)")
+                        print(f"[ANCHOR-RETRY] Still local/none for {key[:50]} (retry next cycle)")
                 except Exception as e:
                     print(f"[ANCHOR-RETRY] Error on {key[:50]}: {e}")
-                time.sleep(5)  # pace: don't hammer the API
+                time.sleep(5)
             if fixed:
-                print(f"[ANCHOR-RETRY] Fixed {fixed}/{len(locals_)} local anchor(s).")
+                print(f"[ANCHOR-RETRY] Fixed {fixed}/{min(len(todo),10)} this cycle.")
         except Exception as e:
             print(f"[ANCHOR-RETRY] Sweeper error: {e}")
 
