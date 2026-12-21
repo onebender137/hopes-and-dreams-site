@@ -3266,6 +3266,52 @@ class HopesAndDreamsBot:
         return None
 
 
+    def _retry_local_anchors(self):
+        """Background sweeper: re-anchor any articles with local/bsv hash txids.
+
+        Runs every 5 minutes. Finds manifest entries with local-* or bsv-*
+        txids, re-anchors them with a fresh payment token, updates the
+        article badge + manifest, and pushes to git.
+        """
+        import json, os, re, time
+        try:
+            store_path = os.path.join(self.base_dir, "anchored_articles.json")
+            if not os.path.exists(store_path):
+                return
+            store = json.load(open(store_path))
+            locals_ = {k: v for k, v in store.items()
+                       if str(v.get("txid", "")).startswith(("local-", "bsv-"))}
+            if not locals_:
+                return
+            print(f"[ANCHOR-RETRY] Found {len(locals_)} local anchor(s), attempting re-anchor...")
+            fixed = 0
+            for key, entry in locals_.items():
+                article_path = os.path.join(self.base_dir, "articles", key)
+                if not os.path.exists(article_path):
+                    continue
+                title = entry.get("title", key[:40])
+                url = entry.get("url", f"https://hopes-and-dreams.ca/articles/{key}")
+                try:
+                    # Re-anchor (gets fresh token internally)
+                    new_txid = self._anchor_article(f"articles/{key}", title, url)
+                    if new_txid and not str(new_txid).startswith(("local-", "bsv-")):
+                        # Update badge in article
+                        self._inject_bsv_badge(f"articles/{key}", new_txid)
+                        # Update manifest (already done by _anchor_article)
+                        # Push to git
+                        self._git_push_changes(f"BSV anchor retry: {new_txid[:16]}...")
+                        fixed += 1
+                        print(f"[ANCHOR-RETRY] Fixed {key[:50]} -> {new_txid[:16]}...")
+                    else:
+                        print(f"[ANCHOR-RETRY] Still local for {key[:50]} (will retry next cycle)")
+                except Exception as e:
+                    print(f"[ANCHOR-RETRY] Error on {key[:50]}: {e}")
+                time.sleep(5)  # pace: don't hammer the API
+            if fixed:
+                print(f"[ANCHOR-RETRY] Fixed {fixed}/{len(locals_)} local anchor(s).")
+        except Exception as e:
+            print(f"[ANCHOR-RETRY] Sweeper error: {e}")
+
     def _store_anchor(self, article_path, txid, manifest):
         """Store anchor record in anchored_articles.json."""
         import json, os
@@ -3398,6 +3444,16 @@ def main():
             coalesce=True,
             id=f"daily_tip_{slot_str}"
         )
+
+    # Background sweeper: re-anchor local/bsv hash articles every 5 minutes
+    from apscheduler.triggers.interval import IntervalTrigger
+    scheduler.add_job(
+        bot._retry_local_anchors,
+        IntervalTrigger(minutes=5),
+        coalesce=True,
+        max_instances=1,
+        id="anchor_retry_sweeper"
+    )
 
     # DSDA bus heartbeat — every 5 minutes
     scheduler.add_job(

@@ -1307,11 +1307,11 @@
     "content_sha256": "eab83bd8ba9ada5a80c1bda66f72e6ba03665b0cc71a087bc38d43fa56e43c77"
   },
   "2026-09-18-neurochemical-mechanisms-of-kratom-for-appetite-suppression.html": {
-    "txid": "989bfcd1c51afc24351b393a1492a5c63ca4e5be7a4eefd9152b67d68356e847",
+    "txid": "local-7ac6bb7b3d4226bb",
     "title": "Neurochemical Mechanisms of Kratom for Appetite Suppression",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-18-neurochemical-mechanisms-of-kratom-for-appetite-suppression.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "42ad825805b2257e82b25f67bcde3028c449c59c559f9f5e989305fe8f17e59a"
+    "content_sha256": "7ac6bb7b3d4226bbddb006d6d63307ec0c26ae3c153f021e997ac8570107c11e"
   },
   "2026-09-18-adverse-effects-of-kratom-a-comprehensive-analysis.html": {
     "txid": "local-5bfe568f0597b312",
@@ -1377,7 +1377,7 @@
     "content_sha256": "b246a663f62cc09b89c218d5aa805186c3a24c3537c8c63384632c99b924789d"
   },
   "2026-09-05-kratom-alkaloids-mechanisms-and-therapeutic-properties.html": {
-    "txid": "local-2ea382eabe58fb91",
+    "txid": "fee116923ac4ddd1c443a263a7e469a5902826532efa86867c574e5fb1d8a29c",
     "title": "Kratom Alkaloids: Mechanisms and Therapeutic Properties",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-kratom-alkaloids-mechanisms-and-therapeutic-properties.html",
     "anchored_at": "2026-12-20",
@@ -1392,18 +1392,18 @@
     "anchored_at": "2026-12-20"
   },
   "2026-09-05-ashwagandha-hpa-axis-regulation.html": {
-    "txid": "616acb50d146a557e4d78c5cea2e6e1633a77d1305a40b103c2bf1b6ea6ad0c4",
+    "txid": "a06523e1425c23551471a9f7d2a5d1d7f664c4e94a34a78e74df39914cdc2f5b",
     "title": "Ashwagandha HPA Axis Regulation",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-ashwagandha-hpa-axis-regulation.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "193c2ccd93bb1816679af344a2a9a15fac42cfe24e4abe30c11baca3eb76cf63"
+    "content_sha256": "a081c7112935db65e5e26f1c52e52a0a054271c64987fa663cb93d130d2c86dc"
   },
   "2026-09-04-huperzine-a-dream-recall-enhancement.html": {
-    "txid": "0b5920a38ac3f18e0841307196b85ab73678e1fdd3112dbdf38a8430c15c588e",
+    "txid": "7fae12608e4874f569189efb0185094b053e5d39a1d50cb8b289249bca9cb65c",
     "title": "Huperzine-A Dream Recall Enhancement",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-04-huperzine-a-dream-recall-enhancement.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "21c5246622573d85899670429fa5b24a6e075a607c2efa6908b00a9ceec2d674"
+    "content_sha256": "fc7dedee7ad500c33f403b34fcb6a8cae914dd88b95a31e2dd778497e7846289"
   },
   "2026-09-02-creatine-supplementation-protocols.html": {
     "txid": "local-410b629392b1dd74",
@@ -1413,11 +1413,11 @@
     "content_sha256": "410b629392b1dd74b6b272c305def5bb698c21f7f427b778bd2d2b1c72bc86d2"
   },
   "2026-09-04-choline-bitartrate-dream-cofactor.html": {
-    "txid": "5478279eaba3bab8d8afe34eeacafb263b3fb32c864999aa4711e1e6d763f75b",
+    "txid": "local-5776ffa4258d3fda",
     "title": "Choline Bitartrate Dream Cofactor",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-04-choline-bitartrate-dream-cofactor.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "d08f49f0a482722d1f7e4a230ed1faa43cc40383b3c042dfc7d24a1699911931"
+    "content_sha256": "5776ffa4258d3fda86c8843b742c9c410d90679c90f32d2bb602ec5c0b0b6952"
   },
   "2026-09-02-beta-alanine-endurance-mechanisms.html": {
     "txid": "b69713aa41753a6eeeae05eff675fddc13ae4b663e3cf50ad3df79505dd68cad",
@@ -1427,11 +1427,11 @@
     "content_sha256": "58cecab742c3bb1da3bd995d6e3f9fed8218e1401edfe3d1f45598c1e15ebc10"
   },
   "2026-09-04-alpha-gpc-rem-dream-intensity.html": {
-    "txid": "fa7ccd0ca5c484db1194a5b7799386d6ed71762d6af80d55b897d747d1b022eb",
+    "txid": "local-be72d6409f96ee91",
     "title": "Alpha-GPC REM Dream Intensity",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-04-alpha-gpc-rem-dream-intensity.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "cb63b68107f804eebcd8b3466b262479917d5846d95e9925c9e590772b0e0727"
+    "content_sha256": "be72d6409f96ee91a109db92b95df635e0615d5777ec41ae7495fbca312be6fd"
   },
   "2026-09-01-omega-3-spm-resolvins.html": {
     "txid": "local-dd3f2552865bdb4d",
@@ -1441,11 +1441,11 @@
     "content_sha256": "dd3f2552865bdb4d6a657ae382a95b1eaf82e8e7ae76be1709bb290a256e6688"
   },
   "2026-09-03-glycine-nac-methionine-restriction-mimetic.html": {
-    "txid": "local-a6f165388899d7f6",
+    "txid": "local-5509e5ddec666f10",
     "title": "Glycine + NAC Methionine Restriction Mimetic",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-03-glycine-nac-methionine-restriction-mimetic.html",
     "anchored_at": "2026-12-20",
-    "content_sha256": "a6f165388899d7f62328bacb5209f62491ba235a420360d81adace600b87cb78"
+    "content_sha256": "5509e5ddec666f1089fcf6ab8746e98924ff52a94e4c93c9140610dfc7fb455e"
   },
   "2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html": {
     "txid": "adc7672c464c71e72bd7e69de8cd51b28729e2135d74039f4364b43b470e9d62",
@@ -1645,14 +1645,14 @@
     "content_sha256": "01016ff74f78ec90c3eba5ee22381c852a97ddac90b525d7ed0a502513cc6072"
   },
   "2026-08-19-bacopa-monnieri-memory-enhancement.html": {
-    "txid": "local-92224a8aff71c258",
+    "txid": "63be8c4872dadff833f55c6daa837d1ad5c951559608a29679a866fbaf4c4806",
     "title": "Bacopa Monnieri Memory Enhancement",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-19-bacopa-monnieri-memory-enhancement.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "92224a8aff71c258d5fa193dede19c00fa26498a82c18c7e4073e5ecc9de57f8"
   },
   "2026-08-18-taurine-healthspan-research.html": {
-    "txid": "local-b26f711a3e8d5adb",
+    "txid": "8b5a2502fe8b82113785a398077f18efc4c0a66bc3fe947ae9509fd96ab53a00",
     "title": "Taurine Healthspan Research",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-18-taurine-healthspan-research.html",
     "anchored_at": "2026-12-20",
@@ -1679,5 +1679,117 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-16-ghk-cu-skin-permeability-enhancers-microneedle-technology-in-action.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "a7b00fd104db961fee43f2178716839e81271d04d2ba322f396790ee1c6acafa"
+  },
+  "2026-09-16-enhancing-metabolism-and-sleep-with-cold-thermogenesis-evening.html": {
+    "txid": "a6fcc8297bcc97db625ab89bcf609e0383070050036e1f7de781b3764b395311",
+    "title": "Enhancing Metabolism and Sleep with Cold Thermogenesis Eveni",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-16-enhancing-metabolism-and-sleep-with-cold-thermogenesis-evening.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "fc4dfbf55c29d5a9675eef7258c92c7503e65aa4e114c7f3ea7598db1dfeed6f"
+  },
+  "2026-09-16-dopamine-motor-control-mechanisms.html": {
+    "txid": "58fe1114bfa09c3b9a71934f47f76ac5adf2537432db406ff2d274a30c79fd29",
+    "title": "Dopamine Motor Control Mechanisms",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-16-dopamine-motor-control-mechanisms.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "8839004ff8bdee8b61a619b0754f8e9ee2821518fef3f424b44b3454961624a3"
+  },
+  "2026-09-15-optimizing-motor-control-with-dopamine.html": {
+    "txid": "8e9e1cf7c5a62263c2a3cd4f3675c9b6f9ebdedd0bb53592abe93f894cda5bf3",
+    "title": "Optimizing Motor Control with Dopamine",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-15-optimizing-motor-control-with-dopamine.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "522f153d02de92a12cf68e2ed856dde6cd53d39d5d4216c5a3e9af075cc1f9a6"
+  },
+  "2026-09-15-microneedle-enhanced-ghk-permeation-for-skin-regeneration.html": {
+    "txid": "ef58e2d015d872f05694763315e850512efb510f853032dc46a5b956f4268312",
+    "title": "Microneedle-Enhanced GHK Permeation for Skin Regeneration",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-15-microneedle-enhanced-ghk-permeation-for-skin-regeneration.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "fc68648495ebb3914dc2aa4f4beaedac389778d245a8daae2277ce395c6bb112"
+  },
+  "2026-09-15-biohacking-resilience-enhancing-cognitive-and-emotional-stability.html": {
+    "txid": "9ae3ade135f8aca197b80c392295d20c34056abfe766df527dfc10e48e87f077",
+    "title": "Biohacking Resilience: Enhancing Cognitive and Emotional Sta",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-15-biohacking-resilience-enhancing-cognitive-and-emotional-stability.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "d59d1b499d3dc3e1d3fc03d54d170e5bbc4ad7fa3456867b773112cdb9e48d83"
+  },
+  "2026-09-14-optimizing-dopamine-synthesis-for-enhanced-cognitive-and-motor.html": {
+    "txid": "017f4feb806c52a226b01cc851282b7a46be2bfa3872f07414cf32958fc9ae13",
+    "title": "Optimizing Dopamine Synthesis for Enhanced Cognitive and Mot",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-14-optimizing-dopamine-synthesis-for-enhanced-cognitive-and-motor.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "a27468d2194e1cbb5bfa4b605673dc9a3fec56d9102e88ba29427a7792bb408a"
+  },
+  "2026-09-14-neurobiological-foundations-of-faith-resilience.html": {
+    "txid": "28b090547e8a406c53dd01e592f8b11ca357fd3118388c4ce5f3a4ec9b2d0fcf",
+    "title": "Neurobiological Foundations of Faith Resilience",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-14-neurobiological-foundations-of-faith-resilience.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "6092d575acf33f575c6646dfe0e187bd6deabb22647cc8470c47bf52a6797777"
+  },
+  "2026-09-14-cold-thermogenesis-for-sleep-enhancement.html": {
+    "txid": "16b2856111461d612da3d433c8c96bb1bb2e049dae2ce06392b6e725d7e67c25",
+    "title": "Cold Thermogenesis for Sleep Enhancement",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-14-cold-thermogenesis-for-sleep-enhancement.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "fac867fe75f4f8d1a1236f36f904648b8c334ba14279a3d4eba9dd4ee1482119"
+  },
+  "2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html": {
+    "txid": "f490cbb6eccdc292c6e1ada8163ffcdd83fa860e725eef12d99e4f9a9fa91a09",
+    "title": "Maitake D-Fraction: Enhancing Immune Response with Th-1 Domi",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "71e1acd6bb562d8f8ca4ce51a7443f62d0a7c7e845480958d54f6ac5ab6a1530"
+  },
+  "2026-09-13-harnessing-lions-mane-for-enhanced-neurogenesis-and-cognitive.html": {
+    "txid": "4e4e527d00a06702e650044de4788292219755a262a4cd87f272c45b662a788c",
+    "title": "Harnessing Lions Mane for Enhanced Neurogenesis and Cognitiv",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-harnessing-lions-mane-for-enhanced-neurogenesis-and-cognitive.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "3ee27e34d39c6dc76b989536b676b961fe6be9e12cfd68284f85a11ed732873e"
+  },
+  "2026-08-18-sulforaphane-nrf2-activation.html": {
+    "txid": "local-63d3ac8cd9c48e1f",
+    "title": "Sulforaphane Nrf2 Activation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-18-sulforaphane-nrf2-activation.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "63d3ac8cd9c48e1f6a3a707a357fb0ccde3986ebcbafc805f60c31e83cb3a0d0"
+  },
+  "2026-09-13-cordyceps-sinensis-and-the-ampk-pathway-unlocking-metabolic.html": {
+    "txid": "b3eac279e2843af1daac4d1287f203d1c804a898cf909aa7326022bc3504fbaf",
+    "title": "Cordyceps Sinensis and the AMPK Pathway: Unlocking Metabolic",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-cordyceps-sinensis-and-the-ampk-pathway-unlocking-metabolic.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "0ccca01523c1df94a1162656de32014cc6c7fb02e9572379a6d083e35979c86f"
+  },
+  "2026-08-18-senolytic-fisetin-protocol.html": {
+    "txid": "local-b6d812148758fbde",
+    "title": "Senolytic Fisetin Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-18-senolytic-fisetin-protocol.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "b6d812148758fbde94290342d6b890c0ee484640b5640e0991cb337a2cd95132"
+  },
+  "2026-09-12-optimizing-morning-cortisol-with-adrenal-stimulation-and-salt.html": {
+    "txid": "local-b9d019646e5d2185",
+    "title": "Optimizing Morning Cortisol with Adrenal Stimulation and Sal",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-12-optimizing-morning-cortisol-with-adrenal-stimulation-and-salt.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "b9d019646e5d2185fa3fe992277c9cf73f3079d43683b8ef9f6fd252ea10dfaa"
+  },
+  "2026-08-17-tongkat-ali-testosterone-recovery.html": {
+    "txid": "local-de3dec178cde7d8f",
+    "title": "Tongkat Ali Testosterone Recovery",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-17-tongkat-ali-testosterone-recovery.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "de3dec178cde7d8f9ac99605d5d112712eb07520e714f2c36559fcda96a1409d"
+  },
+  "2026-08-17-compression-therapy-lymphatic-flow.html": {
+    "txid": "local-6ea1c29ad83a53fd",
+    "title": "Compression Therapy Lymphatic Flow",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-17-compression-therapy-lymphatic-flow.html",
+    "anchored_at": "2026-12-20",
+    "content_sha256": "6ea1c29ad83a53fd571a3b16704284419dfb0b1d649d5a406dd10425d531fec4"
   }
 }
