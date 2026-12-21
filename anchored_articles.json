@@ -1791,5 +1791,13 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-08-17-compression-therapy-lymphatic-flow.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "6ea1c29ad83a53fd571a3b16704284419dfb0b1d649d5a406dd10425d531fec4"
+  },
+  "2026-12-21-l-tyrosine-catecholamine-substrate-optimization-under-stress.html": {
+    "txid": "901a34f11121d6251779e7612ce06efb0ed7d7dc3bd4581901d79d9d101f90cd",
+    "title": "L-Tyrosine: Catecholamine Substrate Optimization",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-21-l-tyrosine-catecholamine-substrate-optimization-under-stress.html",
+    "published": "2026-12-21",
+    "content_sha256": "f3ba0256a0e39289ad56d36c4b967895498553cdcd859c35d7400990e83cf83d",
+    "anchored_at": "2026-12-21"
   }
 }
