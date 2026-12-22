@@ -3362,11 +3362,16 @@ class HopesAndDreamsBot:
 
     def _inject_bsv_badge(self, article_path, txid):
         """Insert FRESH ON CHAIN badge before </body>."""
-        import os
+        import os, re
         from datetime import datetime
         html = open(article_path).read()
-        if "bsv-proof-badge" in html:
-            return
+        # Remove ALL existing badge formats (old inline + new div)
+        # Inline format: [FRESH ON CHAIN: <a href="...">...</a> ]
+        html = re.sub(r'\[FRESH ON CHAIN: <a href="[^"]*"[^>]*>[^<]*</a> \]', '', html)
+        # Div format: <div class="bsv-proof-badge" ...>...</div>
+        html = re.sub(r'<div class="bsv-proof-badge"[^>]*>.*?</div>', '', html, flags=re.DOTALL)
+        # Whatsonchain div format (from sweeper)
+        html = re.sub(r'<div style="margin:16px 0;padding:10px 14px;background:rgba\(60,180,120[^>]*>.*?</div>', '', html, flags=re.DOTALL)
         date_str = datetime.now().strftime("%Y-%m-%d")
         txid_short = txid[:16] + "..."
         parts = []
