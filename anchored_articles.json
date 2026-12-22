@@ -2081,11 +2081,11 @@
     "content_sha256": "805913f5c069fec7c6aabf39860e99d2306c38282a87296c01470c2b39313223"
   },
   "2026-08-30-myofascial-release-neurophysiology.html": {
-    "txid": "local-c6ea446174234a1a",
-    "title": "2026 08 30 Myofascial Release Neurophysi",
+    "txid": "local-360124e453e68d8d",
+    "title": "Myofascial Release Neurophysiology",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-30-myofascial-release-neurophysiology.html",
     "anchored_at": "2026-12-21",
-    "content_sha256": "c6ea446174234a1a3bab73f9ea565213a8ff7fd4ef337cf8037325fb1e7ba2a7"
+    "content_sha256": "360124e453e68d8d727d5216a47f7269aadcb9b5fd93e71748b2b6a9b465e254"
   },
   "2026-08-30-collagen-elongation-mechanisms-stretching.html": {
     "txid": "local-3c484f72cc34fb4a",
@@ -2095,18 +2095,18 @@
     "content_sha256": "3c484f72cc34fb4a2c1dd92af0c811bfd78c921e41961aec235c234c223f89f2"
   },
   "2026-09-08-mechanisms-of-focus-enhancement-nootropics.html": {
-    "txid": "local-d07ea4766a0d1a4d",
+    "txid": "e051c2a9ff98e9bf38e382e68f17ba7e2c7db05840ea5afb5ffdacbe98f87a0f",
     "title": "2026 09 08 Mechanisms Of Focus Enhanceme",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-08-mechanisms-of-focus-enhancement-nootropics.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "d07ea4766a0d1a4d37a90667206bb43468e8c9b3c0fca36d291c7ac426935309"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "cfb4c606a40740d040023d5e0f3f5da8b5562de9fb0321191bd069ea947f3c0f"
   },
   "2026-07-09-noopept-synaptic-plasticity.html": {
-    "txid": "local-a285eb050485bf1a",
+    "txid": "45c2f9355fdb9fb5c347c429d129d93c1317d933416e262ba01202f5e9f3ed4d",
     "title": "2026 07 09 Noopept Synaptic Plasticity",
     "url": "https://hopes-and-dreams.ca/articles/2026-07-09-noopept-synaptic-plasticity.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "a285eb050485bf1a492affbd8b1c537c592528f4467f04206aacabf44ca54f94"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "8273499129190f8bd89236ea14839ab0917b399772e06c34acb7b1f3cdb5f0e3"
   },
   "2026-06-30-aod-9604-enhances-fat-breakdown.html": {
     "txid": "local-a1175b902df3044f",
@@ -2121,5 +2121,82 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-06-30-tyrosine-catecholamine-precursor.html",
     "anchored_at": "2026-12-21",
     "content_sha256": "1526d236ac7525fa9a92adba089c66ce4387430f8558ea5f569d3d8000a29f66"
+  },
+  "2026-06-22-tongkat-ali-testosterone-recovery.html": {
+    "txid": "local-479c6013321a3748",
+    "title": "Tongkat Ali Testosterone Recovery",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-22-tongkat-ali-testosterone-recovery.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "479c6013321a37484efc51ddef14b81ebba820feda7efe770ddd9831d932c56f"
+  },
+  "2026-06-28-wbtb-lucid-dreaming-protocol.html": {
+    "txid": "local-96126a50fed93902",
+    "title": "WBTB Lucid Dreaming Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-28-wbtb-lucid-dreaming-protocol.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "96126a50fed939027b9fdd32432df9bfafdab12ac3960fa270c3793f390c5fc7"
+  },
+  "2026-06-30-aniracetam-ampa-receptor-modulation.html": {
+    "txid": "local-117df74c7a156196",
+    "title": "Aniracetam AMPA Receptor Modulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-30-aniracetam-ampa-receptor-modulation.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "117df74c7a15619679b94d2738c9945b6e4ca4208748c7aec78f74c249df67ef"
+  },
+  "2026-10-10-optimizing-dopamine-synthesis-a-neurochemical-overview.html": {
+    "txid": "local-270dd72598f8cdd5",
+    "title": "Optimizing Dopamine Synthesis: A Neurochemical Overview",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-10-optimizing-dopamine-synthesis-a-neurochemical-overview.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "270dd72598f8cdd57566ed80ba6fab403692bbfe2cc32215303aabcfa81c0157"
+  },
+  "2026-12-22-immunomodulatory-synergy-of-trametes-versicolor-in-oncology-protocols.html": {
+    "txid": "faa34c23f1f035c40e63e95886f1801f1ea7f1211885417881fe26b9ee21f68c",
+    "title": "2026 12 22 Immunomodulatory Synergy Of T",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-immunomodulatory-synergy-of-trametes-versicolor-in-oncology-protocols.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "40ba39cfd31fbbaa8f1786f2ea24f02de643fc62929773cf1215442d58c74712"
+  },
+  "2026-05-26-kratom-tolerance-rotation.html": {
+    "txid": "7eabebcb613f7cb6bcaf81dc777be63464cc4dfcc4db321e465dc92b3191bba7",
+    "title": "Kratom Tolerance Rotation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-26-kratom-tolerance-rotation.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "95cba2efc0b55e77b3a21c5c1ad8c5da84cd36dc609450fe9b1eb5006f31a94b"
+  },
+  "2026-05-26-kratom-receptor-binding-studies.html": {
+    "txid": "4ce33f500227ff3f154fea27cf91137cfa6031400d934d411642139a3e2a94ee",
+    "title": "Kratom Receptor Binding Studies",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-26-kratom-receptor-binding-studies.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "6455016091b94679b80207be37324507fc88c6b315abef3053a7fc63028fb9bf"
+  },
+  "2026-05-26-kratom-harm-reduction-framework.html": {
+    "txid": "18100c0db3d0f076918a4915db07a36506c64a14c023ee80164faff07948f937",
+    "title": "Kratom Harm Reduction Framework",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-26-kratom-harm-reduction-framework.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "15836398947250320e7120dbdb96df70952b33a6a82f93df808325fa8cbb5d35"
+  },
+  "2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html": {
+    "txid": "f1c5ad09fc301f59ab3384d8e38a4f98c63d8d9ecf3d7d37b527a4a33f4b8750",
+    "title": "2026 12 22 Nanofat Platelet Stem Cell Re",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "42b1908bfbde4168a80cbc28edd746aa3db5194e3c1e5705ceda062a66532151"
+  },
+  "2026-05-25-senolytic-fisetin-protocol.html": {
+    "txid": "b6a3a5550976e9c346ff3eaa6a12c9a1aa24ea3b7e6274bc61494e94b1007ba2",
+    "title": "Senolytic Fisetin Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-25-senolytic-fisetin-protocol.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "483f4607bf693ec6c84c0fef3409398d1eb1201fe369eb698ad46182efde6672"
+  },
+  "2026-05-25-hyperbaric-oxygen-telomere-studies.html": {
+    "txid": "34e13e14b7fa3e6d68e4e9e680ef0a84ebdd40972f0a81383b33a6bf15ed5c88",
+    "title": "Hyperbaric Oxygen Telomere Studies",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-25-hyperbaric-oxygen-telomere-studies.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "12e21103e1f545dbd1b0aca6da2f08a578aba2827c9df9876e6aa4192aef2e26"
   }
 }
