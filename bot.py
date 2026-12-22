@@ -3309,9 +3309,21 @@ class HopesAndDreamsBot:
                 return os.path.getmtime(p) if os.path.exists(p) else 0
             todo = dict(sorted(todo.items(), key=lambda x: _mtime(x[0]), reverse=True))
 
+            # Pre-check: wallet must have a confirmed UTXO this cycle.
+            # UTXOs confirm ~every 10 min; pacing the sweeper to 3/cycle
+            # keeps us under the 50/hr anchor rate limit and avoids burning
+            # rate hits on articles the wallet can't pay for yet.
+            try:
+                self._get_payment_token(
+                    os.environ.get("DSDA_API_URL", "https://api.ds-da.ca"),
+                    force=True)
+            except Exception as te:
+                print(f"[ANCHOR-RETRY] No token available (wallet exhausted / rate limited), skipping cycle: {te}")
+                return
+
             print(f"[ANCHOR-RETRY] Found {len(todo)} article(s) needing real anchor...")
             fixed = 0
-            for key, entry in list(todo.items())[:10]:  # max 10 per cycle
+            for key, entry in list(todo.items())[:3]:  # max 3 per cycle (UTXO-paced)
                 article_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles", key)
                 if not os.path.exists(article_path):
                     continue
