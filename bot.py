@@ -3278,7 +3278,7 @@ class HopesAndDreamsBot:
         """
         import json, os, re, time, glob
         try:
-            store_path = os.path.join(self.base_dir, "anchored_articles.json")
+            store_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "anchored_articles.json")
             store = {}
             if os.path.exists(store_path):
                 store = json.load(open(store_path))
@@ -3290,7 +3290,7 @@ class HopesAndDreamsBot:
                     todo[k] = v
 
             # Pass 2: article files not in manifest at all
-            articles_dir = os.path.join(self.base_dir, "articles")
+            articles_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles")
             for f in glob.glob(os.path.join(articles_dir, "*.html")):
                 key = os.path.basename(f)
                 if key not in store:
@@ -3305,14 +3305,14 @@ class HopesAndDreamsBot:
 
             # Process most-recent-first (sort by file mtime desc)
             def _mtime(k):
-                p = os.path.join(self.base_dir, "articles", k)
+                p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles", k)
                 return os.path.getmtime(p) if os.path.exists(p) else 0
             todo = dict(sorted(todo.items(), key=lambda x: _mtime(x[0]), reverse=True))
 
             print(f"[ANCHOR-RETRY] Found {len(todo)} article(s) needing real anchor...")
             fixed = 0
             for key, entry in list(todo.items())[:10]:  # max 10 per cycle
-                article_path = os.path.join(self.base_dir, "articles", key)
+                article_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "articles", key)
                 if not os.path.exists(article_path):
                     continue
                 title = entry.get("title", key[:40])
