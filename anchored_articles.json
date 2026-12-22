@@ -2592,7 +2592,7 @@
     "content_sha256": "1fcf77ad6cf858478f9c0e9868cc45734ddbc9c37fed53edda551c270a054410"
   },
   "2026-08-12-lucid-dreaming-cognitive-tool.html": {
-    "txid": "local-b661a760cf1ab706",
+    "txid": "c2b4b3ed2e4653096ac2ce46af78be0d3557d90ea54d8e1bf17ba5c3cf99c80d",
     "title": "Lucid Dreaming Cognitive Tool",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-12-lucid-dreaming-cognitive-tool.html",
     "anchored_at": "2026-12-22",
@@ -2612,18 +2612,46 @@
     "anchored_at": "2026-12-22",
     "content_sha256": "3001c0c5f696d8fe658e173637f8108b4ac614936540851320c62fd7105b698e"
   },
-  "2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html": {
-    "txid": "local-2e6f9835f68b28b9",
-    "title": "Nanofat Platelet Stem Cell Regeneration",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "2e6f9835f68b28b9069527ffe4bd8dde114a3aeeb56b54a96efe9ee5f8629e1b"
-  },
   "2026-05-21-wbtb-lucid-dreaming-protocol.html": {
     "txid": "local-a42003f8ce60e242",
     "title": "WBTB Lucid Dreaming Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-21-wbtb-lucid-dreaming-protocol.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "a42003f8ce60e242da6a78d56ef389083ae1bbe994881838a81641a6a4d7b7b3"
+  },
+  "2026-05-31-reishi-immune-modulation.html": {
+    "txid": "local-ba3f2bf3266a83e1",
+    "title": "Reishi Immune Modulation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-31-reishi-immune-modulation.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "ba3f2bf3266a83e17c4fe6cdff3c533bf26de4ac274d4b8de2647ebe99ef3bc4"
+  },
+  "2026-08-12-dream-conscious-investigation.html": {
+    "txid": "2c08c2262534991370dd3ed9d5ad7712a5a404bb45a10f8b832bef4da4031797",
+    "title": "Dream Conscious Investigation",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-12-dream-conscious-investigation.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "f8c7ba38fd23dabe0a74e093601b48e6da5bc12a888b5c804397217ed1878ec6"
+  },
+  "2026-08-11-yoga-asanas-flexibility-range-motion.html": {
+    "txid": "35108fe4fbb73a9ef88585a73e4ef3cd85a3ffdaa245e5856fdd39de261e0542",
+    "title": "Yoga Asanas Flexibility Range Motion",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-11-yoga-asanas-flexibility-range-motion.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "2886776d9621ec6d98a736c77995530de77728f80bf888b24397bfa95a068e24"
+  },
+  "2026-08-11-prana-circulation-life-force-pathway.html": {
+    "txid": "local-374c6f4b232aec0b",
+    "title": "Prana Circulation Life Force Pathway",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-11-prana-circulation-life-force-pathway.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "374c6f4b232aec0bd98d4d3cc4519b9105dd63693ea074a7ce0c0c1d5334b7f7"
+  },
+  "2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html": {
+    "txid": "local-21b86b4d1e3aa0ec",
+    "title": "Nanofat Platelet Stem Cell Regeneration",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "21b86b4d1e3aa0ec1a7bbf3dbb5b663ea5e17a5de25bfe68723b213387081be5"
   }
 }

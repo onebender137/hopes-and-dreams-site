@@ -3233,9 +3233,11 @@ class HopesAndDreamsBot:
                         print("[ANCHOR] No txid in response: %s" % result)
                 except urllib.error.HTTPError as e:
                     if e.code == 429:
-                        wait = min(30, 1 + attempt * 3)
-                        print("[ANCHOR] Rate limited (429), retrying in %ds (attempt %d/4)" % (wait, attempt + 1))
-                        time.sleep(wait)
+                        # Hourly window is exhausted — in-window retries are
+                        # pointless and burn rate hits. Bail out; the 5-min
+                        # sweeper retries next cycle with a fresh window.
+                        print("[ANCHOR] Rate limited (429) — bailing out, sweeper will retry next cycle")
+                        break
                     elif e.code == 402:
                         # Token expired / balance too low — refresh the token + retry
                         print("[ANCHOR] 402 (payment token), refreshing + retrying (attempt %d/4)" % (attempt + 1))
@@ -3250,7 +3252,12 @@ class HopesAndDreamsBot:
                             print("[ANCHOR] token refresh failed: %s" % te)
                         time.sleep(1 + attempt)
                     else:
-                        print("[ANCHOR] HTTP %d: %s (retrying)" % (e.code, e.reason))
+                        body = ""
+                        try:
+                            body = e.read().decode()[:300]
+                        except Exception:
+                            pass
+                        print("[ANCHOR] HTTP %d: %s (retrying) %s" % (e.code, e.reason, body))
                         time.sleep(1 + attempt)
                 except Exception as e:
                     print("[ANCHOR] Unexpected error (retrying): %s" % e)
