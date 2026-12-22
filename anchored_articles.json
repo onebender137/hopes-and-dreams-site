@@ -275,13 +275,6 @@
     "anchored_at": "2026-11-20",
     "content_sha256": "700c4660e690f42f06c52298ae45d9999bb379a7361149f4ed35c403f692ddc6"
   },
-  "2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html": {
-    "txid": "ff519e0626f47909f4680e9b7f7f88f425fef0f0a9d29ab91a124c41b8adfa83",
-    "title": "Asprey Mitochondrial Dynamics: Reversing SAMD via Biochemical",
-    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html",
-    "anchored_at": "2026-11-20",
-    "content_sha256": "8d19609e017af68a288e5d2e004196e6b9a2464461a793dbdcb4cebd36bc73f7"
-  },
   "2026-11-21-ligand-purity-and-pharmacokinetic-optimization-in-low-dose-oral.html": {
     "txid": "a741487f06ff06f9716f66b830c3baaecaa080194133d3d5a11c20abf0728b92",
     "title": "Ligand Purity and Pharmacokinetic Optimization in Low-Dose Oral",
@@ -456,13 +449,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-01-optimizing-glutaminergic-signaling-and-receptor-kinetics-in-nootropic.html",
     "anchored_at": "2026-12-01",
     "content_sha256": "a5d428cad8bddb0919427bb56a879535773bf1c22ab8c7287d70a025c488435c"
-  },
-  "2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html": {
-    "txid": "93c03c27122bcef50cf39e0d776e9477678910ee1996b98bfc97c63edbcf4878",
-    "title": "Lingzi Mushroom Anticancer Complementary Therapy: Beta-Glucan",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html",
-    "anchored_at": "2026-12-02",
-    "content_sha256": "2eed2961926dcd839eede8d3f7126520a9818899f5d3e1de65bf11784d481eed"
   },
   "2026-12-02-nutmeg-natural-sugar-oneirogenic-timing-modulating-glycemia-for.html": {
     "txid": "e0cbbcabb5225f91c367b483e69f08bd9607b59d8661cce31cc37c9770f5c866",
@@ -998,33 +984,12 @@
     "content_sha256": "29d331f7262869be9494efda06986e310af632e7b3828978e3fe99d27320c342",
     "tier": "premium"
   },
-  "2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html": {
-    "txid": "f74360dfd0511bc4a8e399088449cdca0f27933e4678ab1f9710c0df1c5094dc",
-    "title": "Harnessing Dopamine Systems for Enhanced Reward Behavior",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "5ed4b2daefa0de5c0232051a8e38bfc47692a2bf0727b0bcbfc1c25cf06c32cf"
-  },
   "2026-09-28-optimizing-resilience-and-emotional-stability-through-biohacking.html": {
     "txid": "626fb041f45487f52e373623787fe3e01be3db5c35eb34f990b4b9f21ec680f7",
     "title": "Optimizing Resilience and Emotional Stability Through Biohac",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-28-optimizing-resilience-and-emotional-stability-through-biohacking.html",
     "anchored_at": "2026-12-19",
     "content_sha256": "c9b8a5ca67a029644665b3ce269f1cfebd95107deda96940c57b8e36f7083da6"
-  },
-  "2026-09-28-optimizing-body-temperature-drop-before-sleep.html": {
-    "txid": "1176afc4c26e8179ac92529d1361183d91d5cc8e9d7789233a0c321826601c52",
-    "title": "Optimizing Body Temperature Drop Before Sleep",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-28-optimizing-body-temperature-drop-before-sleep.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "35c2d2ede36b3052debb76250dd579b4354c3c4fd0f07fd7727aa5d2d3ce3b5b"
-  },
-  "2026-09-26-microneedle-ghk-cu-absorption-boost-enhancing-skin-regeneration-and.html": {
-    "txid": "92832a51244244901f45ec41657b3748523657df23672885bd840d7fe4cd8bfd",
-    "title": "Microneedle GHK-Cu Absorption Boost: Enhancing Skin Regenera",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-26-microneedle-ghk-cu-absorption-boost-enhancing-skin-regeneration-and.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "4fb494ac39fdc8fedb9aa92c1578ca0d5489d9d40ea78fdfab82c83b910c2a6d"
   },
   "2026-09-25-repairing-neurological-disease-with-nootropics.html": {
     "txid": "local-731e4f2376a4f4e5",
@@ -1068,13 +1033,6 @@
     "anchored_at": "2026-12-19",
     "content_sha256": "8ba15b2c16afa1e81ef20d02f25c0e8340999975c51cd2b91cfcb8d5e78f3307"
   },
-  "2026-09-29-mechanics-and-protocols-of-dmt-iv-injection.html": {
-    "txid": "741ff6319e5bcd37d2cf6f5755cd22aa1a4f97b0766b839e98f5cf5ff8897487",
-    "title": "Mechanics and Protocols of DMT IV Injection",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-29-mechanics-and-protocols-of-dmt-iv-injection.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "b127fb8e0519f188699ae42630b0181ac90e22711305d184a2dd9696f678bd8b"
-  },
   "2026-09-25-enhancing-cognitive-function-with-sigma-1-receptor-agonism.html": {
     "txid": "local-fc08b13f365f5ed7",
     "title": "Enhancing Cognitive Function with Sigma-1 Receptor Agonism",
@@ -1095,13 +1053,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-19-hydrostatic-adrenal-modulation-via-supine-wall-inversion.html",
     "anchored_at": "2026-12-19",
     "content_sha256": "02ee3f44cf1886b186cba64769a0362120b5e820de2647c00e181d4d635239f1"
-  },
-  "2026-09-27-optimizing-energy-metabolism-with-carnitine-acyltransferases.html": {
-    "txid": "258df6576720994d9b191e23385b372517509c298b25a31678ad0b0abb091bc1",
-    "title": "Optimizing Energy Metabolism with Carnitine Acyltransferases",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-27-optimizing-energy-metabolism-with-carnitine-acyltransferases.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "c9bbf330f6db5ab21c6a8910f89366667920b727f599b23f33b6905518e31276"
   },
   "2026-09-24-neuromodulatory-effects-of-nicotine-cognitive-enhancement-and.html": {
     "txid": "local-9b6a60bda06609cf",
@@ -1145,13 +1096,6 @@
     "anchored_at": "2026-12-20",
     "content_sha256": "45cb3ca4ce80f8901c982d3dff2e47a628a553afad2f311a9abb779aa1db8b28"
   },
-  "2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html": {
-    "txid": "08b804fa829c4e99ebd6ccf32dbc29baf0b87bb5c7880b066e1ef19cc6c8d77a",
-    "title": "5-HT2A Agonism and Cortical Signal Modulation in DMT",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "6bdf995270499c9ef5b28eca154fa81895b6cabf9e9679e3d486e5a04fcdecf0"
-  },
   "2026-09-23-optimizing-ghk-derivatives-for-enhanced-skin-regeneration.html": {
     "txid": "local-4e93aa240a23b05b",
     "title": "Optimizing GHK Derivatives for Enhanced Skin Regeneration",
@@ -1172,13 +1116,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-22-ghk-cu-the-skin-regeneration-protocol.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "5b07440be698a715edc35851babd069e6a80cc5e8f964ff4cdcefdeb89bfdf31"
-  },
-  "2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html": {
-    "txid": "de9ed05889e8295601b13ae23edf0ce55c46d152b6b9426c762684d6fc2701e5",
-    "title": "Nootropic Modulation of Neuroinflammation and Metabolic Sign",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "a7d0ca1a61d07cd567cd33d4349d634bae464949f3ced977a3e6feeaeca19e0a"
   },
   "2026-09-22-ghk-cu-the-skin-regeneration-pathway.html": {
     "txid": "local-86f9b8ee2ff1885d",
@@ -1207,27 +1144,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-21-kratoms-weight-loss-mechanism.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "c9dca7b2cef47f022b92678d8f9a25b093e7cc2e52eb681644c4a7c1f426a53e"
-  },
-  "2026-12-18-modulating-load-velocity-the-3-1-periodization-paradigm-for.html": {
-    "txid": "053cf8cf210e42db063bae5846bdc0f3cbbaede1af101f257e824e45648c13aa",
-    "title": "Modulating Load Velocity: The 3:1 Periodization Paradigm for",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-18-modulating-load-velocity-the-3-1-periodization-paradigm-for.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "72c1b975e8056bb197e8bb1f005f121beef91c7f551d387ac3a07b8a9e5d055b"
-  },
-  "2026-09-21-kratoms-impact-on-sexual-function-the-mechanism-and.html": {
-    "txid": "3f977f97df52308944ee534f0e86110fc24e8ee78d2a6f7a787939ad3dad34be",
-    "title": "Kratoms Impact on Sexual Function: The Mechanism and",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-21-kratoms-impact-on-sexual-function-the-mechanism-and.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "38c8b4a2d69334846ea5d4848cdaa4abd327480d55cd51bbd1e0cd8906ddd45c"
-  },
-  "2026-09-21-dopamines-role-in-the-brains-reward-system.html": {
-    "txid": "efedb116bea75a2e58f640de84584175462325fe236fe0a8f929ee80398daf32",
-    "title": "Dopamines Role in the Brains Reward System",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-21-dopamines-role-in-the-brains-reward-system.html",
-    "anchored_at": "2026-12-19",
-    "content_sha256": "aa2b7f33cff0f72e42913bdf066b4e84e497d3161a29d36d910720e504d4c24d"
   },
   "2026-12-18-methylation-epigenetic-regulation-of-mitochondrial-dna.html": {
     "txid": "local-8c0d91dac96e0b25",
@@ -1284,13 +1200,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-19-optimizing-mitochondrial-electron-transport-chain-activity.html",
     "anchored_at": "2026-12-21",
     "content_sha256": "32e18d4242f497d455c3efb27edcc6a37c64bf91fa118c2b0c085d53121e0495"
-  },
-  "2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html": {
-    "txid": "c92cc18d76cc097f0cbed78e50190eb9be72323643fa1b221aab7e34e55bc328",
-    "title": "DMT Sixth Sense Perception: Exploring Alternate Neural Modal",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "daeedc88d7eac5373cbcca62c4c21b61ae596a524f86750f7c27fa3314af3c4d"
   },
   "2026-10-31-nanofat-platelet-stem-cell-regeneration-paracrine-signaling-and.html": {
     "txid": "local-fd48d98d1329f4b2",
@@ -1377,11 +1286,11 @@
     "content_sha256": "eab8b9a6b085438117eb19cfaff9d6849e14323ffd5221fcb5d2114e3f14875d"
   },
   "2026-09-05-kratom-alkaloids-mechanisms-and-therapeutic-properties.html": {
-    "txid": "local-5c78c4bf45a0cfb4",
+    "txid": "local-cdd1d86c5cedae73",
     "title": "Kratom Alkaloids: Mechanisms and Therapeutic Properties",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-kratom-alkaloids-mechanisms-and-therapeutic-properties.html",
     "anchored_at": "2026-12-21",
-    "content_sha256": "5c78c4bf45a0cfb4515cd8dc8aa9b82db6fa6d8fafaa56413302241b0b1dfa7b"
+    "content_sha256": "cdd1d86c5cedae732fc95ea5b999d1de5082cc6885a4b7fb1b4e31d30702a727"
   },
   "2026-12-20-nac-redox-precision-glutamate-homeostasis-and-pharmacokinetic.html": {
     "txid": "a46b881aa57cf56a236203ea12dd29f1e754ca4d0211582ea141f42bc0f75ead",
@@ -1616,13 +1525,6 @@
     "anchored_at": "2026-12-20",
     "content_sha256": "dda6cedae25eae603a8aa1edc42355088cf5e0dae9d36499085c1ed5ad0a69b9"
   },
-  "2026-08-30-myofascial-release-neurophysiology.html": {
-    "txid": "6ae610afa3abdef49ca99086c6fe7ea3144ce771ccfb472f408679bf5df8fac3",
-    "title": "Myofascial Release Neurophysiology",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-30-myofascial-release-neurophysiology.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "536c56c78f8c5f696ae753103b9cfbc3b9996b2a4eb0307670d64ae1d2176ab6"
-  },
   "2026-10-25-prefrontal-cortical-activation-and-rem-sleep-architecture-in-lucid.html": {
     "txid": "local-2c6311c250c0b4a0",
     "title": "Prefrontal Cortical Activation and REM-Sleep Architecture in",
@@ -1636,13 +1538,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-taurine-gaba-a-modulation.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "fd001b253996d4ac19fe1e4af31b87781b8d0a818e57decaac2678aee73bceb1"
-  },
-  "2026-08-30-collagen-elongation-mechanisms-stretching.html": {
-    "txid": "71fd32bb53d8a688328278184eec47ecdede083d262df92a1fd7f8f7d5f7a882",
-    "title": "Collagen Elongation Mechanisms Stretching",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-30-collagen-elongation-mechanisms-stretching.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "01016ff74f78ec90c3eba5ee22381c852a97ddac90b525d7ed0a502513cc6072"
   },
   "2026-08-19-bacopa-monnieri-memory-enhancement.html": {
     "txid": "63be8c4872dadff833f55c6daa837d1ad5c951559608a29679a866fbaf4c4806",
@@ -1664,14 +1559,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-25-neuromodulation-via-exercise-induced-neurogenesis-and-endocannabinoid.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "b7d24cb3cdd6912f3c145bfc5c9ed3122f920889a36ddd86c5d0e1b36c5cacd8"
-  },
-  "2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html": {
-    "txid": "f1a3adaf710e5fa3a6a924003ef16551bbd4078d86a8cb8538e909ce0fe093cc",
-    "title": "Reclassifying Aging: Modifiable Physiology",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html",
-    "published": "2026-12-20",
-    "content_sha256": "18a7db196746ae5da191f291eb6a79d9db054eb2d5897d887ba9f848c4795ff0",
-    "anchored_at": "2026-12-20"
   },
   "2026-09-16-ghk-cu-skin-permeability-enhancers-microneedle-technology-in-action.html": {
     "txid": "16517cf1aa29ea35862a232e77382fc38b521bedbd4181f7500033a6960a3673",
@@ -1735,13 +1622,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-14-cold-thermogenesis-for-sleep-enhancement.html",
     "anchored_at": "2026-12-20",
     "content_sha256": "fac867fe75f4f8d1a1236f36f904648b8c334ba14279a3d4eba9dd4ee1482119"
-  },
-  "2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html": {
-    "txid": "f490cbb6eccdc292c6e1ada8163ffcdd83fa860e725eef12d99e4f9a9fa91a09",
-    "title": "Maitake D-Fraction: Enhancing Immune Response with Th-1 Domi",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "71e1acd6bb562d8f8ca4ce51a7443f62d0a7c7e845480958d54f6ac5ab6a1530"
   },
   "2026-09-13-harnessing-lions-mane-for-enhanced-neurogenesis-and-cognitive.html": {
     "txid": "4e4e527d00a06702e650044de4788292219755a262a4cd87f272c45b662a788c",
@@ -1862,20 +1742,6 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-15-enhancing-cognitive-function-with-nootropics.html",
     "anchored_at": "2026-12-21",
     "content_sha256": "f7343e81feb6b2e434b19bf8d195a2cad24c5448a578e2dd2b4eababa357859a"
-  },
-  "2026-09-08-mechanisms-of-focus-enhancement-nootropics.html": {
-    "txid": "a7078429f7080ddf409f9d20df9f862519fb63fb000ded17121ef2ee198ac8c1",
-    "title": "Mechanisms of Focus Enhancement Nootropics",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-08-mechanisms-of-focus-enhancement-nootropics.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "a4c26d57ac7a7cb500b65e10d67ca7cf87a8e4b9f8470d5165edc53964ccda11"
-  },
-  "2026-07-09-noopept-synaptic-plasticity.html": {
-    "txid": "72fe1fe1ea9c55556a78de619dd73de988a26f66daf09b883eff9ddab2e97824",
-    "title": "Noopept Synaptic Plasticity",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-09-noopept-synaptic-plasticity.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "d8b2b99f2207bf97c86d854f785faae7fdb42b9777384ce0e94c24cc80a1b263"
   },
   "2026-07-17-haritaki-ancient-antioxidant-powerhouse.html": {
     "txid": "local-5f5bdf91779253e0",
@@ -2025,13 +1891,6 @@
     "anchored_at": "2026-12-21",
     "content_sha256": "e0164d7a6fdb22cb15a23ec83275a8661807676eca4ed133bcb4f56113a8e0f7"
   },
-  "2026-06-30-tyrosine-catecholamine-precursor.html": {
-    "txid": "09affaa935f6688dc776d751db011059125d443a0f0e64ad1594f8b516c68a16",
-    "title": "Tyrosine Catecholamine Precursor",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-30-tyrosine-catecholamine-precursor.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "c58f18a86c61e5a7faf4a34f7356977670b3ee4003d13941744c7470ebe970a7"
-  },
   "2026-06-29-senotherapeutic-drug-targets-scaps.html": {
     "txid": "ca1ae6bc1b9915ad76d55834046904d1324a8b7bb20cc19bae88ab535afba423",
     "title": "Senotherapeutic Drug Targets SCAPs",
@@ -2101,5 +1960,166 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-11-mitragynine-neuroprotective-effects.html",
     "anchored_at": "2026-12-21",
     "content_sha256": "d7adadc9fad8f45076d5b6bbad536913558cdedeabc0c1573935012d8b155724"
+  },
+  "2026-10-06-the-neurotransmitter-dynamics-of-kratom-on-sexual-function.html": {
+    "txid": "local-4e6e090d9bb2521e",
+    "title": "2026-10-06-the-neurotransmitter-dynamics",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-06-the-neurotransmitter-dynamics-of-kratom-on-sexual-function.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "4e6e090d9bb2521e197781fcedd8df20461fa2ae9d5c5c32b83aa9be0d8d6ff9"
+  },
+  "2026-06-29-monday-morning-yoga-metrix-boosters.html": {
+    "txid": "local-b912df069a44f77a",
+    "title": "Monday Morning Yoga Metrix Boosters",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-29-monday-morning-yoga-metrix-boosters.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "b912df069a44f77adb00c1e4e367dbb8a9d3cc14dc07ff64bdcefa14a2e3a94b"
+  },
+  "2026-10-02-l-dopa-overdose-risks-in-parkinson-s-disease.html": {
+    "txid": "local-be106008c0a325c2",
+    "title": "2026-10-02-l-dopa-overdose-risks-in-park",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-02-l-dopa-overdose-risks-in-parkinson-s-disease.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "be106008c0a325c2cf6c2a539c7363842d0de7e032e032cc023c1800ff479f2f"
+  },
+  "2026-10-04-mhc-peptide-binding-groove-variability.html": {
+    "txid": "local-76d92b1b6353867f",
+    "title": "2026-10-04-mhc-peptide-binding-groove-va",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-04-mhc-peptide-binding-groove-variability.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "76d92b1b6353867f89c820c9675b971b1ce754fe06c91c2abb4f2bee8933955a"
+  },
+  "2026-10-02-enhancing-atp-production-with-cordyceps-sinensis.html": {
+    "txid": "local-5dbd144b26aba766",
+    "title": "2026-10-02-enhancing-atp-production-with",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-02-enhancing-atp-production-with-cordyceps-sinensis.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "5dbd144b26aba766413ac6aa3ed2b6771ce3915956a57083b47fa28563c0adef"
+  },
+  "2026-10-04-adaptogenic-properties-of-cordyceps-sinensis.html": {
+    "txid": "local-49072d067cea9814",
+    "title": "2026-10-04-adaptogenic-properties-of-cor",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-04-adaptogenic-properties-of-cordyceps-sinensis.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "49072d067cea9814752aee002b487b72c747c7aaecfe44823bf9116af29a9a0e"
+  },
+  "2026-06-30-magnesium-l-threonate-enhances-brain-function.html": {
+    "txid": "local-8855a739a6d8c9b4",
+    "title": "Magnesium L-Threonate Enhances Brain Function",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-30-magnesium-l-threonate-enhances-brain-function.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "8855a739a6d8c9b472e747085551be8fb5cafb288639f46ee461bf881986b8a1"
+  },
+  "2026-10-03-pharmacology-of-dmt-metabolism-in-ayahuasca.html": {
+    "txid": "local-6eca4a544e2fed8e",
+    "title": "2026-10-03-pharmacology-of-dmt-metabolis",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-03-pharmacology-of-dmt-metabolism-in-ayahuasca.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "6eca4a544e2fed8ea09ed0ff30fcef25b048850fc4324126414efc6f575cf60e"
+  },
+  "2026-10-05-mitochondrial-h-sup-sup-gradient-and-atp-synthesis-mechanism-and.html": {
+    "txid": "local-5f2debf3793d5b5f",
+    "title": "2026-10-05-mitochondrial-h-sup-sup-gradi",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-05-mitochondrial-h-sup-sup-gradient-and-atp-synthesis-mechanism-and.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "5f2debf3793d5b5fa2ce722de7900096e0fd63e48385cbdb3e65c08e316288ed"
+  },
+  "2026-10-01-dopamine-synthesis-pathway-optimizing-neurotransmitter-levels.html": {
+    "txid": "local-50cd232a405fd1b2",
+    "title": "2026-10-01-dopamine-synthesis-pathway-op",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-01-dopamine-synthesis-pathway-optimizing-neurotransmitter-levels.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "50cd232a405fd1b20a5f4fa9721a1db3b8883bc907e024599d837122c4dc763f"
+  },
+  "2026-06-23-apigenin-anxiolytic-pathway.html": {
+    "txid": "local-d76062584fa52b84",
+    "title": "Apigenin Anxiolytic Pathway",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-23-apigenin-anxiolytic-pathway.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "d76062584fa52b84653a2c68ba71b43f2a550a91ad4353d224d244f0bc02db4a"
+  },
+  "2026-09-28-optimizing-body-temperature-drop-before-sleep.html": {
+    "txid": "local-26ef95a9616d518a",
+    "title": "2026 09 28 Optimizing Body Temperature D",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-28-optimizing-body-temperature-drop-before-sleep.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "26ef95a9616d518ac29f7ebc523c08032c837e78a07cae0c7e417549336fb792"
+  },
+  "2026-06-29-dmt.html": {
+    "txid": "local-5fef4bf03c8e5fff",
+    "title": "DMT",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-29-dmt.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "5fef4bf03c8e5fffa63aa7b0913a654b21b2bf71364f67672451f69916d5cf12"
+  },
+  "2026-09-26-microneedle-ghk-cu-absorption-boost-enhancing-skin-regeneration-and.html": {
+    "txid": "local-47d432d956867c51",
+    "title": "2026 09 26 Microneedle Ghk Cu Absorption",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-26-microneedle-ghk-cu-absorption-boost-enhancing-skin-regeneration-and.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "47d432d956867c5114d378d772483b841b4fa098a2bb3418e6e0fb02cf6d9e55"
+  },
+  "2026-09-29-mechanics-and-protocols-of-dmt-iv-injection.html": {
+    "txid": "local-aa2adc4edf0e38ae",
+    "title": "2026 09 29 Mechanics And Protocols Of Dm",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-29-mechanics-and-protocols-of-dmt-iv-injection.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "aa2adc4edf0e38ae83e568238319a10e5ed1d76b4db2f8a11d0754940447a5c5"
+  },
+  "2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html": {
+    "txid": "local-9df028ba5c8bc941",
+    "title": "2026 12 18 Nootropic Modulation Of Neuro",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "9df028ba5c8bc9414ad700a5fc3fdf41cfe7652f6794e6b2c9f9aa5897f60137"
+  },
+  "2026-09-21-dopamines-role-in-the-brains-reward-system.html": {
+    "txid": "local-805913f5c069fec7",
+    "title": "2026 09 21 Dopamines Role In The Brains ",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-21-dopamines-role-in-the-brains-reward-system.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "805913f5c069fec7c6aabf39860e99d2306c38282a87296c01470c2b39313223"
+  },
+  "2026-08-30-myofascial-release-neurophysiology.html": {
+    "txid": "local-c6ea446174234a1a",
+    "title": "2026 08 30 Myofascial Release Neurophysi",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-30-myofascial-release-neurophysiology.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "c6ea446174234a1a3bab73f9ea565213a8ff7fd4ef337cf8037325fb1e7ba2a7"
+  },
+  "2026-08-30-collagen-elongation-mechanisms-stretching.html": {
+    "txid": "local-3c484f72cc34fb4a",
+    "title": "2026 08 30 Collagen Elongation Mechanism",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-30-collagen-elongation-mechanisms-stretching.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "3c484f72cc34fb4a2c1dd92af0c811bfd78c921e41961aec235c234c223f89f2"
+  },
+  "2026-09-08-mechanisms-of-focus-enhancement-nootropics.html": {
+    "txid": "local-d07ea4766a0d1a4d",
+    "title": "2026 09 08 Mechanisms Of Focus Enhanceme",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-08-mechanisms-of-focus-enhancement-nootropics.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "d07ea4766a0d1a4d37a90667206bb43468e8c9b3c0fca36d291c7ac426935309"
+  },
+  "2026-07-09-noopept-synaptic-plasticity.html": {
+    "txid": "local-a285eb050485bf1a",
+    "title": "2026 07 09 Noopept Synaptic Plasticity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-09-noopept-synaptic-plasticity.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "a285eb050485bf1a492affbd8b1c537c592528f4467f04206aacabf44ca54f94"
+  },
+  "2026-06-30-aod-9604-enhances-fat-breakdown.html": {
+    "txid": "local-a1175b902df3044f",
+    "title": "Aod-9604 Enhances Fat Breakdown",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-30-aod-9604-enhances-fat-breakdown.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "a1175b902df3044fbafef72f7e2bdf811369a8530e748b7eceb819a47c3be3a9"
+  },
+  "2026-06-30-tyrosine-catecholamine-precursor.html": {
+    "txid": "local-1526d236ac7525fa",
+    "title": "2026 06 30 Tyrosine Catecholamine Precur",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-30-tyrosine-catecholamine-precursor.html",
+    "anchored_at": "2026-12-21",
+    "content_sha256": "1526d236ac7525fa9a92adba089c66ce4387430f8558ea5f569d3d8000a29f66"
   }
 }
