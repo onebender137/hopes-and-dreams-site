@@ -1645,11 +1645,11 @@
     "content_sha256": "0ccca01523c1df94a1162656de32014cc6c7fb02e9572379a6d083e35979c86f"
   },
   "2026-08-18-senolytic-fisetin-protocol.html": {
-    "txid": "local-b6d812148758fbde",
+    "txid": "local-c023800f7da0202a",
     "title": "Senolytic Fisetin Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-18-senolytic-fisetin-protocol.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "b6d812148758fbde94290342d6b890c0ee484640b5640e0991cb337a2cd95132"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "c023800f7da0202ab101db383c2d577e372cb7e6a8294ffebde20d9290c4431f"
   },
   "2026-09-12-optimizing-morning-cortisol-with-adrenal-stimulation-and-salt.html": {
     "txid": "local-b9d019646e5d2185",
@@ -2618,5 +2618,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "2e6f9835f68b28b9069527ffe4bd8dde114a3aeeb56b54a96efe9ee5f8629e1b"
+  },
+  "2026-05-21-wbtb-lucid-dreaming-protocol.html": {
+    "txid": "local-a42003f8ce60e242",
+    "title": "WBTB Lucid Dreaming Protocol",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-21-wbtb-lucid-dreaming-protocol.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "a42003f8ce60e242da6a78d56ef389083ae1bbe994881838a81641a6a4d7b7b3"
   }
 }
