@@ -2178,13 +2178,6 @@
     "anchored_at": "2026-12-22",
     "content_sha256": "51c4bd7cc658e5ff022895e48b6c6c8aa71b05a9d7c8d5d2581d9a1d0939e821"
   },
-  "2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html": {
-    "txid": "f1c5ad09fc301f59ab3384d8e38a4f98c63d8d9ecf3d7d37b527a4a33f4b8750",
-    "title": "2026 12 22 Nanofat Platelet Stem Cell Re",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "42b1908bfbde4168a80cbc28edd746aa3db5194e3c1e5705ceda062a66532151"
-  },
   "2026-05-25-senolytic-fisetin-protocol.html": {
     "txid": "bfe225d8295edf262b8fae256fd3718b7c959d3635715a5bb10350863679ad64",
     "title": "Senolytic Fisetin Protocol",
@@ -2571,7 +2564,7 @@
     "content_sha256": "34e733337ef5285b4fb90c6b858c9e295e527c58933a19028d47c7ed7eaafc9b"
   },
   "2026-05-22-glycine-nmda-modulation-for-deep-sleep.html": {
-    "txid": "local-a4848c49f5816aa0",
+    "txid": "00e4d8cddd0a915e6abb4888c704d6827673ce04767ba884b83e212dc97cdd10",
     "title": "Glycine NMDA Modulation for Deep Sleep",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-22-glycine-nmda-modulation-for-deep-sleep.html",
     "anchored_at": "2026-12-22",
@@ -2585,7 +2578,7 @@
     "content_sha256": "c31a58a0be9095d5ad183a886ea582aa2b922401e7730d8f16a818af42c61287"
   },
   "2026-06-01-bacopa-monnieri-memory-enhancement.html": {
-    "txid": "local-9380745bc8b297e7",
+    "txid": "7821a33ad68a3b9b12866bf956166d24856315f992223ddfbce2b967a44cee9d",
     "title": "Bacopa Monnieri Memory Enhancement",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-01-bacopa-monnieri-memory-enhancement.html",
     "anchored_at": "2026-12-22",
@@ -2604,5 +2597,26 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-08-12-lucid-dreaming-cognitive-tool.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "b661a760cf1ab706c19f3fb54933f6e372f2508f17f26747c5c80e3a1f9810c4"
+  },
+  "2026-09-27-optimizing-energy-metabolism-with-carnitine-acyltransferases.html": {
+    "txid": "local-b123bd7a6d50fcca",
+    "title": "Optimizing Energy Metabolism with Carnitine Acyltransferases",
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-27-optimizing-energy-metabolism-with-carnitine-acyltransferases.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "b123bd7a6d50fcca04be03464c9982edd96220e7d18e546ecfc0a26974b2f58b"
+  },
+  "2026-06-01-alpha-gpc-choline-donor-stack.html": {
+    "txid": "local-3001c0c5f696d8fe",
+    "title": "Alpha-GPC Choline Donor Stack",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-01-alpha-gpc-choline-donor-stack.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "3001c0c5f696d8fe658e173637f8108b4ac614936540851320c62fd7105b698e"
+  },
+  "2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html": {
+    "txid": "local-2e6f9835f68b28b9",
+    "title": "Nanofat Platelet Stem Cell Regeneration",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-22-nanofat-platelet-stem-cell-regeneration-a-bio-therapeutic-approach.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "2e6f9835f68b28b9069527ffe4bd8dde114a3aeeb56b54a96efe9ee5f8629e1b"
   }
 }
