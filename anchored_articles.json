@@ -2109,11 +2109,11 @@
     "content_sha256": "8273499129190f8bd89236ea14839ab0917b399772e06c34acb7b1f3cdb5f0e3"
   },
   "2026-06-30-aod-9604-enhances-fat-breakdown.html": {
-    "txid": "local-a1175b902df3044f",
+    "txid": "14a6359b180faa68c9e0f4c7e21ca642657a181e0f8da25e2e6091961c6255df",
     "title": "Aod-9604 Enhances Fat Breakdown",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-30-aod-9604-enhances-fat-breakdown.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "a1175b902df3044fbafef72f7e2bdf811369a8530e748b7eceb819a47c3be3a9"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a8b60eb530f77448e5bff1198c05289268ac73d6bba14048d0e8314fb1e141bf"
   },
   "2026-06-30-tyrosine-catecholamine-precursor.html": {
     "txid": "09affaa935f6688dc776d751db011059125d443a0f0e64ad1594f8b516c68a16",
