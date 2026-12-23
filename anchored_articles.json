@@ -3524,10 +3524,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-14-body-awareness-neuroplasticity.html": {
-    "txid": "local-dead-1088dbaff1d74bbd",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-14-body-awareness-neuroplasticity.html",
+    "txid": "403f92840755ae5b5948ec124a59893612b583166081aae015cc01f6012dabcb",
     "title": "Body Awareness Neuroplasticity",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-14-body-awareness-neuroplasticity.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a2d82481c8da662b6ca30672429118e8bf4539743787c67d575d35f84f8edb29"
   },
   "2026-10-18-mechanics-and-optimization-of-mhc-peptide-binding.html": {
     "txid": "d0655a8dc24396f313200cb0675e42f086db68054802b40733d3fedf110194e0",
