@@ -3468,10 +3468,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html": {
-    "txid": "local-dead-ff519e0626f47909",
-    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html",
+    "txid": "fbda5c1c9f3fb1457848c8e6b4ea39f9a80ba2f902bec8a57f38e3270c1698c3",
     "title": "Asprey Mitochondrial Dynamics: Reversing SAMD via Biochemica",
-    "anchored_at": "2026-11-20"
+    "url": "https://hopes-and-dreams.ca/articles/2026-11-20-asprey-mitochondrial-dynamics-reversing-samd-via-biochemical.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "4dab674d790ec5a8174051b7789a3a93ac3625c6f9bf6be0e995e1a739838bd2"
   },
   "2026-06-19-methylene-blue-microdosing-protocol.html": {
     "txid": "098cbc2dd35abb0e52342c83d5276daad397e0dfffeb1adb5a6620718ea1f760",
