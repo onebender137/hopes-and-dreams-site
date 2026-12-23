@@ -3488,10 +3488,11 @@
     "content_sha256": "8f4e103de1b4231d7fd895559ec19ed5e10fc47282e3b1250064fbbf5dff657e"
   },
   "2026-08-03-ginseng-nootropic-cognitive-enhancement.html": {
-    "txid": "local-dead-ed721e7d443b3768",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-ginseng-nootropic-cognitive-enhancement.html",
+    "txid": "cb81da04503f16c69f899fb4f82890f513b4297aa9f64bd892755490a0672156",
     "title": "Ginseng Nootropic Cognitive Enhancement",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-ginseng-nootropic-cognitive-enhancement.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ba85f7129e0828b469e4f4527493d651d175271c53443f58da4e94cb3d2f3380"
   },
   "2026-06-20-sauna-heat-shock-protein-activation.html": {
     "txid": "78e9b9106ead52c23a10338e0bc2021f7648efe3c764ce36a6b5fa29b09086f2",
