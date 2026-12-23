@@ -1758,11 +1758,11 @@
     "content_sha256": "7af083e59a53abf244b06974ae18ff6dfb9c181ee45355a5e2eea791e9d239f1"
   },
   "2026-07-09-modafinil-histaminergic-wakefulness.html": {
-    "txid": "local-7606b3048af8839b",
+    "txid": "558a9c3228050029368e1c9d72cf5d4822b225bba0c703a231d7fc577a613c68",
     "title": "Modafinil Histaminergic Wakefulness",
     "url": "https://hopes-and-dreams.ca/articles/2026-07-09-modafinil-histaminergic-wakefulness.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "7606b3048af8839b24e4e33f725ea118853a63c814318a2bffe5514d1f5353b3"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "eb1e0be3d71f3084a54bf311840ac7eb15fe0b96010aa219509b6828af2d0daa"
   },
   "2026-07-12-body-temperature-reduction-for-sleep-quality.html": {
     "txid": "local-55828ff121759fa3",
