@@ -2228,7 +2228,7 @@
     "content_sha256": "026b17cec67421f643e1c4ec1aba0e0f46f5d9c36912018222b7c8090f9010af"
   },
   "2026-08-09-bone-mineralization-mechanism-coldspringharb.html": {
-    "txid": "local-891fffbe144dab78",
+    "txid": "3b51b3e0bb0a1e9fdc087fb3cf4c822b30d783af44aa7986ccf409ff2220a92f",
     "title": "Bone Mineralization Mechanism ColdSpringHarb",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-09-bone-mineralization-mechanism-coldspringharb.html",
     "anchored_at": "2026-12-22",
@@ -2991,7 +2991,7 @@
     "content_sha256": "368141ee774ac47e618e1f501b68d92804427687dd9aa1c0948d30fa1da81537"
   },
   "2026-05-13-aniracetam-ampa-receptor-modulation.html": {
-    "txid": "local-53222315628f2e2b",
+    "txid": "fbb086bdf7b273ccaacdab0a741ebac0243297b5efdbeb8fdc0422c9ba23cda4",
     "title": "Aniracetam AMPA Receptor Modulation",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-13-aniracetam-ampa-receptor-modulation.html",
     "anchored_at": "2026-12-22",
@@ -3041,10 +3041,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-12-nicotine-patch-cognitive-stack.html": {
-    "txid": "0ac8b388f932afcfa141f090e034a24089069bd214b5ddd5969e0f044664c5c3",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-12-nicotine-patch-cognitive-stack.html",
+    "txid": "b8362b391e0cd377e32b2c244b9e762a112e041fad4196344ba39b8b1649f0e0",
     "title": "Nicotine Patch Cognitive Stack",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-12-nicotine-patch-cognitive-stack.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "513ac095982d30da1f5ee7ede0c2f0c3d80b06187e82dcd6960ad7f54d21fb9c"
   },
   "2026-09-21-kratoms-impact-on-sexual-function-the-mechanism-and.html": {
     "txid": "3f977f97df52308944ee534f0e86110fc24e8ee78d2a6f7a787939ad3dad34be",
@@ -3179,10 +3180,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-11-psilocybin-dmn-suppression-mechanism.html": {
-    "txid": "fa81daa0d086ec83191a31a6301e9574c474f73153447086e9bb1352ccafcdc7",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-11-psilocybin-dmn-suppression-mechanism.html",
+    "txid": "f5e22a9a73b0d11cbd96db3141e6542a63724499fba8870d6b39162babab448a",
     "title": "Psilocybin DMN Suppression Mechanism",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-11-psilocybin-dmn-suppression-mechanism.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "4e1c7dded74e5cbf86134bf1c4babc834ca0668bf7bc99b3e8f6d91af790343f"
   },
   "2026-06-19-creatine-monohydrate-atp-reservoir.html": {
     "txid": "9f24642e95d9529c9b486fd1300d50e38537205dac655c97305d24e86bad2b0d",
@@ -3623,10 +3625,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-12-nicotinic-receptor-subtypes-explained.html": {
-    "txid": "73f6dbcba5df380ca0f462bde541f5c8c047ccc446a0298e7b1d4b30127ede7a",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-12-nicotinic-receptor-subtypes-explained.html",
+    "txid": "263f978b1179c44b9e818bfa8a2cb5561bcaf4793f5a49a143fdb900e905837a",
     "title": "Nicotinic Receptor Subtypes Explained",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-12-nicotinic-receptor-subtypes-explained.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "fd69eec20aa407112ec0ca800d9323a0bdd568b5a79a56b13bba56704b332a40"
   },
   "2026-05-06-phosphatidylserine.html": {
     "txid": "93c47fed2f4d21037f31c112dc667cadc29d05a292b4c0c5e73148f33ea5047c",
@@ -3813,5 +3816,26 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html",
     "title": "DMT Sixth Sense Perception: Exploring Alternate Neural Modal",
     "anchored_at": "2026-12-20"
+  },
+  "2026-07-29-psilocybin-dmn-suppression-mechanism.html": {
+    "txid": "local-ed638dec670ba5b2",
+    "title": "Psilocybin DMN Suppression Mechanism",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-29-psilocybin-dmn-suppression-mechanism.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "ed638dec670ba5b2522d29b596b27f8b565f722ce66237ec9e41bdc941ddb7f9"
+  },
+  "2026-08-16-dsip-sleep-inducing-peptide.html": {
+    "txid": "local-5d4bb4de545230cd",
+    "title": "DSIP Sleep-Inducing Peptide",
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-16-dsip-sleep-inducing-peptide.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "5d4bb4de545230cd43b3bf22c95ff1c38b6190769f2f0b87cda2a280757f5f8b"
+  },
+  "2026-07-29-cordyceps-mitochondrial-atp-production.html": {
+    "txid": "local-cb626ba8babe5a78",
+    "title": "Cordyceps Mitochondrial ATP Production",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-29-cordyceps-mitochondrial-atp-production.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "cb626ba8babe5a7860fdc28381ac0b7a029d8c30ec22d8ed7b800052cbca4036"
   }
 }
