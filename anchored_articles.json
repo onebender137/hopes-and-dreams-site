@@ -2571,11 +2571,11 @@
     "content_sha256": "a4848c49f5816aa0f32ef27fe11c49f2661a46a783d3f1dad1a69fde01a45d41"
   },
   "2026-08-06-pnf-stretching-rom-increase.html": {
-    "txid": "local-c31a58a0be9095d5",
+    "txid": "598ee8741af3873792d22cf356e05d7e3e48da6d9beaa4bf4c024b11d53a5639",
     "title": "PNF Stretching ROM Increase",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-06-pnf-stretching-rom-increase.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "c31a58a0be9095d5ad183a886ea582aa2b922401e7730d8f16a818af42c61287"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "cd544c23fe0e8bdffa993befd877f1cc12b5e60b69930456c4b13b3472b9e92f"
   },
   "2026-06-01-bacopa-monnieri-memory-enhancement.html": {
     "txid": "7821a33ad68a3b9b12866bf956166d24856315f992223ddfbce2b967a44cee9d",
