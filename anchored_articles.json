@@ -3578,10 +3578,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-10-enhancing-cognitive-function-with-nootropics.html": {
-    "txid": "local-dead-cda08698dfc6bc0d",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-10-enhancing-cognitive-function-with-nootropics.html",
+    "txid": "e4a01fd10599c534936aa7a5b0203dba5d425956a524556974b22fd39ea4b392",
     "title": "Enhancing Cognitive Function with Nootropics",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-10-enhancing-cognitive-function-with-nootropics.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "b26dd5bfcfa1536d053f219180184c9b9b2ba15b1d576c481ff4511e7cc497f6"
   },
   "2026-10-17-the-mechanism-and-adverse-effects-of-kratom.html": {
     "txid": "faf902d2296921e53759153424ba9682a4e995e3525cfc24bc161b0437f37fa2",
