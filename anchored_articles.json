@@ -3813,10 +3813,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html": {
-    "txid": "local-dead-f1a3adaf710e5fa3",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html",
+    "txid": "7857ef5d14cc6bdf3ac60913e275f42c341c861fec313ad191cc8f8f19cb5749",
     "title": "Reclassifying Aging: Modifiable Physiology",
-    "anchored_at": "2026-12-20"
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "2835f33ca66ce3f8f79fd3367064df7e8263d96959db0d854c57ea7511e3a7cc"
   },
   "2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html": {
     "txid": "df5b8145725b2f0857a88b46f115c702c5379d685f8f14c4400e68ecbf7823b7",
