@@ -3560,10 +3560,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-12-saffron-crocin-sleep-quality.html": {
-    "txid": "local-dead-fcb06eb5db57c838",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-12-saffron-crocin-sleep-quality.html",
+    "txid": "1e2098fc955f6561b6b1c12d77b92485e952d86104f74b8931a8d773f9d6b320",
     "title": "Saffron Crocin Sleep Quality",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-12-saffron-crocin-sleep-quality.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ccfd1ac9ed198f89aae4ff886353f365a92059960e49991d202b4ea7de5bf6bf"
   },
   "2026-10-08-mechanisms-and-tactics-of-dmt-metabolism.html": {
     "txid": "58160e1585fe573b1fac9d15a62616677183eb63012b012301a029f47ae83287",
