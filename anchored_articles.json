@@ -3681,10 +3681,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-26-sulforaphane-nrf2-activation.html": {
-    "txid": "local-dead-357e2fb18a1bd1ff",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-sulforaphane-nrf2-activation.html",
+    "txid": "2a4b3eafbfc440458e80e0cd184c8d9f1835f0511266b3c2ce0f93d0c9155cfe",
     "title": "Sulforaphane Nrf2 Activation",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-sulforaphane-nrf2-activation.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "38c444247c93b0e9fe6a180819c323ca9923e45892e09e1b0d86ebab7d65dc02"
   },
   "2026-08-04-prana-enhancement-via-breathing.html": {
     "txid": "2344b1897bcf673d4e02c936ae92770744a5b1fba8eca20607516e88d72a0ff1",
