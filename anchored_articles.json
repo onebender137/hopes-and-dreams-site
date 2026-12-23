@@ -3297,10 +3297,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-25-coq10-vs-ubiquinol-bioavailability.html": {
-    "txid": "local-dead-ee98144f77a5e2c1",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-coq10-vs-ubiquinol-bioavailability.html",
+    "txid": "fc045f52a4e4723ba5bd41193f85feed6a9f26608835f4076fb7a68b95e925d9",
     "title": "CoQ10 vs Ubiquinol Bioavailability",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-coq10-vs-ubiquinol-bioavailability.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "f2d444eddfad6ac56a8075f2eeaf3fc5041c8a805811b46e9caedcab2dd1d127"
   },
   "2026-10-25-cognitive-distancing-modulating-cortisol-through-generic-you.html": {
     "txid": "8bdb5e8cf9048990025f2ce97b0ea020aa970c3fdc51635cc1324e5e525c4d93",
