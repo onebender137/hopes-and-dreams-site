@@ -2507,6 +2507,14 @@ class HopesAndDreamsBot:
             return None
         return _clean(pool[best])
 
+    @staticmethod
+    def _strip_prostar_section(body):
+        """Remove any <h2> 'Prostar Life Hack' section (numbered/suffixed headings included)
+        up to the next <h2> or the end of the body. The hack-box is the only place it belongs."""
+        return re.sub(
+            r'<h2\b[^>]*>(?:(?!</h2>).)*?Prostar\s+Life\s+Hack(?:(?!</h2>).)*</h2>.*?(?=<h2\b|\Z)',
+            '', body, flags=re.IGNORECASE | re.DOTALL)
+
     def _beautify_for_blog(self, content, topic, image_path, title_override=None):
         """Uses the LLM to beautify content and then injects it into the HTML template."""
         # Defensive: scrub any meta-commentary that might have leaked through earlier stages
@@ -2540,7 +2548,6 @@ class HopesAndDreamsBot:
             "2. Use PROPER HTML tags for structure: <h2> for section headers, <p> for paragraphs, and <strong> for emphasis.\n"
             "3. MANDATORY: Structure the body using NUMBERED HEADERS for each main section (e.g., '1. The Mechanism', '2. Protocol implementation').\n"
             "4. MANDATORY: Each section must be expansive and broken into multiple <p> tags. DO NOT return a single large block of text.\n"
-            "5. MANDATORY: Create a 'Prostar Life Hack' section containing the most actionable, high-value takeaway.\n"
             "5. Analyze the 'Intelligence Level' of the content. If it contains deep technical pharmacological data or complex protocols, assign Priority 1. If it's a general overview, assign Priority 2.\n"
             "6. Generate a professional, punchy, and technical title for the post (e.g., 'Neurobiology of Sulbutiamine' or 'Optimizing HRV with Cold Thermogenesis'). Do NOT include prefixes like 'Masterclass:' or 'Topic:'.\n"
             "7. Return the result as a JSON object with four keys:\n"
@@ -2646,6 +2653,9 @@ class HopesAndDreamsBot:
                 hack_content = "Always verify protocol biological leverage with baseline biometric tracking. Data is sovereignty."
 
             priority = 2
+
+        # The template's hack-box is the single Prostar Life Hack; drop any copy the LLM put in the body.
+        beautified_body = self._strip_prostar_section(beautified_body)
 
         # Deterministic Prostar hack from the article's own tactical content (the LLM
         # 'hack' field was empty/generic ~85% of the time). Contamination-guarded; generic last.
