@@ -1491,11 +1491,11 @@
     "content_sha256": "63bd31a9364448ec531e0f1c4076cd2711ec096c69205c765b2c97f85fcef071"
   },
   "2026-09-06-mitragynine-alkaloid-dose-response.html": {
-    "txid": "local-d795e31ca2d78f4c",
+    "txid": "e0b66bfa182606347bb669b63a1caf1e11a791b597352b95c10d9dd4fa108123",
     "title": "Mitragynine Alkaloid Dose Response",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-06-mitragynine-alkaloid-dose-response.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "d795e31ca2d78f4c9d42693ed8d5dfe78a7099ae9c15446ed7938e62bc149505"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "14695a73c60cb58a3e2f2152b9cd7cfe8c68bedd3578eb5017cfd404c2906c33"
   },
   "2026-08-30-valerian-root.html": {
     "txid": "6b7d9c1d69ad09021707c858276df65f83a990599697d09138fee61f686021ce",
