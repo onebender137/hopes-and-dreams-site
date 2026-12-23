@@ -3207,10 +3207,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-13-nicotines-impact-on-attention-and-cognitive-performance.html": {
-    "txid": "local-dead-12826f5ea839661e",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-nicotines-impact-on-attention-and-cognitive-performance.html",
+    "txid": "d5ae3d1fc1530cdabbdbd51e0b12140a5d1f841340dd13d82813c47cc9f8324d",
     "title": "Nicotines Impact on Attention and Cognitive Performance",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-nicotines-impact-on-attention-and-cognitive-performance.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "f58b82eb162ffd3aa3ccb1839b76cde49b64d811fd10e38f8607e858b9756219"
   },
   "2026-08-05-multivitamins-nutritional-gap-filling-protocol.html": {
     "txid": "4b5e43221e6b995ebc1f41acc3d340e7863eff95ec5af39c7c08167e2521682f",
