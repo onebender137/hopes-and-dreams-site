@@ -3626,10 +3626,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-12-turkey-tail-polysaccharide-enhancing-immune-function-and-combating.html": {
-    "txid": "local-dead-3c72572ed2f3d1bd",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-12-turkey-tail-polysaccharide-enhancing-immune-function-and-combating.html",
+    "txid": "c70e6fafae7ea954f968849dd440b8c94cba6e7f2517cb9221f5103dbf641aa6",
     "title": "Turkey Tail Polysaccharide: Enhancing Immune Function and Co",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-12-turkey-tail-polysaccharide-enhancing-immune-function-and-combating.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "fec874a482160e5ff5ae8812b059ffb86385723ab4a05f90e6873327d98da83b"
   },
   "2026-05-12-nicotinic-receptor-subtypes-explained.html": {
     "txid": "263f978b1179c44b9e818bfa8a2cb5561bcaf4793f5a49a143fdb900e905837a",
