@@ -3868,11 +3868,11 @@
     "content_sha256": "45f0cc6e478bfc7dc8d526643d8d43d884343c4d5718af5c948be16b22e219d6"
   },
   "2026-08-16-dsip-sleep-inducing-peptide.html": {
-    "txid": "local-5d4bb4de545230cd",
+    "txid": "035c8133309267e101f5fc126d93107a3573d520055c005a4245de8285394813",
     "title": "DSIP Sleep-Inducing Peptide",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-16-dsip-sleep-inducing-peptide.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "5d4bb4de545230cd43b3bf22c95ff1c38b6190769f2f0b87cda2a280757f5f8b"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "029222cfcf7635966040ff7d950c2193a41783f0960bcd7e3cb49da4b4707c58"
   },
   "2026-07-29-cordyceps-mitochondrial-atp-production.html": {
     "txid": "local-cb626ba8babe5a78",
