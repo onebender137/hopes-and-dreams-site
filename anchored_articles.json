@@ -2606,11 +2606,11 @@
     "content_sha256": "b123bd7a6d50fcca04be03464c9982edd96220e7d18e546ecfc0a26974b2f58b"
   },
   "2026-06-01-alpha-gpc-choline-donor-stack.html": {
-    "txid": "local-3001c0c5f696d8fe",
+    "txid": "8f7b6cc7836f17e173fc824032a1b8398a2860632e0d0dc62c6c80391ab3f67c",
     "title": "Alpha-GPC Choline Donor Stack",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-01-alpha-gpc-choline-donor-stack.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "3001c0c5f696d8fe658e173637f8108b4ac614936540851320c62fd7105b698e"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "7f1398faccd8be60a6d6b06245365d3cf1729cd2358118ae21e2cae3bd4b7d73"
   },
   "2026-05-21-wbtb-lucid-dreaming-protocol.html": {
     "txid": "local-a42003f8ce60e242",
