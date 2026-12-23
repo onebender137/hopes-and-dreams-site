@@ -1533,11 +1533,11 @@
     "content_sha256": "2c6311c250c0b4a0b4f3c6a32352fc5ada9f0076236b0a8720a1e2d95412fada"
   },
   "2026-09-05-taurine-gaba-a-modulation.html": {
-    "txid": "local-fd001b253996d4ac",
+    "txid": "5d6db1065f78a2ad0cf27e1bcef4152467ab2371bcf720afbaa9ef4aa13caef9",
     "title": "Taurine GABA-A Modulation",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-taurine-gaba-a-modulation.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "fd001b253996d4ac19fe1e4af31b87781b8d0a818e57decaac2678aee73bceb1"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "0de38b4367642d254c3170f2d0e83d5f8f7689dbe338014563b68b059542a6db"
   },
   "2026-08-19-bacopa-monnieri-memory-enhancement.html": {
     "txid": "c7c79d222cbfa46f108a66ec40562450f614a2552c8fd497bd04a46e969a803f",
