@@ -3029,7 +3029,8 @@ class HopesAndDreamsBot:
         T_LOCAL = self.GIT_LOCAL_TIMEOUT
         OWNED = ["intel.html", "transmissions.html", "transmissions.json",
                  "search-index.json",
-                 "empire_stats.json", "articles/", "media/"]
+                 "empire_stats.json", "anchored_articles.json",
+                 "articles/", "media/"]
         try:
             git_dir = ".git"
             if os.path.exists(os.path.join(git_dir, "rebase-merge")) or os.path.exists(os.path.join(git_dir, "rebase-apply")):
@@ -3128,7 +3129,7 @@ class HopesAndDreamsBot:
         We mint one via /api/bot-token (authenticated by HOPES_BOT_SECRET) +
         cache it in payment_token.json until it nears expiry.
         """
-        import os, json, time, urllib.request
+        import os, json, time, requests
         base_dir = os.path.dirname(os.path.abspath(__file__))
         cache_path = os.path.join(base_dir, "payment_token.json")
         if not force:
@@ -3139,12 +3140,15 @@ class HopesAndDreamsBot:
             except Exception:
                 pass
         secret = os.environ.get("HOPES_BOT_SECRET", "")
-        req = urllib.request.Request(
-            api_url + "/api/bot-token", data=b"{}",
+        # requests, NOT urllib: Cloudflare 1010-bans urllib's TLS fingerprint
+        # on api.ds-da.ca (2026-12-22 incident).
+        resp = requests.post(
+            api_url + "/api/bot-token", json={},
             headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)",
-                     "X-Hopes-Bot": secret}, method="POST")
-        resp = urllib.request.urlopen(req, timeout=60)
-        r = json.loads(resp.read())
+                     "X-Hopes-Bot": secret}, timeout=60)
+        if resp.status_code != 200:
+            raise RuntimeError("bot-token HTTP %d: %s" % (resp.status_code, resp.text[:200]))
+        r = resp.json()
         tok = r.get("payment_token")
         if not tok:
             raise RuntimeError("bot-token returned no token: %s" % r)
@@ -3214,50 +3218,40 @@ class HopesAndDreamsBot:
             }
             # 2026-12-02: /api/anchor now requires a payment_token (402 gate).
             payload["payment_token"] = self._get_payment_token(api_url)
-            req = urllib.request.Request(
-                api_url + "/api/anchor",
-                data=json.dumps(payload).encode(),
-                headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)"},
-                method="POST",
-            )
+            import requests
+            hdrs = {"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)"}
             for attempt in range(4):
                 try:
-                    resp = urllib.request.urlopen(req, timeout=60)
-                    result = json.loads(resp.read())
-                    txid = result.get("txid")
-                    if txid:
-                        print("[ANCHOR] OK %s... (%d bytes manifest)" % (txid[:16], len(content)))
-                        self._store_anchor(article_path, txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
-                        return txid
-                    else:
-                        print("[ANCHOR] No txid in response: %s" % result)
-                except urllib.error.HTTPError as e:
-                    if e.code == 429:
+                    # requests, NOT urllib: Cloudflare 1010-bans urllib's TLS
+                    # fingerprint on api.ds-da.ca (2026-12-22 incident).
+                    resp = requests.post(api_url + "/api/anchor", json=payload,
+                                         headers=hdrs, timeout=60)
+                    code = resp.status_code
+                    if code == 200:
+                        result = resp.json()
+                        txid = result.get("txid")
+                        if txid:
+                            print("[ANCHOR] OK %s... (%d bytes manifest)" % (txid[:16], len(content)))
+                            self._store_anchor(article_path, txid, {"title": title, "url": url, "published": date_str, "content_sha256": content_hash})
+                            return txid
+                        else:
+                            print("[ANCHOR] No txid in response: %s" % result)
+                    elif code == 429:
                         # Hourly window is exhausted — in-window retries are
                         # pointless and burn rate hits. Bail out; the 5-min
                         # sweeper retries next cycle with a fresh window.
                         print("[ANCHOR] Rate limited (429) — bailing out, sweeper will retry next cycle")
                         break
-                    elif e.code == 402:
+                    elif code == 402:
                         # Token expired / balance too low — refresh the token + retry
                         print("[ANCHOR] 402 (payment token), refreshing + retrying (attempt %d/4)" % (attempt + 1))
                         try:
                             payload["payment_token"] = self._get_payment_token(api_url, force=True)
-                            req = urllib.request.Request(
-                                api_url + "/api/anchor",
-                                data=json.dumps(payload).encode(),
-                                headers={"Content-Type": "application/json", "User-Agent": "HopesBot/1.0 (DSDA Anchor)"},
-                                method="POST")
                         except Exception as te:
                             print("[ANCHOR] token refresh failed: %s" % te)
                         time.sleep(1 + attempt)
                     else:
-                        body = ""
-                        try:
-                            body = e.read().decode()[:300]
-                        except Exception:
-                            pass
-                        print("[ANCHOR] HTTP %d: %s (retrying) %s" % (e.code, e.reason, body))
+                        print("[ANCHOR] HTTP %d: %s (retrying) %s" % (code, resp.reason, resp.text[:300]))
                         time.sleep(1 + attempt)
                 except Exception as e:
                     print("[ANCHOR] Unexpected error (retrying): %s" % e)
@@ -3303,8 +3297,8 @@ class HopesAndDreamsBot:
                 if key not in store:
                     # Check if it already has a real badge (safety)
                     html = open(f).read()
-                    if re.search(r'whatsonchain\.com/tx/[0-9a-f]{64}', html):
-                        continue  # already has real badge
+                    if re.search(r'(?:whatsonchain|bananablocks)\.com/tx/[0-9a-f]{64}', html):
+                        continue  # already has real on-chain badge
                     todo[key] = {"title": key[:40], "url": f"https://hopes-and-dreams.ca/articles/{key}"}
 
             if not todo:
@@ -3350,6 +3344,11 @@ class HopesAndDreamsBot:
                 time.sleep(5)
             if fixed:
                 print(f"[ANCHOR-RETRY] Fixed {fixed}/{min(len(todo),10)} this cycle.")
+                try:
+                    self._git_push_changes(
+                        "BSV sweeper: %d article(s) anchored on-chain" % fixed)
+                except Exception as ge:
+                    print(f"[ANCHOR-RETRY] git push failed: {ge}")
         except Exception as e:
             print(f"[ANCHOR-RETRY] Sweeper error: {e}")
 
@@ -3365,6 +3364,11 @@ class HopesAndDreamsBot:
             except Exception:
                 store = {}
         key = os.path.basename(article_path)
+        prev = str(store.get(key, {}).get("txid", ""))
+        if prev and not prev.startswith(("local-", "bsv-")):
+            print("[ANCHOR] %s: keeping real %s..., refusing local overwrite"
+                  % (key[:44], prev[:16]))
+            return
         store[key] = {
             "txid": txid,
             "title": manifest.get("title", ""),
