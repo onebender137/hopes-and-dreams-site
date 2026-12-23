@@ -2998,11 +2998,11 @@
     "content_sha256": "53222315628f2e2bbfa3177455ba57a550af5d26ebc136c9006f36623db4c949"
   },
   "2026-08-16-l-theanine-gabaergic-calming.html": {
-    "txid": "local-02587bd70d519c85",
+    "txid": "09e091bf9545117e8690f4636c783c694485d9ccade797717e29e09089bb17a2",
     "title": "L-Theanine GABAergic Calming",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-16-l-theanine-gabaergic-calming.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "02587bd70d519c85b60e86ebf81228eda5bb9f0aecee5c452fa01a7680db93b2"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a197766d75d51a1a6314489610b3551c2f2ba9e1d6bd6808d593de5e17e980ff"
   },
   "2026-10-24-lda-topic-modeling-quantifying-kratoms-neuromodulatory-efficacy.html": {
     "txid": "15d8b26f1878f314cb453af3526c2d65b2a0e9ee0e0497f1758ffa3f609917e0",
