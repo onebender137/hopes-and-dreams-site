@@ -1343,11 +1343,11 @@
     "content_sha256": "6f60acd90ba9b7442167f2c127c580c4260aea84834a6ef0ce526768fe940664"
   },
   "2026-09-01-omega-3-spm-resolvins.html": {
-    "txid": "local-dd3f2552865bdb4d",
+    "txid": "local-53225b1e793791da",
     "title": "Omega-3 SPM Resolvins",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-01-omega-3-spm-resolvins.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "dd3f2552865bdb4d6a657ae382a95b1eaf82e8e7ae76be1709bb290a256e6688"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "53225b1e793791da52ebab16bf31c88c5ccbb48c7b9093a2830af4ceb1da80b1"
   },
   "2026-09-03-glycine-nac-methionine-restriction-mimetic.html": {
     "txid": "f800245c66f393bae4d9cd9a1dd10b06049dad5ca8e7f1d373cb7794ab2bace8",
