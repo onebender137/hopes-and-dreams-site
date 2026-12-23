@@ -2319,11 +2319,11 @@
     "content_sha256": "0b6894c17e0d6f79ad5c84d40fcabf48ce833ec0cdfe0f681edd668347ab902e"
   },
   "2026-06-03-asprey-style-low-dose-nicotine.html": {
-    "txid": "local-e68abe0a8041577a",
+    "txid": "630431e5fdc64a3f58dc9ce16be4c065f81995cf06879c610f33a77b2fa34365",
     "title": "Asprey-Style Low-Dose Nicotine",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-03-asprey-style-low-dose-nicotine.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "e68abe0a8041577a7762f25627c447bdf940ba797ed40a37b5f4dfcb456c45b1"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ca414074575457d8fb47890c9a718099f50f7fc4cb784e7d3e9cb8815683c2cf"
   },
   "2026-08-08-vitamind-gaba-synthesis-pathway.html": {
     "txid": "local-b8f068937d5f5bdb",
