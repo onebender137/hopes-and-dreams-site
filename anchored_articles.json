@@ -3893,5 +3893,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-04-30-nicotinic-acetylcholine-receptors.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "f403ebbe40fc0f95ca2d5e9583d5999fa63b163ed21c91a1cab80156019dd05e"
+  },
+  "2026-05-01-autophagy-induction.html": {
+    "txid": "a151c6dd03fb265581e87b7cbffa8a5311b89f5a2d06f8b2a7985872b093e948",
+    "title": "2026-05-01-autophagy-induction.html",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-01-autophagy-induction.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "1f8bab01dbe2bf01fe33f1d84a689ed4afba6847df2c3d9f79aa3e2fc33867e0"
   }
 }
