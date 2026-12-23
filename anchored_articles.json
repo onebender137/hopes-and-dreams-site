@@ -1265,11 +1265,11 @@
     "content_sha256": "24b368c92d5bd6f517e7cfbdcb1c33010cd0066da5edb7c0bdbaf22c052ce263"
   },
   "2026-09-05-magnolia-honokiol-gaba-a-modulation.html": {
-    "txid": "local-418e696ccc2e6d1d",
+    "txid": "local-9be9f7fb55a74cb3",
     "title": "Magnolia Honokiol GABA-A Modulation",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-05-magnolia-honokiol-gaba-a-modulation.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "418e696ccc2e6d1d94acded7a8215c8528f5b275d66b723c9c4a7fbf27ca34b8"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "9be9f7fb55a74cb3ac0c96cf60aa069c0b61ea4db62351696d3afa7246877ae8"
   },
   "2026-09-02-hmb-muscle-protection-pathways.html": {
     "txid": "ab56910eeeb92adde93643c15470004166d5e015dde891737b002c912bbb7bf8",
@@ -4642,5 +4642,19 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-07-24-pramiracetam-high-affinity-choline-uptake.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "17093aae9de0cbb1b4b422d9d0ec0489b137848f591a4ada9044052f5d16a838"
+  },
+  "2026-04-26-drifting-off-to-lucid-dreams-supplement-guide.html": {
+    "txid": "0036fdf08ccd6ef7b7d3dde4becaa8c14aea69edc10e9a13119dc6725421f326",
+    "title": "2026-04-26-drifting-off-to-lucid-dreams-",
+    "url": "https://hopes-and-dreams.ca/articles/2026-04-26-drifting-off-to-lucid-dreams-supplement-guide.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "715f27a505a62c081c9ad17fc5ebeb35ad7b5c88b195f84eb17e4650288eaf09"
+  },
+  "2026-06-08-low-dose-melatonin-circadian-entrainment.html": {
+    "txid": "local-591a2fd38bec89a4",
+    "title": "2026-06-08-low-dose-melatonin-circadian-",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-08-low-dose-melatonin-circadian-entrainment.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "591a2fd38bec89a4be9fa35748d4bc49b088aedaad43dcc9b01d9a2cc10f0575"
   }
 }
