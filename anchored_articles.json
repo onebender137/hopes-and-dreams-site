@@ -3327,10 +3327,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-26-taurine-healthspan-research.html": {
-    "txid": "local-dead-3fe48b8383153086",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-taurine-healthspan-research.html",
+    "txid": "b8173ef8a0aaa86e7ec4368f7a8957edcf27adbb4d91ef76d47d00d589bffee5",
     "title": "Taurine Healthspan Research",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-taurine-healthspan-research.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "1c6b7391cb93bf1d3eaae56987c27d9835df77824eff25087190c3a9951d9140"
   },
   "2026-04-20-gaba-receptor-modulation-through-bacopa-monnieri.html": {
     "txid": "98b1a27d13754956c67da0b17eeb9296cab1254b4d3af9479b8c431f5ffaa956",
