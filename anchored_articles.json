@@ -3055,10 +3055,11 @@
     "content_sha256": "1b3ce5c9942966c2fc6e28f731b9be9e090bd5bb7da272a9c609873c8854fdb4"
   },
   "2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html": {
-    "txid": "local-dead-93c03c27122bcef5",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html",
+    "txid": "d8bdcb0d623127a523b80fa1ef9eb82603d6e2bd855d8d597b4d4f85498cd8c5",
     "title": "Lingzi Mushroom Anticancer Complementary Therapy: Beta-Gluca",
-    "anchored_at": "2026-12-02"
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-02-lingzi-mushroom-anticancer-complementary-therapy-beta-glucan.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ebb513637945bfe0b2499f1522ba966768b06141fff60d318cad7fad7f6a739d"
   },
   "2026-10-12-harnessing-reishi-for-anticancer-properties.html": {
     "txid": "local-dead-32819ce34be74efa",
