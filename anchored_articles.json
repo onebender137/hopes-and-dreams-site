@@ -2662,11 +2662,11 @@
     "content_sha256": "3918306605ce19970c79388fcb98baaff833419b5365c8ba7035c8d26c92ea82"
   },
   "2026-08-06-met-technique-muscle-relaxation.html": {
-    "txid": "local-08d64f06401a8794",
+    "txid": "78558d883e0ff3027031354c5ed51c167deaa1b8e5c4ab6af99c529adf69b65a",
     "title": "MET Technique Muscle Relaxation",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-06-met-technique-muscle-relaxation.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "08d64f06401a87948ff7b40239361afefb21d60c62f65c473a3104ca25b1a610"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "025ee6028f99a65d5394ca059a7826e5b73a3f5dd961bde8f271aa5b1fe64f2f"
   },
   "2026-05-31-psilocybin-dmn-suppression-mechanism.html": {
     "txid": "847e0bba68fc51eb0e16988ac5340bb0add5b7593a3c5fe639965a23e1818919",
