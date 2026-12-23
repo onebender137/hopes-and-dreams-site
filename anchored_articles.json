@@ -3249,10 +3249,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-01-self-tracking-database-exploration.html": {
-    "txid": "local-dead-3e26d4fe4f2311af",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-01-self-tracking-database-exploration.html",
+    "txid": "d58222d46da466694820edf56b8b4ed26f1669fb66bd75864e08185afcf54cd6",
     "title": "Self-tracking Database Exploration",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-01-self-tracking-database-exploration.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "135bb3c1dbef4b7b4c2e660dec8393f37ab5b724ec80fc6a0a13f185d53dcaac"
   },
   "2026-07-14-yoga-cortisol-reduction-mechanism.html": {
     "txid": "afea9a62528f9476f389134b3166f6b8e77acff118ee41b0e26cb6ad6d191ab7",
