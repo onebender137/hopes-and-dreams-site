@@ -2732,11 +2732,11 @@
     "content_sha256": "82c11b59fd0326d2074fa615f209fa1716cad588cbf92e36be8bba7abd2e391a"
   },
   "2026-05-19-aod-9604-lipolysis-protocol.html": {
-    "txid": "local-ca5d2a9fde367f14",
+    "txid": "4600c73bdc46fd2fbe992761b29eeeaa611f5f850d720867793e99d96f58fa41",
     "title": "AOD-9604 Lipolysis Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-19-aod-9604-lipolysis-protocol.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "ca5d2a9fde367f14662f4d6bb04d59b9a285a1b97ed8a3fb3d7dcde22c994b61"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "e7a7037d3904a64bdec043367263590fad63cbaf8d28e3620345c21c6b4e9884"
   },
   "2026-08-10-restorativebreathingdiaphragm-expansion.html": {
     "txid": "9ade9eb6584fb4a0863818c4630dcd21861f8555755028db05db61035d465d28",
