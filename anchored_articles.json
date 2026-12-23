@@ -3602,10 +3602,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-03-vitamin-c-antioxidant-defense-mechanism.html": {
-    "txid": "local-dead-abf13fbc7a6129c3",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-vitamin-c-antioxidant-defense-mechanism.html",
+    "txid": "ba5812007b84dc5e11a23646957804d75bed41869716c52cbaa39937991eeb78",
     "title": "Vitamin C Antioxidant Defense Mechanism",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-vitamin-c-antioxidant-defense-mechanism.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "fb6c0bf1df9e279b259651ea8854d7b9959852d588bfa8af1d84eb91522ab278"
   },
   "2026-06-27-kratom-strain-alkaloid-profiles.html": {
     "txid": "ddaaa99ff77e40ef8a3d6873a40a384945126e6e5057d3520e401420043c6662",
