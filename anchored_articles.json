@@ -3426,10 +3426,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-03-adaptogens-for-stress-resilience.html": {
-    "txid": "local-dead-8ec2aa79b164cd43",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-adaptogens-for-stress-resilience.html",
+    "txid": "bdcf980a61942e7127ad7fe847eba73adee53f8889e1032208f65e9fbcb1000b",
     "title": "Adaptogens for Stress Resilience",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-03-adaptogens-for-stress-resilience.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "7a4d0d01eb83a6efc33809607f214e66ad002b284b648cfee0a950728bfe174b"
   },
   "2026-05-09-deciphering-nootropics-a-dive-into-cognitive-enhancement-mechanisms.html": {
     "txid": "5d4b6918c838612bd490a6e7c2bf110b43af50092cda25972e14032c471cba68",
