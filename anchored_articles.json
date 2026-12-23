@@ -4257,5 +4257,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-05-01-alpha-gpc-choline.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "aeea5d2392369b4a6c20048c7bcc260911c482e97d8d88a593d90286547d6f60"
+  },
+  "2026-05-02-reishi-for-immunity.html": {
+    "txid": "34d1929203f9a6a3e2bfe337ca6ad3503195a8f67ba9eaafee58486450ddc9fa",
+    "title": "2026-05-02-reishi-for-immunity.html",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-02-reishi-for-immunity.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "117ca748df0c3460503cf8181e948641ca9b5d7152ae83ce54cb7aea990d1e06"
   }
 }
