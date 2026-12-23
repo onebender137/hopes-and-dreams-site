@@ -3333,10 +3333,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-04-20-gaba-receptor-modulation-through-bacopa-monnieri.html": {
-    "txid": "local-dead-1b574ce35657f9cb",
-    "url": "https://hopes-and-dreams.ca/articles/2026-04-20-gaba-receptor-modulation-through-bacopa-monnieri.html",
+    "txid": "98b1a27d13754956c67da0b17eeb9296cab1254b4d3af9479b8c431f5ffaa956",
     "title": "GABA Receptor Modulation through Bacopa",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-04-20-gaba-receptor-modulation-through-bacopa-monnieri.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "dc3ca2ccc2750129c84eca27cb96e327c8523f68db646d8fc0c5fb09c748c23c"
   },
   "2026-10-22-selank-allosteric-gaba-modulation-and-neurotrophic-resilience.html": {
     "txid": "0e4d8fcff544f8e1a9e2e884edd51a220260900b79c659fb4539217abb02d513",
