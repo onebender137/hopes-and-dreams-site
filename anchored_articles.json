@@ -3321,10 +3321,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-24-d-fraction-dynamics-grifola-frondosa-immunomodulation-and-metabolic.html": {
-    "txid": "local-dead-0ed2416a68016951",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-24-d-fraction-dynamics-grifola-frondosa-immunomodulation-and-metabolic.html",
+    "txid": "597f8db54098bcbe56f05a6c31dab8f162d397b0df9e021e63743ecf58714f49",
     "title": "D-Fraction Dynamics: Grifola Frondosa Immunomodulation and M",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-24-d-fraction-dynamics-grifola-frondosa-immunomodulation-and-metabolic.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a96d8519c4dea4c4478a0ab6add5e6b4325e0742b0da2d5cf545f4eb48d9fa95"
   },
   "2026-06-26-taurine-healthspan-research.html": {
     "txid": "b8173ef8a0aaa86e7ec4368f7a8957edcf27adbb4d91ef76d47d00d589bffee5",
