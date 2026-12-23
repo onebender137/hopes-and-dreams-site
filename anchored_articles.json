@@ -3807,10 +3807,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-04-body-awareness-mindfulness-stack.html": {
-    "txid": "local-dead-d495497e20a9dc69",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-04-body-awareness-mindfulness-stack.html",
+    "txid": "355a92b6739633fe8c8c4020d2a7f6cb01ec7a5adb3c55340dcad9d6157d827f",
     "title": "Body Awareness Mindfulness Stack",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-04-body-awareness-mindfulness-stack.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "590c6cc2da82bbfdb9de17561386624612e8e4ac470e05a0fcd9e0b35df9b2cb"
   },
   "2026-12-20-reclassifying-aging-modifiable-physiology-and-biomarker-driven.html": {
     "txid": "7857ef5d14cc6bdf3ac60913e275f42c341c861fec313ad191cc8f8f19cb5749",
