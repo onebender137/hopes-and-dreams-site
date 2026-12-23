@@ -3813,10 +3813,11 @@
     "anchored_at": "2026-12-20"
   },
   "2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html": {
-    "txid": "local-dead-c92cc18d76cc097f",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html",
+    "txid": "df5b8145725b2f0857a88b46f115c702c5379d685f8f14c4400e68ecbf7823b7",
     "title": "DMT Sixth Sense Perception: Exploring Alternate Neural Modal",
-    "anchored_at": "2026-12-20"
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-19-dmt-sixth-sense-perception-exploring-alternate-neural-modalities.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "5ba8c2c10e51baca716886e0437f2d0122e5c3d9174cf910b96cd3b2c649a7cb"
   },
   "2026-07-29-psilocybin-dmn-suppression-mechanism.html": {
     "txid": "8da6529b371b5ae86f331d06c2374bb7d14a512a122369c72c82a62471bd580f",
