@@ -3639,10 +3639,11 @@
     "content_sha256": "fd69eec20aa407112ec0ca800d9323a0bdd568b5a79a56b13bba56704b332a40"
   },
   "2026-05-06-phosphatidylserine.html": {
-    "txid": "local-dead-93c47fed2f4d2103",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-phosphatidylserine.html",
+    "txid": "a87a611d774ea9bf533b00319c9e02f5c81033279e63fb247b843f435a976f58",
     "title": "Phosphatidylserine",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-phosphatidylserine.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "158f4a1b8f029a5acef258de2e0ace60951e6bacfb2d1c1b3d6844fece1bf902"
   },
   "2026-05-07-peptides.html": {
     "txid": "6256d48ae030b27f33545a74a7bea2b8452351d1eaec52091aaf78896e009144",
