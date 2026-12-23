@@ -3405,10 +3405,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html": {
-    "txid": "local-dead-08b804fa829c4e99",
-    "url": "https://hopes-and-dreams.ca/articles/2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html",
+    "txid": "f882f1d8c6e34e8eb3215fd3b8d188f019c1847a0fdfc3a3ebcea0be5acb1dd9",
     "title": "5-HT2A Agonism and Cortical Signal Modulation in DMT",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "caf122535f9fe4db6fa11dab4b8116f062f33566987cbb469db1c4510b0bcf05"
   },
   "2026-06-28-choline-bitartrate-dream-cofactor.html": {
     "txid": "2d403b07590b06e924b1a0d75cd6767160a766956a00ca779ce2bd0706fe8bfe",
