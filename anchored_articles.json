@@ -2711,11 +2711,11 @@
     "content_sha256": "a2deaf914c43f71c565f7bc062c18b711eb75d0bbdda0578226b229b6912a87a"
   },
   "2026-05-19-tb-500-tissue-repair-mechanism.html": {
-    "txid": "local-e2b1af75ac471a59",
+    "txid": "c93d446bf42e37ced30492cb214d8895ace0d3192595df5ba0576049686347ee",
     "title": "TB-500 Tissue Repair Mechanism",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-19-tb-500-tissue-repair-mechanism.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "e2b1af75ac471a59527132edeb1bf33a19f262bfabcde1e10b94a78d533084a6"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "9af24bd4843a3a6526df60e6dcd250dcf0a46b553eb75dc073ff76c26e9c3363"
   },
   "2026-05-19-ghk-cu-skin-wound-healing.html": {
     "txid": "local-7d82edbe31f06567",
