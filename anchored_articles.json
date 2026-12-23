@@ -4089,5 +4089,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-07-23-alpha-gpc-neuroprotective-antioxidant-role.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "00d278b48d7f2bb16a4ad1f4f93be17be90699e4dba0b8c7b9aea5a54b15c519"
+  },
+  "2026-05-05-gaba-for-anxiety.html": {
+    "txid": "efd11809c33886527e4293a09a2f5ea9d0ee65bcb8d6d7fc648f6ae216f9be3b",
+    "title": "2026-05-05-gaba-for-anxiety.html",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-05-gaba-for-anxiety.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "7c98021c04c898d65f8deed45f116cb872608baa73b112a0f0ab05b151e1912d"
   }
 }
