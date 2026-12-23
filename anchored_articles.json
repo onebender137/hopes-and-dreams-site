@@ -3735,10 +3735,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-25-creatine-monohydrate-atp-reservoir.html": {
-    "txid": "local-dead-a5f4c672119267ec",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-creatine-monohydrate-atp-reservoir.html",
+    "txid": "4ba94c06e2743491c138be6dd12c0b47d1d517772853fe203485b0e05a18971a",
     "title": "Creatine Monohydrate ATP Reservoir",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-creatine-monohydrate-atp-reservoir.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "cb1b9968bcd08f405984a6a1bb517b582c3527c69a3b7eb97d74cbf2c36e2ff0"
   },
   "2026-05-07-unlocking-cellular-vitality-through-targeted-nad-precursor-strategies.html": {
     "txid": "40bcdfc602c6cabae484873455016e1e86018d25dd413ad279f3202e2f7d8631",
