@@ -3475,10 +3475,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html": {
-    "txid": "local-dead-f490cbb6eccdc292",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html",
+    "txid": "18408f563ce54d85de856c67a803fb9c26ec7f559bdcf5120959a4b9f8989125",
     "title": "Maitake D-Fraction: Enhancing Immune Response with Th-1 Domi",
-    "anchored_at": "2026-12-20"
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-13-maitake-d-fraction-enhancing-immune-response-with-th-1-dominance.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "8f4e103de1b4231d7fd895559ec19ed5e10fc47282e3b1250064fbbf5dff657e"
   },
   "2026-08-03-ginseng-nootropic-cognitive-enhancement.html": {
     "txid": "local-dead-ed721e7d443b3768",
