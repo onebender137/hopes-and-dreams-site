@@ -3195,10 +3195,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-13-biosynthesis-and-biological-impact-of-dmt.html": {
-    "txid": "local-dead-dfd652c283ddaaea",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-biosynthesis-and-biological-impact-of-dmt.html",
+    "txid": "local-3a1e0e6ba52acd21",
     "title": "Biosynthesis and Biological Impact of DMT",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-biosynthesis-and-biological-impact-of-dmt.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "3a1e0e6ba52acd21ec6d13c56ae88a869bc676d0e19f01c2d1ff457c81d96caf"
   },
   "2026-05-07-breathwork-wim-hof-box-breathing.html": {
     "txid": "e8a1d8d502ef4b877b2533f2947b7449d03e5e9965be20d831657eff4ee62da3",
