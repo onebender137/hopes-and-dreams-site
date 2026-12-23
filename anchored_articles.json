@@ -3572,10 +3572,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-01-mindfulness-discourse-awareness.html": {
-    "txid": "local-dead-d71662c8324da5e7",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-01-mindfulness-discourse-awareness.html",
+    "txid": "ea40a3009221b339aaa261a16cc1c521a53636d47fdca8cd17fe15fd76ca669e",
     "title": "Mindfulness Discourse Awareness",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-01-mindfulness-discourse-awareness.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ab544ee4e0dfb41ae9a2a01098353a493b358bb539d95f473435280911fbcecb"
   },
   "2026-10-10-enhancing-cognitive-function-with-nootropics.html": {
     "txid": "e4a01fd10599c534936aa7a5b0203dba5d425956a524556974b22fd39ea4b392",
