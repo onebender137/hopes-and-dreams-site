@@ -2690,11 +2690,11 @@
     "content_sha256": "9db0cb1788ac5cba4e50c89ee20467511cbe8afe78fb12b3e3780259d91db538"
   },
   "2026-08-06-baobab.html": {
-    "txid": "local-be97b78d4f1325f3",
+    "txid": "fd15214967514973764bdae70cade7e9f46b2bffd6b131f813101dfd7de099ce",
     "title": "Baobab",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-06-baobab.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "be97b78d4f1325f372b0bae0b77a38a324739c35947c1acb86c4c375ba42a83c"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "e934182e286b68e7b2e958817343e1f7676c61824bc19cc4840691f1a124f5ab"
   },
   "2026-05-20-noopept-synaptic-plasticity.html": {
     "txid": "local-ac4c2a2ac2b036cc",
