@@ -4355,5 +4355,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-06-10-pramiracetam-high-affinity-choline-uptake.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "faeac793e38fcc58375f7b81f1395373ba4b4567fbca3855c6e99166035ea3da"
+  },
+  "2026-06-02-rapamycin-mtor-suppression.html": {
+    "txid": "43db373860015e7cdf29489ed597d70385f2c93ea0c4f6ee1d11da8536dd686b",
+    "title": "2026-06-02-rapamycin-mtor-suppression.ht",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-02-rapamycin-mtor-suppression.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "894865e7ae27d6ee7c5126019adf87499ac5855335418298d92e6ddfaf93c423"
   }
 }
