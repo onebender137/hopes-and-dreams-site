@@ -2228,11 +2228,11 @@
     "content_sha256": "026b17cec67421f643e1c4ec1aba0e0f46f5d9c36912018222b7c8090f9010af"
   },
   "2026-08-09-bone-mineralization-mechanism-coldspringharb.html": {
-    "txid": "local-dead-3b51b3e0bb0a1e9f",
+    "txid": "10ff55294d18fd83e12f1af7d1ae2eb135f9474bc9c8597ef98a3ec6bf9ea95a",
     "title": "Bone Mineralization Mechanism ColdSpringHarb",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-09-bone-mineralization-mechanism-coldspringharb.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "891fffbe144dab78bf2a933e57586518fec0aeba25c10df902663236404abe5b"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "3a9d72ad58959c4941172a8f674d1b1ba382e77c840fb428ae8e99552589540a"
   },
   "2026-08-13-baobab.html": {
     "txid": "77aebf7387d2e0884ce0d4eb326b80f749faadbe252b679721393161e071678f",
