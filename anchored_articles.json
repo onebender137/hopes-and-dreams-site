@@ -3771,10 +3771,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-26-glycine-nac-methionine-restriction-mimetic.html": {
-    "txid": "local-dead-655a103f00ca6c10",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-glycine-nac-methionine-restriction-mimetic.html",
+    "txid": "e1502e0df050a4ce870406be4966b111722781e07716c908b394c7d63717e353",
     "title": "Glycine + NAC Methionine Restriction Mimetic",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-26-glycine-nac-methionine-restriction-mimetic.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "0ab257f43a841103f274dfe4ad0f97302e4c9f213dd5b92318993f0e87253c27"
   },
   "2026-07-13-enhancing-flexibility-through-dynamic-stretching-mechanics.html": {
     "txid": "c3f10d2faea46ae9d70fbcfab81431a62d81ff6161f0db5943a255020bd39c94",
