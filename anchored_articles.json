@@ -3858,5 +3858,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-05-sh2-domain-ligand-specificity-profiling.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "5ac07ea7b5ac89081976a583b5cf2fd8132069c49932cd13a1c52c25b08606f4"
+  },
+  "2026-10-05-understanding-dopamine-dysregulation-syndrome-mechanisms-and-management.html": {
+    "txid": "6f278f5c56cfc947d0dea767d335944f82c485cf4574556c658a14295da9553f",
+    "title": "2026-10-05-understanding-dopamine-dysreg",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-05-understanding-dopamine-dysregulation-syndrome-mechanisms-and-management.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "713b58aea3e140fd38ef8312883e692ccb193139588c0090ffe77a45ff45d297"
   }
 }
