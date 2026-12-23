@@ -3201,10 +3201,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-07-breathwork-wim-hof-box-breathing.html": {
-    "txid": "local-dead-22267a00bd5c4203",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-07-breathwork-wim-hof-box-breathing.html",
+    "txid": "e8a1d8d502ef4b877b2533f2947b7449d03e5e9965be20d831657eff4ee62da3",
     "title": "Breathwork (Wim Hof/Box Breathing)",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-07-breathwork-wim-hof-box-breathing.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "34552bb21482bf6d52443f313a75f52375169f9af55fba7c77c91cdc89fd2a1d"
   },
   "2026-10-13-nicotines-impact-on-attention-and-cognitive-performance.html": {
     "txid": "d5ae3d1fc1530cdabbdbd51e0b12140a5d1f841340dd13d82813c47cc9f8324d",
