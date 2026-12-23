@@ -3219,10 +3219,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-18-the-neurobiology-of-sulbutiamine.html": {
-    "txid": "local-dead-77c517f4bcceee09",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-18-the-neurobiology-of-sulbutiamine.html",
+    "txid": "abea841f0a0739809097c8afe5d4d3de74f573991da974bc813eadaf72c6beb1",
     "title": "The Neurobiology of Sulbutiamine",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-18-the-neurobiology-of-sulbutiamine.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "804b73ae0a9af88e1429b0b4813d4d996c3e215f056838d0470022b83d3db251"
   },
   "2026-10-10-enhancing-metabolism-with-cold-exposure.html": {
     "txid": "3c1cdcfa317bdd2d6201fa8bf1edcdca4524209aa299454f5c3abee401a9605e",
