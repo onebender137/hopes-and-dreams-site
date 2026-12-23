@@ -3935,5 +3935,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-09-09-enhancing-immune-function-with-turkey-tail-polysaccharopeptide.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "330e28f73ef765fb2a6caca0560014da9c7cd683ce0132702e2006c9305f1701"
+  },
+  "2026-04-23-molecular-biology-of-memory.html": {
+    "txid": "7081560b84a474557e5b4bd325e494c5d997dd8af5f15af136c3e03b7d548110",
+    "title": "2026-04-23-molecular-biology-of-memory.h",
+    "url": "https://hopes-and-dreams.ca/articles/2026-04-23-molecular-biology-of-memory.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "667e9de81926b2b2c82c9cdb6a74f7cfb148770b77743f619e2397c0d8e4fad3"
   }
 }
