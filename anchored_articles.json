@@ -1913,11 +1913,11 @@
     "content_sha256": "583a5da277424508389522f82295eb77542112db0261a5985d81e3f2de453e1b"
   },
   "2026-06-30-phosphatidylserine-modulates-membrane-fluidity-and-enzyme-activity.html": {
-    "txid": "local-26489fa3bc6b3805",
+    "txid": "e1605f584a257cbb235ea7e96a99760b8f76409130261081ec27d5ed9f4f8522",
     "title": "Phosphatidylserine Modulates Membrane Fluidity And Enzyme Ac",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-30-phosphatidylserine-modulates-membrane-fluidity-and-enzyme-activity.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "26489fa3bc6b380549fee58c5ede1fd089ca524a0caf66867ac6aac4e1787d6f"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "e2b764b7fb309fe75f8ce78f3c39bae0a70770ae54e872bcfaf8c881c2d25e96"
   },
   "2026-06-24-citicoline-acetylcholine-synthesis.html": {
     "txid": "local-223978f3718e611f",
