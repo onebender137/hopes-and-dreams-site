@@ -2263,11 +2263,11 @@
     "content_sha256": "f98e2e7a7701f99bc39251ebb8421e1ade5ab437ceec17c94bff73f4cddfcafe"
   },
   "2026-05-30-dmt.html": {
-    "txid": "local-dead-0464fed84305d3b4",
+    "txid": "b4a6bbe892aaa7e702436e1fbe8c0ac3311f468fafedfef2b90edcaa7b8a3834",
     "title": "dmt",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-30-dmt.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "f0bba4661c8c58d9d5d484cbf50a439610f7c5d57a5285cc03f77e77c3ce69c7"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "cfc6f7caceff5fe7c5dfd388ba4e682d2b99df0fe0309bd4be0e32c939bc9ff2"
   },
   "2026-06-05-ayahuasca-mao-a-oral-bioavailability.html": {
     "txid": "5d35c9bcefab6046881fa6ebb132ef4be01e63bc2d7106e4b3e507a7bd02c734",
