@@ -3851,5 +3851,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-07-harnessing-the-immunomodulatory-power-of-shiitake-mushrooms.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "a74b71d09a81ff53faa6cc51bd8d769e8ecd78b09cb38da37e725a9d4e714077"
+  },
+  "2026-10-05-sh2-domain-ligand-specificity-profiling.html": {
+    "txid": "5c637468776bd13730fd304434cd0c88792567eb443160e2edba382fd2b6bd90",
+    "title": "2026-10-05-sh2-domain-ligand-specificity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-05-sh2-domain-ligand-specificity-profiling.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "5ac07ea7b5ac89081976a583b5cf2fd8132069c49932cd13a1c52c25b08606f4"
   }
 }
