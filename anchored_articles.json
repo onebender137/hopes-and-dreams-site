@@ -3886,5 +3886,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-10-04-optimizing-dopamine-synthesis-pathways.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "7673f4a92f56df29441927d7ddf33044e6a83590a47b697bffee4e5a9444330f"
+  },
+  "2026-04-30-nicotinic-acetylcholine-receptors.html": {
+    "txid": "f823a6f1ec3ce1906613b28a7d0be96da354339fa7cdfa20de3550c98b77fc84",
+    "title": "2026-04-30-nicotinic-acetylcholine-recep",
+    "url": "https://hopes-and-dreams.ca/articles/2026-04-30-nicotinic-acetylcholine-receptors.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "f403ebbe40fc0f95ca2d5e9583d5999fa63b163ed21c91a1cab80156019dd05e"
   }
 }
