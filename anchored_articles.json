@@ -3759,10 +3759,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-13-dmt.html": {
-    "txid": "local-dead-e918fadc2ca2c7a1",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-13-dmt.html",
+    "txid": "3815fd0198ce09d21f5de0fec99dc0592bb2e74f904a3f99a7f196a6becf5d0b",
     "title": "DMT",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-13-dmt.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "0b92c0eaace39c4b0e7d0e67d704344a39baac3e8067304ca0a8da103230d441"
   },
   "2026-06-28-mugwort-vivid-dream-tradition.html": {
     "txid": "2e0d9cdc583ee0896626c659513211adb992ee97765885ec0a9f4f7161b97a33",
