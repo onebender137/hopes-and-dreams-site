@@ -1350,11 +1350,11 @@
     "content_sha256": "dd3f2552865bdb4d6a657ae382a95b1eaf82e8e7ae76be1709bb290a256e6688"
   },
   "2026-09-03-glycine-nac-methionine-restriction-mimetic.html": {
-    "txid": "local-de9d2cd115a9db9f",
+    "txid": "f800245c66f393bae4d9cd9a1dd10b06049dad5ca8e7f1d373cb7794ab2bace8",
     "title": "Glycine + NAC Methionine Restriction Mimetic",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-03-glycine-nac-methionine-restriction-mimetic.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "de9d2cd115a9db9f55678c948320b4149f8cad402d511aa7859cf463064271dd"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "5dd10c6d7909629ca56e3d725aaf051ce404a34ebd9f12adcf85510e8972e400"
   },
   "2026-10-27-nac-thiol-dynamics-glutamate-modulation-and-blood-brain-barrier.html": {
     "txid": "adc7672c464c71e72bd7e69de8cd51b28729e2135d74039f4364b43b470e9d62",
