@@ -3542,10 +3542,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-20-compression-therapy-lymphatic-flow.html": {
-    "txid": "local-dead-56faf2b14bf18d51",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-20-compression-therapy-lymphatic-flow.html",
+    "txid": "b25eaa982cc12a0633f9e2bfa263cb26449bb1231d2f029734ce30aaf4ba4aa4",
     "title": "Compression Therapy Lymphatic Flow",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-20-compression-therapy-lymphatic-flow.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "af1e84a0347af4b262b9a81d0b006a285186b1757c4e91cbbb5a2aa4035718c3"
   },
   "2026-06-18-alpha-gpc-choline-donor-stack.html": {
     "txid": "16205c5cb8d9c773f8cadcea23fbc5ffc90a35d7df2609065a950fb42a96296e",
