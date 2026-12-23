@@ -3375,10 +3375,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-13-enhancing-memory-with-nootropics.html": {
-    "txid": "local-dead-a0127e6f9b1e99c2",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-enhancing-memory-with-nootropics.html",
+    "txid": "244744df85415f11cc30f776160316d50a0e4c81c86dfb3e4faf5738be196332",
     "title": "Enhancing Memory with Nootropics",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-13-enhancing-memory-with-nootropics.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "aaa793076285f492a1607b164cdd7e04350fd214c5ae3331634c0920121ae9bb"
   },
   "2026-12-18-modulating-load-velocity-the-3-1-periodization-paradigm-for.html": {
     "txid": "a8ba4d2f640bb0171eaf97d75034d5685e29b3fd1becf52ec774a136a5f7bd99",
