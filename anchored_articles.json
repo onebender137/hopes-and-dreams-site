@@ -3566,10 +3566,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-08-mechanisms-and-tactics-of-dmt-metabolism.html": {
-    "txid": "local-dead-fd27f330765d53e2",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-mechanisms-and-tactics-of-dmt-metabolism.html",
+    "txid": "58160e1585fe573b1fac9d15a62616677183eb63012b012301a029f47ae83287",
     "title": "Mechanisms and Tactics of DMT Metabolism",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-mechanisms-and-tactics-of-dmt-metabolism.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a5cacd33ab0cb1bb4cf8e580b1aa40c4ff65f8304837771e00c24830cf2a7443"
   },
   "2026-08-01-mindfulness-discourse-awareness.html": {
     "txid": "ea40a3009221b339aaa261a16cc1c521a53636d47fdca8cd17fe15fd76ca669e",
