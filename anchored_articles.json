@@ -3438,10 +3438,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-22-ashwagandha-cortisol-modulation.html": {
-    "txid": "local-dead-34813ecfd6463923",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-22-ashwagandha-cortisol-modulation.html",
+    "txid": "cf6a4509004ac8f5938e7d6187b27f1671a4bf4fc6b9a452cd6bbfc34d1ade6c",
     "title": "Ashwagandha Cortisol Modulation",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-22-ashwagandha-cortisol-modulation.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "31ab7888f84fe4ec2bb14c0831f315194bbdbe24ec3e00a309362aba004bc62d"
   },
   "2026-10-12-synergy-of-mitragynine-and-7-hydroxymitragynine-mechanism-and.html": {
     "txid": "bbd7f51ddf2457d1dee27b4a646527f0b65844278b054587532feabdc55949eb",
