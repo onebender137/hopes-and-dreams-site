@@ -3747,10 +3747,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-19-pqq-mitochondrial-biogenesis.html": {
-    "txid": "local-dead-c33b0876ee5afbd3",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-19-pqq-mitochondrial-biogenesis.html",
+    "txid": "091d52f0a50337a3e4f22c0f05e0b4cebda646b924233b6fa4b6a8af0d6cb6cc",
     "title": "PQQ Mitochondrial Biogenesis",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-19-pqq-mitochondrial-biogenesis.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "321b5a8f55082eec99d75599cf912957b4d619995a922450c88a7c30fe96984d"
   },
   "2026-06-27-lsd-25.html": {
     "txid": "f53018328930b99674cf642aefd6d3b026321f2e533c19f8e24f6aef4b711825",
