@@ -1393,11 +1393,11 @@
     "content_sha256": "f9ee800e555db8c30fd22236eeb12560cdb286372bd2ffeb80424bcf51ce2cc3"
   },
   "2026-09-03-berberine-ampk-activation.html": {
-    "txid": "local-77390c84200763c6",
+    "txid": "00d201d8c0f44276bb766ca21925e612ad959be965beb7ee76a8cfef88f213a7",
     "title": "Berberine AMPK Activation",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-03-berberine-ampk-activation.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "77390c84200763c6b22b7b5463fa8f4f4ab7367fc87c494a08a7b734c227d5aa"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "d615d9429d75c711d077c37f2871f703abfe5c53e8a30d55065ed2d4ddfdce71"
   },
   "2026-09-01-curcumin-phytosome-inflammation-resolution.html": {
     "txid": "local-275015d5926f6235",
