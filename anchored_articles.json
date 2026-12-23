@@ -3801,10 +3801,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-14-prana-flow-enhancement-protocol.html": {
-    "txid": "local-dead-fc99c495e64f15ba",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-14-prana-flow-enhancement-protocol.html",
+    "txid": "bd4073ce615187178d1255eacc71f4e36c9953291e0751b90567473f6ddecd28",
     "title": "Prana Flow Enhancement Protocol",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-14-prana-flow-enhancement-protocol.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "3058a6f50d0000e9fa146540e8b14bc16921e0f69a22402b810940fbc4e28b71"
   },
   "2026-08-04-body-awareness-mindfulness-stack.html": {
     "txid": "355a92b6739633fe8c8c4020d2a7f6cb01ec7a5adb3c55340dcad9d6157d827f",
