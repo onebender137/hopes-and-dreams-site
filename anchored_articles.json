@@ -1786,11 +1786,11 @@
     "content_sha256": "a4aa93773dbe92994ff8f2bdd053c6fc25df798855010c4261c76153a3ce5bae"
   },
   "2026-07-08-mitragynine-7-oh-pharmacology.html": {
-    "txid": "local-83c558ffa37cff98",
+    "txid": "483e8cc065b664afda9f0c2a5ae71b34ae816cbc7cf40bb8d51036737d54cf3c",
     "title": "Mitragynine 7-OH Pharmacology",
     "url": "https://hopes-and-dreams.ca/articles/2026-07-08-mitragynine-7-oh-pharmacology.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "83c558ffa37cff984f47390374d839c2c6815f80525263009b81d046b929db1f"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "67063f23a608b86fc5c3f870e99eb92ece6ef08976e9e319bc806c2602e4a30a"
   },
   "2026-07-11-omega-3-spm-resolvins.html": {
     "txid": "local-d87f29771b017219",
