@@ -3399,10 +3399,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html": {
-    "txid": "local-dead-f74360dfd0511bc4",
-    "url": "https://hopes-and-dreams.ca/articles/2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html",
+    "txid": "82b93abd54008d9d7471dab8982f2a113bed50a2a4344078feedaac28b11e798",
     "title": "Harnessing Dopamine Systems for Enhanced Reward Behavior",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "c453f7e25decc1dcdc1f85801ef3b20fc22debf44ccf31e41e8e3ec6637baffd"
   },
   "2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html": {
     "txid": "f882f1d8c6e34e8eb3215fd3b8d188f019c1847a0fdfc3a3ebcea0be5acb1dd9",
