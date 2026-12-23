@@ -4600,5 +4600,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-05-05-optimizing-mitochondrial-function-with-pyrroloquinoline-quinone-pqq.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "064425e5b83a703d32ba605fdb733cba51b28cd098d97c59b3164269776a2ad5"
+  },
+  "2026-12-23-n-acetylcysteine-glutamatergic-modulation-and-blood-brain-barrier.html": {
+    "txid": "local-b40278c108b1ed4e",
+    "title": "N-Acetylcysteine: Glutamatergic Modulation and Blood-Brain Barrier",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-23-n-acetylcysteine-glutamatergic-modulation-and-blood-brain-barrier.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "b40278c108b1ed4e84b83e7f31437e212c1faf44c8b61d7a96176d2b4e305fe0"
   }
 }
