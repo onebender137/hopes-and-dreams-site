@@ -3394,10 +3394,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-15-alpha-gpc-dosage-optimization-protocol.html": {
-    "txid": "local-dead-df4c82de1db06cb2",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-15-alpha-gpc-dosage-optimization-protocol.html",
+    "txid": "db6ca0b97a27e16c7e7fff9c209e9b239ff33dc532fabf4f50c0cf596f460a04",
     "title": "Alpha-GPC Dosage Optimization Protocol",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-15-alpha-gpc-dosage-optimization-protocol.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "d74fe2149bfd64a5468a9b564095438066ac5f5bb7e4b7ec193d5be37355803b"
   },
   "2026-09-27-harnessing-dopamine-systems-for-enhanced-reward-behavior.html": {
     "txid": "82b93abd54008d9d7471dab8982f2a113bed50a2a4344078feedaac28b11e798",
