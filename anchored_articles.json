@@ -3900,5 +3900,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-05-01-autophagy-induction.html",
     "anchored_at": "2026-12-22",
     "content_sha256": "1f8bab01dbe2bf01fe33f1d84a689ed4afba6847df2c3d9f79aa3e2fc33867e0"
+  },
+  "2026-07-01-thymosin-alpha-1-immune-optimization.html": {
+    "txid": "5da6818f73bf93b22be292b24d96ded1a39d50e30653649c5f6042acc2403f95",
+    "title": "2026-07-01-thymosin-alpha-1-immune-optim",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-01-thymosin-alpha-1-immune-optimization.html",
+    "anchored_at": "2026-12-22",
+    "content_sha256": "a52f6cf567bd9a1b85822cdb493e4b1124c98cb95604914cbe751f4118030316"
   }
 }
