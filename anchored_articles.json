@@ -1765,11 +1765,11 @@
     "content_sha256": "eb1e0be3d71f3084a54bf311840ac7eb15fe0b96010aa219509b6828af2d0daa"
   },
   "2026-07-12-body-temperature-reduction-for-sleep-quality.html": {
-    "txid": "local-55828ff121759fa3",
+    "txid": "a04caf201060310419baf6abaa1e8963f42be4b15c02fdc5ded32082a22d33a6",
     "title": "Body Temperature Reduction for Sleep Quality",
     "url": "https://hopes-and-dreams.ca/articles/2026-07-12-body-temperature-reduction-for-sleep-quality.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "55828ff121759fa3a96d96ca650d93c64da569ff4693740f77747e7803105b85"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "73f6d2bc853140d79412486a1062315b49f44ea1c3065714bf8fbce39c076cbe"
   },
   "2026-07-12-baobab-powder-benefits.html": {
     "txid": "281f8b7cd1228b15416615d4386cf78f5818d6e60c6c3462c2187a2b54a5a6f3",
