@@ -4250,5 +4250,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-06-12-wbtb-lucid-dreaming-protocol.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "606e7d8b6f7f073419e9ce9a72a8977e5232d7a0816cf94215af440cca4ed186"
+  },
+  "2026-05-01-alpha-gpc-choline.html": {
+    "txid": "8bb628fb4acb2d39e8591f47c5acdfc7e038c2ed633de1c39bd5a336ecdae129",
+    "title": "2026-05-01-alpha-gpc-choline.html",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-01-alpha-gpc-choline.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "aeea5d2392369b4a6c20048c7bcc260911c482e97d8d88a593d90286547d6f60"
   }
 }
