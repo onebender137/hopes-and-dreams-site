@@ -3267,10 +3267,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-08-02-consciousness-development-stages-protocol.html": {
-    "txid": "local-dead-31205fdf547fc9de",
-    "url": "https://hopes-and-dreams.ca/articles/2026-08-02-consciousness-development-stages-protocol.html",
+    "txid": "379f6fe36ef36f012ece15247055254106a309479a7710df977b304d97645573",
     "title": "Consciousness Development Stages Protocol",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-08-02-consciousness-development-stages-protocol.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "b640d766cef546a462d185adb6ae70855f7c4451f9c294fd2f505eea6b55434d"
   },
   "2026-10-17-the-neurochemical-dynamics-of-l-dopa-in-parkinsons-disease.html": {
     "txid": "de374d765b933382e308f32a975cc03a17ceb21455897086241ddfe1b4e71f19",
