@@ -1125,11 +1125,11 @@
     "content_sha256": "86f9b8ee2ff1885d44aeef0f698fba698a295588f44675698760cf51c6fc35fb"
   },
   "2026-09-22-carnitine-acyltransferases-the-biochemistry-of-beta-oxidation.html": {
-    "txid": "local-dead-10d2b8838090689d",
+    "txid": "97ded1c53e927bcc68077a69236424b1aa0f35e9ea9ce16957c7db1d76eda130",
     "title": "Carnitine Acyltransferases: The Biochemistry of Beta-Oxidati",
     "url": "https://hopes-and-dreams.ca/articles/2026-09-22-carnitine-acyltransferases-the-biochemistry-of-beta-oxidation.html",
-    "anchored_at": "2026-12-20",
-    "content_sha256": "cd462abb2211ef7bb92c99b94b1bbe2f77fee18f13a895820ee6c3ee9d40d860"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "62c7a38645729230bec0e425a6546026b253cf5461838a332fea43fc84b3e7ce"
   },
   "2026-09-21-nicotine-nootropics-enhancing-cognitive-function-with-nicotine.html": {
     "txid": "local-dead-231601feea55bdb4",
