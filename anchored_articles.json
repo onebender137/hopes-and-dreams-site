@@ -1983,11 +1983,11 @@
     "content_sha256": "fc2ed9aefa470b6d3f070f541844e2289c9031af9fc016051d9c1ed75ef9288f"
   },
   "2026-10-04-mhc-peptide-binding-groove-variability.html": {
-    "txid": "local-76d92b1b6353867f",
+    "txid": "local-d71936b898553767",
     "title": "2026-10-04-mhc-peptide-binding-groove-va",
     "url": "https://hopes-and-dreams.ca/articles/2026-10-04-mhc-peptide-binding-groove-variability.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "76d92b1b6353867f89c820c9675b971b1ce754fe06c91c2abb4f2bee8933955a"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "d71936b8985537671b127493db06f648eacb38dfbfdb22b7828dd02254214ad8"
   },
   "2026-10-02-enhancing-atp-production-with-cordyceps-sinensis.html": {
     "txid": "ddd0bb3c2f4dbc8af9c9e961d532b13b1ea90807ef3d19caa6a20bae10c245e0",
@@ -1997,11 +1997,11 @@
     "content_sha256": "79f649d189afb3da63afe481da723a1055ec03872be76d78d760dfa7fa9d0bfd"
   },
   "2026-10-04-adaptogenic-properties-of-cordyceps-sinensis.html": {
-    "txid": "local-49072d067cea9814",
+    "txid": "4f071f2f32c9e0c3c1361f3fd1895cdb07d03ca18581e65c862cd627f37b592c",
     "title": "2026-10-04-adaptogenic-properties-of-cor",
     "url": "https://hopes-and-dreams.ca/articles/2026-10-04-adaptogenic-properties-of-cordyceps-sinensis.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "49072d067cea9814752aee002b487b72c747c7aaecfe44823bf9116af29a9a0e"
+    "anchored_at": "2026-12-22",
+    "content_sha256": "6704cc447d10d4327e95dd382b16f717e5a330224f92a240d4c452373ad6c17e"
   },
   "2026-06-30-magnesium-l-threonate-enhances-brain-function.html": {
     "txid": "local-8855a739a6d8c9b4",
@@ -2011,11 +2011,11 @@
     "content_sha256": "8855a739a6d8c9b472e747085551be8fb5cafb288639f46ee461bf881986b8a1"
   },
   "2026-10-03-pharmacology-of-dmt-metabolism-in-ayahuasca.html": {
-    "txid": "local-d4e6f447cb629e8e",
+    "txid": "local-ed09bb8ba58ff1fb",
     "title": "Pharmacology of DMT Metabolism in Ayahuasca",
     "url": "https://hopes-and-dreams.ca/articles/2026-10-03-pharmacology-of-dmt-metabolism-in-ayahuasca.html",
     "anchored_at": "2026-12-22",
-    "content_sha256": "d4e6f447cb629e8eb6656112c1ec3b708adce240a7ce357df23cd34794b6f01a"
+    "content_sha256": "ed09bb8ba58ff1fb7020db0661dba2cca787c66bc9982aff769b8581b9f4b1e2"
   },
   "2026-10-05-mitochondrial-h-sup-sup-gradient-and-atp-synthesis-mechanism-and.html": {
     "txid": "local-5f2debf3793d5b5f",
