@@ -2585,11 +2585,11 @@
     "content_sha256": "9380745bc8b297e7924093cd9eeef5d954c59abf0e43b99e86b8ef543aef6b2b"
   },
   "2026-05-22-biohacking-protocol.html": {
-    "txid": "local-1fcf77ad6cf85847",
+    "txid": "1ba400161a7107d9ddbd8844b0ea4d2835da0573a78e4c3954e143b5e41e116f",
     "title": "Biohacking Protocol",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-22-biohacking-protocol.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "1fcf77ad6cf858478f9c0e9868cc45734ddbc9c37fed53edda551c270a054410"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "53494521cac1f106107974c639a460b5044f87a5070ca117f2500e369bffae86"
   },
   "2026-08-12-lucid-dreaming-cognitive-tool.html": {
     "txid": "c2b4b3ed2e4653096ac2ce46af78be0d3557d90ea54d8e1bf17ba5c3cf99c80d",
