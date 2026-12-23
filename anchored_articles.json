@@ -2683,11 +2683,11 @@
     "content_sha256": "bfc9fb0ae8df49a4d287e293238a1b8fd9ef73b336739f0fe06fec36c0f7e5fe"
   },
   "2026-05-20-phosphatidylserine-membrane-optimization.html": {
-    "txid": "local-9db0cb1788ac5cba",
+    "txid": "64a55a7e4d0d269f0003cef6f1bd2f0cf0bbd4e281085b2f8f42e17fc2514697",
     "title": "Phosphatidylserine Membrane Optimization",
     "url": "https://hopes-and-dreams.ca/articles/2026-05-20-phosphatidylserine-membrane-optimization.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "9db0cb1788ac5cba4e50c89ee20467511cbe8afe78fb12b3e3780259d91db538"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "c9c7c84d085d9b4321c179df7d0afa60ee18b2e8cd7d7721fb59ea1528be5419"
   },
   "2026-08-06-baobab.html": {
     "txid": "fd15214967514973764bdae70cade7e9f46b2bffd6b131f813101dfd7de099ce",
