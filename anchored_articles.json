@@ -3315,10 +3315,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-09-optimizing-adrenal-function-with-adrenal-stimulation-salt-inversion.html": {
-    "txid": "local-dead-842b3c36e10eb804",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-09-optimizing-adrenal-function-with-adrenal-stimulation-salt-inversion.html",
+    "txid": "5658357ae89e06bbcd6a9042a3fa4a22fa1e208d03229857b2a858bc494ab295",
     "title": "Optimizing Adrenal Function with Adrenal Stimulation Salt In",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-09-optimizing-adrenal-function-with-adrenal-stimulation-salt-inversion.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "0fb75156da6ab31684d06326cc0583dfd49fe2ee70236b33b857554c8aba4fe1"
   },
   "2026-10-24-d-fraction-dynamics-grifola-frondosa-immunomodulation-and-metabolic.html": {
     "txid": "597f8db54098bcbe56f05a6c31dab8f162d397b0df9e021e63743ecf58714f49",
