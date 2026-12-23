@@ -3237,10 +3237,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-08-navigating-the-risks-of-excessive-l-dopa-dosage.html": {
-    "txid": "local-dead-bf2077117ab142fe",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-navigating-the-risks-of-excessive-l-dopa-dosage.html",
+    "txid": "76368b9fbe35a0001ff9683d9bc52ebde1536d0204709f282a1ee065114f8374",
     "title": "Navigating the Risks of Excessive L-Dopa Dosage",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-navigating-the-risks-of-excessive-l-dopa-dosage.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "1ace33278ed35da9f94d41cd1586431f8ce524b15d900ed64c055a6981f6ea4a"
   },
   "2026-10-16-fatty-acid-beta-oxidation-the-pathway-to-efficient-energy.html": {
     "txid": "ee210fa76014452658969327e7da8efe88993a3acb42d4cf448efb3802cd7014",
