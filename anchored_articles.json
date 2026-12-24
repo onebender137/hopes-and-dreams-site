@@ -3074,10 +3074,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-06-dopamine-fasting.html": {
-    "txid": "local-dead-04849b64d06a4415",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-dopamine-fasting.html",
+    "txid": "b7fed31cc4ce82201e4dee6a0b679429ff5ada2ee2d410e8fd890e95779e63a1",
     "title": "Dopamine Fasting",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-dopamine-fasting.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "436f538d7f799b4acebf16152a74093ef6254b9e3e59b6fb392ef82bd814330d"
   },
   "2026-10-08-predicting-mhc-ii-peptide-binding-specificity.html": {
     "txid": "88590880e55e1f8570d60f7adf7b431febb2a813b7eb7fc96070c2529f300513",
