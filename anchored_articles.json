@@ -3128,10 +3128,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-06-peptides.html": {
-    "txid": "local-dead-779008d78958ec3e",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-peptides.html",
+    "txid": "b077aa87e984258161311e6967cfbb89a9f9d6d3d5d467b65547bc80edf5d5d4",
     "title": "Peptides",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-06-peptides.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "8ab5e7f64c0f0df8e6ef7f9e982875a80ecc69a11cfe91959f405f1064d4baf4"
   },
   "2026-10-09-enhancing-neurological-health-with-lions-mane-mushrooms.html": {
     "txid": "9b4e9c1c7359327c5e1b7edc9a09aa3810ca773905de4a4b9664479354944f2e",
