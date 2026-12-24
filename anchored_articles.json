@@ -3086,10 +3086,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-15-enhancing-cognitive-performance-with-phosphatidylserine.html": {
-    "txid": "local-dead-a980df800fb712ca",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-15-enhancing-cognitive-performance-with-phosphatidylserine.html",
+    "txid": "ebf60455a7ce496b6cffbbbe8fbe9a488b78019e4fa489471786d75146740a73",
     "title": "Enhancing Cognitive Performance with Phosphatidylserine",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-15-enhancing-cognitive-performance-with-phosphatidylserine.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "3c0715e6a933c9d04f9366680ca8801d1cce5040660b9f9a5f354cba7c2b4afc"
   },
   "2026-06-25-pqq-mitochondrial-biogenesis.html": {
     "txid": "adbc6d0fb6d9acc8e00d0be0e0828e9812ab504076157636232c21c642e1d15f",
