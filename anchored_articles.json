@@ -5035,5 +5035,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-07-03-reishi-immune-modulation.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "8553a325e50317f0328f11f191d4f5f6fc800cb95b98972c2f662f5e805f3b0f"
+  },
+  "2025-05-15-separation-protocol-darius-wright.html": {
+    "txid": "69e7d09c7d97d03787de9d8d3c01b599276e07623e98b5db0f33cd719bce98d5",
+    "title": "2025-05-15-separation-protocol-darius-wr",
+    "url": "https://hopes-and-dreams.ca/articles/2025-05-15-separation-protocol-darius-wright.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "be756287392f7f6f2a676353d2919d4ef212fd6d5310ad2afe99613ff00de7e9"
   }
 }
