@@ -3134,10 +3134,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-09-enhancing-neurological-health-with-lions-mane-mushrooms.html": {
-    "txid": "local-dead-fca2a5914206ec38",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-09-enhancing-neurological-health-with-lions-mane-mushrooms.html",
+    "txid": "9b4e9c1c7359327c5e1b7edc9a09aa3810ca773905de4a4b9664479354944f2e",
     "title": "Enhancing Neurological Health with Lions Mane Mushrooms",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-09-enhancing-neurological-health-with-lions-mane-mushrooms.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "d262ad9bbc19e63fcb18aa03a524515480031dff7d3c43b1f40535a908714bd6"
   },
   "2026-10-23-nac.html": {
     "txid": "afc957020a19900b34250a95af1addccf472355c86e0283907e1aa4be03ed313",
