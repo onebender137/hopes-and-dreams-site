@@ -3029,10 +3029,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-05-05-the-neurobiology-of-sulbutiamine-optimizing-cognitive-function-via-nmda-receptor-modulation.html": {
-    "txid": "local-dead-87ba24ace7cd6a65",
-    "url": "https://hopes-and-dreams.ca/articles/2026-05-05-the-neurobiology-of-sulbutiamine-optimizing-cognitive-function-via-nmda-receptor-modulation.html",
+    "txid": "5c478ca9e191dce2499cbd88dfdef25ba280b891a5942bbde75bd4b5b98de936",
     "title": "The Neurobiology of Sulbutiamine: Optimizing Cognitive Funct",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-05-the-neurobiology-of-sulbutiamine-optimizing-cognitive-function-via-nmda-receptor-modulation.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "795791fa6ca20baa4c41c98e79f6126b5020c7a79d4c2e604cf6f7f1c38cfea2"
   },
   "2026-05-08-nad.html": {
     "txid": "a122ae8e849367792909012c1a25ef127174348b188c14560680ba54a417636a",
