@@ -4893,5 +4893,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-04-23-glycine-nmda-receptor-modulation-and-sleep-regulation.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "a8b3d0ccda78b20e7145cb74b350a148fe0157f0bff6fe7211bf7358a79ab260"
+  },
+  "2026-06-13-citicoline-acetylcholine-synthesis.html": {
+    "txid": "74d6bba84b660d281a86ac44e44e599dd61262809154680bcc80c07b22c870be",
+    "title": "2026-06-13-citicoline-acetylcholine-synt",
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-13-citicoline-acetylcholine-synthesis.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "a885479dda4a88341b53aae380740376fed745ed5bd94a76aab93da7e4de0e29"
   }
 }
