@@ -3080,10 +3080,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-08-predicting-mhc-ii-peptide-binding-specificity.html": {
-    "txid": "local-dead-af0693956cfddad6",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-predicting-mhc-ii-peptide-binding-specificity.html",
+    "txid": "88590880e55e1f8570d60f7adf7b431febb2a813b7eb7fc96070c2529f300513",
     "title": "Predicting MHC-II Peptide Binding Specificity",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-08-predicting-mhc-ii-peptide-binding-specificity.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "f74549eed27d85cfab8a558bbd2afea8874a0db6bc4a79b3f0a65da05aa893bd"
   },
   "2026-10-15-enhancing-cognitive-performance-with-phosphatidylserine.html": {
     "txid": "ebf60455a7ce496b6cffbbbe8fbe9a488b78019e4fa489471786d75146740a73",
