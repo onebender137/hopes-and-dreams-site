@@ -5181,5 +5181,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-07-23-neuropsychiatr-dis-treat-alpha-gpc-studies.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "8c982ff08772400bf289b2a33e58b96bf5b483a80ecd7dc8befca13ad161ab9f"
+  },
+  "2026-07-05-gaba-receptor-pharmacology.html": {
+    "txid": "62bfab42131ea722711bb66ab5746e52f57a927b0b3f9c72dde5ccdb81ab8a91",
+    "title": "2026-07-05-gaba-receptor-pharmacology.ht",
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-05-gaba-receptor-pharmacology.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "29976c76e4f8cffecac666bc8c27a1ef103c7f4888afa04e47f9493fccf2d417"
   }
 }
