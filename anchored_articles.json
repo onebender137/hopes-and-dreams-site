@@ -4950,5 +4950,12 @@
     "url": "https://hopes-and-dreams.ca/articles/template.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "ba1777ed881da3d366d4cb514ec946fccfe94fdbccaa49ad19b8a8fe2f60f870"
+  },
+  "2026-05-01-the-science-of-coffee.html": {
+    "txid": "86ab148eb8c69f9552ecc20b8499753e55fc012429b4747a2f23b8838d79ca8f",
+    "title": "2026-05-01-the-science-of-coffee.html",
+    "url": "https://hopes-and-dreams.ca/articles/2026-05-01-the-science-of-coffee.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ad658ba485687d1af787f659356dd1a9435ef75198cec67d45be56d6720f4837"
   }
 }
