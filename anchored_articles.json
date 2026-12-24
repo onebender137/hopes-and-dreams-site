@@ -3092,10 +3092,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-06-25-pqq-mitochondrial-biogenesis.html": {
-    "txid": "local-dead-59c0a36dfa25b37f",
-    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-pqq-mitochondrial-biogenesis.html",
+    "txid": "adbc6d0fb6d9acc8e00d0be0e0828e9812ab504076157636232c21c642e1d15f",
     "title": "PQQ Mitochondrial Biogenesis",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-06-25-pqq-mitochondrial-biogenesis.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "31f5025468cc46cc15c23aef8a3f8bf9b94695cd51f4e91e0e48ab5c2632e7c8"
   },
   "2026-10-19-hyper-sexuality-and-l-dopa-the-dopamine-dysregulation-syndrome.html": {
     "txid": "3a9721183f1818ae03155cb558ceea7baeb92e94eb0b7de7c33a28b6f0320f89",
