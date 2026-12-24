@@ -2326,11 +2326,11 @@
     "content_sha256": "ca414074575457d8fb47890c9a718099f50f7fc4cb784e7d3e9cb8815683c2cf"
   },
   "2026-08-08-vitamind-gaba-synthesis-pathway.html": {
-    "txid": "local-b8f068937d5f5bdb",
+    "txid": "cd46932d66d92607c284cd5d313762d22dfdc84222f5ed2087af521e010d96c3",
     "title": "VitaminD GABA Synthesis Pathway",
     "url": "https://hopes-and-dreams.ca/articles/2026-08-08-vitamind-gaba-synthesis-pathway.html",
-    "anchored_at": "2026-12-22",
-    "content_sha256": "b8f068937d5f5bdb9d0cf72e63751844514c6fd54e82d78c1008005de44bb972"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "1684b7fc3f8b2285557bc8fd403b8c67afe762b91f4ccde47e19009503c7098c"
   },
   "2026-05-29-sauna-heat-shock-protein-activation.html": {
     "txid": "7ee40e2146a0b4c13e758cbe216fd4ac64394fb5a8c76f2a423bb7dc4ced99d2",
