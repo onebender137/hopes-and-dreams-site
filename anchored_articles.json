@@ -3023,10 +3023,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-07-13-met-and-pnf-for-muscle-tuning.html": {
-    "txid": "local-dead-7e0e0adb5b5f8165",
-    "url": "https://hopes-and-dreams.ca/articles/2026-07-13-met-and-pnf-for-muscle-tuning.html",
+    "txid": "b4049583575ec3d71c2bfb1627b3cd4bda73f0a035391ce81d265d331b752380",
     "title": "MET and PNF for Muscle Tuning",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-07-13-met-and-pnf-for-muscle-tuning.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "cf7c9f08acf1f96a64aa9594be749bd1b3d8b0d3e9f9faa483bfa4ca8cc56496"
   },
   "2026-05-05-the-neurobiology-of-sulbutiamine-optimizing-cognitive-function-via-nmda-receptor-modulation.html": {
     "txid": "5c478ca9e191dce2499cbd88dfdef25ba280b891a5942bbde75bd4b5b98de936",
