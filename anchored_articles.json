@@ -3170,10 +3170,11 @@
     "anchored_at": "2026-12-19"
   },
   "2026-10-14-enhancing-mitochondrial-beta-oxidation-flux.html": {
-    "txid": "local-dead-610e853f1c669433",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-14-enhancing-mitochondrial-beta-oxidation-flux.html",
+    "txid": "054fb74bc2d17cb326267a89c8d05af31668c9370d95e25c930f6099be9f8504",
     "title": "Enhancing Mitochondrial Beta-Oxidation Flux",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-14-enhancing-mitochondrial-beta-oxidation-flux.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "4f41f4147157247bea2d4e6ba095bf04756ef22d400ceda9e10c1a8e0df0948e"
   },
   "2026-10-20-haritaki-acetylcholinesterase-inhibition-and-cholinergic-optimization.html": {
     "txid": "f541aad6e0a5b7ae103a01fb470311dcd98b196319594881b66aa9d0986e9c0b",
