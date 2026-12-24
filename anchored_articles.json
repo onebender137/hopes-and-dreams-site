@@ -1941,11 +1941,11 @@
     "content_sha256": "b790bf205700cf466c574ecdd1338b2dc5f69c1da0548a83081d3cb4e5bb1824"
   },
   "2026-06-23-low-dose-melatonin-circadian-entrainment.html": {
-    "txid": "local-5147db3112d2c501",
+    "txid": "d6396a3820d33ad366708df2d7027bc6a4b1655d49c1fe653dba0ebcee12c7bf",
     "title": "Low-Dose Melatonin Circadian Entrainment",
     "url": "https://hopes-and-dreams.ca/articles/2026-06-23-low-dose-melatonin-circadian-entrainment.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "5147db3112d2c501350c3c1596e0a1b45ad5d9584d5876e044fbb5d32697e3cc"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "835cc60b61e63564ae74a1b1e22f3e59ee77f71b71e1056e1aa8134769358caf"
   },
   "2026-12-21-mitochondrial-bioenergetics-and-microglial-modulation-in-neurological.html": {
     "txid": "4621fd287965ae7f32dd9c9f98d688c8a7aab59fc0a65589960645af3e7a1db9",
