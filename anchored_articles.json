@@ -3062,10 +3062,11 @@
     "content_sha256": "ebb513637945bfe0b2499f1522ba966768b06141fff60d318cad7fad7f6a739d"
   },
   "2026-10-12-harnessing-reishi-for-anticancer-properties.html": {
-    "txid": "local-dead-32819ce34be74efa",
-    "url": "https://hopes-and-dreams.ca/articles/2026-10-12-harnessing-reishi-for-anticancer-properties.html",
+    "txid": "faabde2c54187fc715880a06853a0ff56d833c5e0c229dd3c14e06960859fa28",
     "title": "Harnessing Reishi for Anticancer Properties",
-    "anchored_at": "2026-12-19"
+    "url": "https://hopes-and-dreams.ca/articles/2026-10-12-harnessing-reishi-for-anticancer-properties.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "1e43ee74548e4e1a2fbccc4debed6a201981e5e52f794bf765b46db5b34f173a"
   },
   "2026-10-31-cns-regulation-via-pre-bed-exercise-avoidance.html": {
     "txid": "93c869874014cb9a8a77955a87c9c1de034bfc129be4dde125e80d883e9c42e7",
