@@ -4943,5 +4943,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-08-14-fasoracetam-mglur-modulation.html",
     "anchored_at": "2026-12-23",
     "content_sha256": "33b470438c9e0f4cac1bbf03c0f1f88f7949db8f979573daec76c374deb2b596"
+  },
+  "template.html": {
+    "txid": "60e3cf2b358b4473c7cdf975d9b633df5a8213553701af9db70d0961513b5432",
+    "title": "template.html",
+    "url": "https://hopes-and-dreams.ca/articles/template.html",
+    "anchored_at": "2026-12-23",
+    "content_sha256": "ba1777ed881da3d366d4cb514ec946fccfe94fdbccaa49ad19b8a8fe2f60f870"
   }
 }
