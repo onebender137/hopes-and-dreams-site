@@ -1793,11 +1793,11 @@
     "content_sha256": "67063f23a608b86fc5c3f870e99eb92ece6ef08976e9e319bc806c2602e4a30a"
   },
   "2026-07-11-omega-3-spm-resolvins.html": {
-    "txid": "local-d87f29771b017219",
+    "txid": "b193e31fd7ece73e95bb5e6807711dae2de35af5a055f5f8d2200f357a1e3494",
     "title": "Omega-3 SPM Resolvins",
     "url": "https://hopes-and-dreams.ca/articles/2026-07-11-omega-3-spm-resolvins.html",
-    "anchored_at": "2026-12-21",
-    "content_sha256": "d87f29771b01721931d19a0b95ee7ff17a9c7f44ff4e0aeb08c2bc64fd4122ae"
+    "anchored_at": "2026-12-23",
+    "content_sha256": "37b3b34b2696372c9bb9dd00da9dccddc4eb4a926bf947b473ac3019cd58df15"
   },
   "2026-07-11-magnesium-l-threonate-recovery-stack.html": {
     "txid": "local-6f96fe39482ea554",
