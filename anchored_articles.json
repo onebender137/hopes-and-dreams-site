@@ -5223,5 +5223,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-28-n-acetylcysteine-glutamate-modulation-and-redox-dynamics.html",
     "anchored_at": "2026-12-28",
     "content_sha256": "fce56a70e4b1d3aaf16c8a7929fa00d552a97441c5728251b2afc2d4450ffd3d"
+  },
+  "2026-12-28-agmatine-sulfate-multimodal-neuromodulation-and-excitotoxicity.html": {
+    "txid": "8418bbc9ade95369de35e7e5ebf13e29c8a38d663b8293f9762d8637ba0c880b",
+    "title": "Agmatine Sulfate: Multimodal Neuromodulation and Excitotoxicity",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-28-agmatine-sulfate-multimodal-neuromodulation-and-excitotoxicity.html",
+    "anchored_at": "2026-12-28",
+    "content_sha256": "646697748d64de7f345e131a2030a0317d9be6bad38d80632e3790b8a984b84c"
   }
 }
