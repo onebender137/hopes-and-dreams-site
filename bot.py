@@ -1800,7 +1800,7 @@ class HopesAndDreamsBot:
         return " ".join(_split_token(tok) for tok in s.split())
 
     @staticmethod
-    def _short_title(s, max_words=8, max_chars=72, fallback="Biohacking Protocol"):
+    def _short_title(s, max_words=14, max_chars=100, fallback="Biohacking Protocol"):
         """Deterministic title cap - the model never controls final headline length.
         Strips quotes/preamble, takes the first line, caps words + chars on a word boundary."""
         import re
@@ -1810,11 +1810,19 @@ class HopesAndDreamsBot:
         if not t:
             return fallback
         t = HopesAndDreamsBot._deconcat_title(t)
+        if len(t.split()) > max_words or len(t) > max_chars:
+            # Too long: keep the part before the colon, it is a complete title by itself.
+            main = t.split(": ", 1)[0].strip()
+            if main != t and len(main.split()) >= 2:
+                t = main
         words = t.split()
-        if len(words) > max_words:
+        if len(words) > max_words or len(t) > max_chars:
             t = " ".join(words[:max_words])
-        if len(t) > max_chars:
-            t = t[:max_chars].rsplit(" ", 1)[0]
+            if len(t) > max_chars:
+                t = t[:max_chars].rsplit(" ", 1)[0]
+            # Never end on a joining word ("... Targeting and").
+            t = re.sub(r'(?i)(?:[\s,:;\u2013\u2014-]+(?:and|or|of|for|in|on|at|as|to|the|a|an|via|with|from|by|into|'
+                       r'its|through|between|under|during|per|vs))+$', '', t.strip())
         t = t.strip().rstrip('.:;,!?-\u2013\u2014').strip()
         return t or fallback
 
@@ -2069,7 +2077,9 @@ class HopesAndDreamsBot:
         # Save
         os.makedirs("media/general", exist_ok=True)
         # Strict slug sanitization to avoid newlines or special characters in filenames
-        slug = re.sub(r'[^a-z0-9]+', '-', topic.lower()).strip('-')[:50]
+        slug = re.sub(r'[^a-z0-9]+', '-', topic.lower()).strip('-')
+        if len(slug) > 80:
+            slug = slug[:80].rsplit('-', 1)[0]
         date_str = datetime.now().strftime('%Y-%m-%d')
         filename = f"media/general/{date_str}-{slug}.jpg"
         # Save as JPEG with optimized quality and progressive loading for faster web delivery
@@ -2566,7 +2576,7 @@ class HopesAndDreamsBot:
             "3. MANDATORY: Structure the body using NUMBERED HEADERS for each main section (e.g., '1. The Mechanism', '2. Protocol implementation').\n"
             "4. MANDATORY: Each section must be expansive and broken into multiple <p> tags. DO NOT return a single large block of text.\n"
             "5. Analyze the 'Intelligence Level' of the content. If it contains deep technical pharmacological data or complex protocols, assign Priority 1. If it's a general overview, assign Priority 2.\n"
-            "6. Generate a professional, punchy, and technical title for the post (e.g., 'Neurobiology of Sulbutiamine' or 'Optimizing HRV with Cold Thermogenesis'). Do NOT include prefixes like 'Masterclass:' or 'Topic:'.\n"
+            "6. Generate a professional, punchy, and technical title for the post (e.g., 'Neurobiology of Sulbutiamine' or 'Optimizing HRV with Cold Thermogenesis'). Do NOT include prefixes like 'Masterclass:' or 'Topic:'. The title must be a complete phrase of 10 words or fewer.\n"
             "7. Return the result as a JSON object with four keys:\n"
             "   - 'body': The HTML formatted content.\n"
             "   - 'hack': The HTML text for the hack-box contents (just the text, no <h4>).\n"
@@ -2701,7 +2711,9 @@ class HopesAndDreamsBot:
         timestamp_str = f"[ LIVE FEED ] RECEIVED: {now.strftime('%Y-%m-%d %H:%M:%S')} AST"
 
         # Final scrub of meta-commentary from the clean_title (last line of defense)
-        sanitized_title = self._sanitize_topic(clean_title)
+        sanitized_title = (self._sanitize_topic(clean_title)
+                           or self._sanitize_topic(clean_title.split(": ", 1)[0])
+                           or self._sanitize_topic(topic))
         if sanitized_title:
             clean_title = self._short_title(sanitized_title)
         else:
