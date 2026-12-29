@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Optimizing Tyrosine for Catecholamine Synthesis</title>
+      <link>https://hopes-and-dreams.ca/articles/2026-12-29-optimizing-tyrosine-for-catecholamine-synthesis.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-29-optimizing-tyrosine-for-catecholamine-synthesis.html</guid>
+      <pubDate>Tue, 29 Dec 2026 19:13:00 +0000</pubDate>
+      <description>L-Tyrosine is not merely a passive amino acid; it serves as the foundational substrate for the biosynthesis of catecholamines, directly feeding into the production of dopamine, norepinephrine, and epinepinephrine.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-29-tyrosine-dopa-catecholamine-synthesis-pathway.jpg" length="182621" type="image/jpeg" />
+    </item>
+    <item>
       <title>Signal-to-Noise Optimization: Nootropic Mechanisms for High-Frequency</title>
       <link>https://hopes-and-dreams.ca/articles/2026-12-29-signal-to-noise-optimization-nootropic-mechanisms-for-high-frequency.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-29-signal-to-noise-optimization-nootropic-mechanisms-for-high-frequency.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Wed, 16 Dec 2026 19:34:00 +0000</pubDate>
       <description>Physiological addiction is far more than a psychological craving; it is a tangible structural reconfiguration of neuronal reward signaling.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-16-physiological-addiction-cessation-timeline-dynamic.jpg" length="216777" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Reversing Metabolic Senescence via Mitochondrial Efficiency and</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-16-reversing-metabolic-senescence-via-mitochondrial-efficiency-and.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-16-reversing-metabolic-senescence-via-mitochondrial-efficiency-and.html</guid>
-      <pubDate>Wed, 16 Dec 2026 19:33:00 +0000</pubDate>
-      <description>The aging process is fundamentally rooted in the degradation of cellular metabolic efficiency and the cumulative burden of molecular damage. A primary hallmark of this decline, particularly within hepatic and muscular tissues, is the deterioration of oxidative phosphorylation.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-16-metabolic-shift-to-aging-backwards.jpg" length="231356" type="image/jpeg" />
     </item>
   </channel>
 </rss>
