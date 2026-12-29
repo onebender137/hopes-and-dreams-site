@@ -762,6 +762,14 @@ class HopesAndDreamsBot:
         """
         if not topic:
             return False
+        # Never auto-pick "how to make a controlled drug" topics; the pharmacology is fine
+        try:
+            from generate_feed import blocked
+            if blocked(topic):
+                print(f"[TOPIC GUARD] '{topic}' is a drug-making topic - blocking.")
+                return True
+        except ImportError:
+            pass
         recent = self._recent_topics_fresh()
         if not recent:
             return False
@@ -2425,6 +2433,12 @@ class HopesAndDreamsBot:
                 self._git_push_changes(f"BSV anchor: {txid[:16]}...")
         except Exception as e:
             print(f"[ANCHOR] Post-publish anchor failed: {e}")
+        # Phase 5: Bluesky (non-blocking; dry run unless BSKY_ENABLED=true in .env)
+        try:
+            import bluesky_client
+            bluesky_client.share_file(filename, clean_title)
+        except Exception as e:
+            self._log_uplink(f"BLUESKY WARN: not shared: {e}")
         return filename
 
     _PROSTAR_ACTION_KW = (

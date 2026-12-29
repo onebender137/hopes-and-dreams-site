@@ -30,7 +30,7 @@ LIMIT = 30
 ATOM = "http://www.w3.org/2005/Atom"
 UTC = datetime.timezone.utc
 
-DRUG = re.compile(r"\b(5-meo|dmt|lsd|mdma|mescaline|psilocyb?in|ketamine|ghb|amphetamine|methamphetamine)\b", re.I)
+DRUG = re.compile(r"\b(5-meo|dmt|lsd|mdma|mescaline|psilocyb?in|ketamine|ghb|amphetamine|methamphetamine|cocaine|heroin|fentanyl|dimethyltryptamine)\b", re.I)
 MAKING = re.compile(r"\b(synthesis|synthesi[sz]ing|reductive amination|extraction|extracting|manufactur\w*)\b", re.I)
 
 
