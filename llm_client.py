@@ -321,6 +321,8 @@ class LLMClient:
             "- Do NOT state a specific number (dose, percentage, half-life, binding figure) unless it appears in that context. If it is not there, describe it qualitatively instead (e.g. 'low-to-moderate amounts', not '2-5 grams').\n"
             "- If the context does not cover a compound or claim, state what is and is not established rather than inventing detail. Better to write 'human dosing is not well established' than to fabricate a figure.\n"
             "- Do NOT invent receptor mechanisms, plant or chemical origins, or study findings. When the evidence is thin, stay general and qualitative.\n"
+            "- Do NOT claim one form of a compound absorbs better, is stronger or is safer than another unless the context reports that comparison in humans.\n"
+            "- Do NOT suggest combining anything with a prescription medication, or taking it to treat a medical condition. If the context mentions a medication, say that the combination is a question for a doctor or pharmacist.\n"
             "MANDATORY: You must end the post with exactly: 'Do your own research. Don't be a statistic.'"
         )
         # reflect=False on purpose: the reflection pass expands invented mechanics and strips

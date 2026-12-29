@@ -5,6 +5,7 @@ The real methods are lifted out of bot.py by AST, so this needs no venv, .env,
 network or LLM, and never starts the bot.
 """
 import ast
+import article_sources
 import json
 import os
 import re
@@ -25,7 +26,7 @@ def load_bot_class():
     cls.body = [n for n in cls.body
                 if getattr(n, "name", None) in WANTED
                 or (isinstance(n, ast.Assign) and n.targets[0].id in WANTED)]
-    ns = {"re": re, "json": json, "datetime": datetime,
+    ns = {"re": re, "article_sources": article_sources, "json": json, "datetime": datetime,
           "Config": SimpleNamespace(WEBSITE_API_KEY="")}
     exec(compile(ast.Module([cls], []), "bot.py", "exec"), ns)
     return ns["HopesAndDreamsBot"]

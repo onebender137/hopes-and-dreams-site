@@ -55,6 +55,7 @@ from pytz import timezone as pytz_timezone
 from config import Config
 from fb_client import FBClient
 from llm_client import LLMClient
+import article_sources
 from telegram_bot import TelegramBot
 from knowledge_client import KnowledgeClient
 from dsda_print import dsda_print, heartbeat as _dsda_heartbeat
@@ -1300,7 +1301,12 @@ class HopesAndDreamsBot:
             # 2. Research Check (Query PubMed)
             print(f"[{datetime.now()}] EXECUTIVE EXECUTION: Searching PubMed studies...")
             pubmed_studies = self.research.search_studies(topic, limit=2)
-            research_context = "\n".join([f"Study: {s.get('title','Untitled')} - {(s.get('abstract') or '')[:300]}..." for s in (pubmed_studies or [])])
+            research_context = "\n".join([f"Study: {s.get('title','Untitled')} - {article_sources.abstract_ends(s.get('abstract'))}" for s in (pubmed_studies or [])])
+            try:
+                article_studies = article_sources.pick_studies(topic, local_context, pubmed_studies)
+            except Exception as e:  # a missing source list must never cost the post
+                print(f"[SOURCES] could not list studies: {e}")
+                article_studies = []
 
             combined_context = f"{local_context}\n\n### PUBMED RESEARCH:\n{research_context}"
 
@@ -1353,7 +1359,7 @@ class HopesAndDreamsBot:
 
                 # 5. Website Transmission Uplink (RUNS NO MATTER WHAT)
                 print(f"[{datetime.now()}] EXECUTIVE EXECUTION: Initiating website transmission uplink...")
-                article_file = self._post_to_website(tip_content, topic, image_path)
+                article_file = self._post_to_website(tip_content, topic, image_path, studies=article_studies)
                 dsda_print(f"Syndicate Masterclass saved and site synced at {datetime.now()}!")
 
                 # Record the topic as posted to avoid repeats
@@ -2359,7 +2365,7 @@ class HopesAndDreamsBot:
         self._log_uplink(f"IMAGE GEN: Qwen failed after retries ({last_err}).")
         return None
 
-    def _post_to_website(self, content, topic, image_path=None, title=None):
+    def _post_to_website(self, content, topic, image_path=None, title=None, studies=None):
         """Beautifies the content and posts it to the website (articles/ and intel.html)."""
         os.makedirs("articles", exist_ok=True)
         self._log_uplink(f"WEBSITE: Initializing Syndicate Transmission for {topic}...")
@@ -2377,7 +2383,7 @@ class HopesAndDreamsBot:
         # 1. Beautify content using LLM
         try:
             # We now capture priority and a clean title from beautification
-            beautified_html, priority, clean_title = self._beautify_for_blog(content, topic, image_path, title_override=title)
+            beautified_html, priority, clean_title = self._beautify_for_blog(content, topic, image_path, title_override=title, studies=studies)
             if not beautified_html or len(beautified_html) < 100:
                 self._log_uplink("WEBSITE ERROR: Beautification returned empty or suspiciously short HTML.")
                 return False
@@ -2542,7 +2548,7 @@ class HopesAndDreamsBot:
             r'<h2\b[^>]*>(?:(?!</h2>).)*?Prostar\s+Life\s+Hack(?:(?!</h2>).)*</h2>.*?(?=<h2\b|\Z)',
             '', body, flags=re.IGNORECASE | re.DOTALL)
 
-    def _beautify_for_blog(self, content, topic, image_path, title_override=None):
+    def _beautify_for_blog(self, content, topic, image_path, title_override=None, studies=None):
         """Uses the LLM to beautify content and then injects it into the HTML template."""
         # Defensive: scrub any meta-commentary that might have leaked through earlier stages
         sanitized = self._sanitize_topic(topic)
@@ -2571,7 +2577,8 @@ class HopesAndDreamsBot:
             f"I have a new Syndicate Masterclass about '{topic}'.\n\n"
             f"RAW CONTENT:\n{content}\n\n"
             "INSTRUCTIONS:\n"
-            "1. Rewrite the content to be more 'beautified' for a professional blog post. \n"
+            "1. Rewrite the content to be more 'beautified' for a professional blog post. "
+            "Do NOT add any fact, number, comparison or claim that is not in the RAW CONTENT, and keep every caution it contains.\n"
             "2. Use PROPER HTML tags for structure: <h2> for section headers, <p> for paragraphs, and <strong> for emphasis.\n"
             "3. MANDATORY: Structure the body using NUMBERED HEADERS for each main section (e.g., '1. The Mechanism', '2. Protocol implementation').\n"
             "4. MANDATORY: Each section must be expansive and broken into multiple <p> tags. DO NOT return a single large block of text.\n"
@@ -2724,8 +2731,13 @@ class HopesAndDreamsBot:
         final_html = final_html.replace("{{WEBSITE_API_KEY}}", Config.WEBSITE_API_KEY or "")
         final_html = final_html.replace("{{SYNDICATE_DATE}}", date_display)
         final_html = final_html.replace("{{SYNDICATE_TIMESTAMP}}", timestamp_str)
-        final_html = final_html.replace("{{SYNDICATE_CONTENT}}", beautified_body)
-        final_html = final_html.replace("{{SYNDICATE_HACK}}", hack_html)
+        try:
+            caution, sources = article_sources.caution_html(beautified_body + hack_html), article_sources.studies_html(studies)
+        except Exception as e:  # never cost the post
+            print(f"[SOURCES] could not add caution/studies: {e}")
+            caution = sources = ""
+        final_html = final_html.replace("{{SYNDICATE_CONTENT}}", caution + beautified_body)
+        final_html = final_html.replace("{{SYNDICATE_HACK}}", hack_html + sources)
         final_html = final_html.replace("{{SYNDICATE_IMAGE}}", image_html)
 
         # --- Open Graph / Twitter card metadata ---
@@ -2738,7 +2750,7 @@ class HopesAndDreamsBot:
         else:
             og_image = f"{self.SITE_BASE_URL}/hopes-and-dreams-pro-logo.webp"
         og_desc = re.sub(r'<[^>]+>', ' ', beautified_body or '')
-        og_desc = re.sub(r'\s+', ' ', og_desc).strip()[:200]
+        og_desc = article_sources.blurb(og_desc)
         final_html = final_html.replace("{{SYNDICATE_OG_IMAGE}}", _html.escape(og_image, quote=True))
         final_html = final_html.replace("{{SYNDICATE_OG_TITLE}}", _html.escape(clean_title, quote=True))
         final_html = final_html.replace("{{SYNDICATE_OG_DESC}}", _html.escape(og_desc, quote=True))
