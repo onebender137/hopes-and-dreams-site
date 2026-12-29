@@ -2399,6 +2399,9 @@ class HopesAndDreamsBot:
         # 5c. Rebuild full-text search index (new article body becomes searchable)
         self._rebuild_search_index()
 
+        # 5d. Refresh the RSS feed
+        self._rebuild_feed()
+
         # 6. Git Commit and Push
         git_ok = self._git_push_changes(f"Syndicate Transmission: {topic}")
         if not git_ok:
@@ -3025,6 +3028,22 @@ class HopesAndDreamsBot:
         except Exception as e:
             self._log_uplink(f"WEBSITE WARN: search index rebuild skipped: {e}")
 
+    def _rebuild_feed(self):
+        """Refresh feed.xml (RSS). Non-fatal: a stale feed never blocks the push."""
+        import sys
+        try:
+            repo_dir = os.path.dirname(os.path.abspath(__file__))
+            res = subprocess.run(
+                [sys.executable, "generate_feed.py"],
+                capture_output=True, text=True, timeout=60, cwd=repo_dir
+            )
+            if res.returncode == 0:
+                self._log_uplink(f"WEBSITE: {res.stdout.strip()[:120]}")
+            else:
+                self._log_uplink(f"WEBSITE WARN: feed rc={res.returncode}: {res.stderr.strip()[:200]}")
+        except Exception as e:
+            self._log_uplink(f"WEBSITE WARN: feed refresh skipped: {e}")
+
     def _git_push_changes(self, commit_message):
         """Automates the git workflow to push generated content to the repository.
         Every subprocess call has a timeout - the bot must NEVER hang on git.
@@ -3041,6 +3060,9 @@ class HopesAndDreamsBot:
                  "search-index.json",
                  "empire_stats.json", "anchored_articles.json",
                  "articles/", "media/"]
+        # git add stages NOTHING if any path is missing, so only list the feed once it exists
+        if os.path.exists("feed.xml"):
+            OWNED.append("feed.xml")
         try:
             git_dir = ".git"
             if os.path.exists(os.path.join(git_dir, "rebase-merge")) or os.path.exists(os.path.join(git_dir, "rebase-apply")):
