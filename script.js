@@ -1592,3 +1592,24 @@ document.addEventListener('DOMContentLoaded', () => {
   } else { init(); }
 })();
 
+
+/* === DSDA HEALTH NOTICE (article pages only) === */
+(function () {
+  function init() {
+    if (location.pathname.indexOf('/articles/') === -1) return;
+    var title = document.querySelector('article.article-container h1');
+    if (!title || document.getElementById('dsda-health-notice')) return;
+    var box = document.createElement('aside');
+    box.id = 'dsda-health-notice';
+    box.setAttribute('aria-label', 'Health notice');
+    box.style.cssText = 'margin:20px 0 28px;padding:14px 18px;border:1px solid var(--neon-gold);border-left-width:4px;' +
+      'border-radius:8px;background:var(--card-bg);color:var(--text-main);font-size:0.95rem;line-height:1.55;text-align:left;';
+    box.innerHTML = '<strong>Not medical advice.</strong> This article is for learning, and it can contain mistakes. ' +
+      'Talk to your doctor or pharmacist before trying anything here, especially if you take medication, ' +
+      'are pregnant, or have a health condition.';
+    title.insertAdjacentElement('afterend', box);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();
