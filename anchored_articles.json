@@ -5265,5 +5265,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-30-dmt-5-ht2a-agonism-and-perceptual-decoupling-dynamics.html",
     "anchored_at": "2026-12-30",
     "content_sha256": "2cd5548e57e40d71d54eb62824d5e60a1531f256fb0fda7b7cef6a1ab4c09b6f"
+  },
+  "2026-12-30-endogenous-ghrh-signaling-for-metabolic-remodeling.html": {
+    "txid": "dc85597712aca9b615c8e6cdb54d3bcabf971e188ec4a9603805a782e2ed029d",
+    "title": "Endogenous GHRH Signaling for Metabolic Remodeling",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-30-endogenous-ghrh-signaling-for-metabolic-remodeling.html",
+    "anchored_at": "2026-12-30",
+    "content_sha256": "49b75fde9f5e447e897b1a1b664984fea35fcc52864f7f6d91f9bcac318afac2"
   }
 }
