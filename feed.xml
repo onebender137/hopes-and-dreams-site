@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Pre-Bed Thermogenesis Modulates Sympathetic Tone</title>
+      <link>https://hopes-and-dreams.ca/articles/2026-12-30-pre-bed-thermogenesis-modulates-sympathetic-tone.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-30-pre-bed-thermogenesis-modulates-sympathetic-tone.html</guid>
+      <pubDate>Wed, 30 Dec 2026 11:12:58 +0000</pubDate>
+      <description>Cold thermogenesis acts as a potent activator of the sympathetic nervous system, initiating vascular constriction in the extremities to prioritize core temperature maintenance.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-30-parasympathetic-downregulation-via-pre-bed-thermogenesis.jpg" length="281989" type="image/jpeg" />
+    </item>
+    <item>
       <title>Optimizing Tyrosine for Catecholamine Synthesis</title>
       <link>https://hopes-and-dreams.ca/articles/2026-12-29-optimizing-tyrosine-for-catecholamine-synthesis.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-29-optimizing-tyrosine-for-catecholamine-synthesis.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Wed, 16 Dec 2026 19:35:00 +0000</pubDate>
       <description>The sensation-seeking phenotype is not merely a behavioral trait but a distinct neurochemical architecture tightly coupled to specific dopamine receptor densities. Within the mesolimbic reward pathways, this system governs the delicate interplay between motivation and risk processing.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-16-sensation-seeking-phenotype-dopamine-receptor-dens.jpg" length="147303" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Neurobiological Modulation of Physiological Addiction: Glutamate</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-16-neurobiological-modulation-of-physiological-addiction-glutamate.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-16-neurobiological-modulation-of-physiological-addiction-glutamate.html</guid>
-      <pubDate>Wed, 16 Dec 2026 19:34:00 +0000</pubDate>
-      <description>Physiological addiction is far more than a psychological craving; it is a tangible structural reconfiguration of neuronal reward signaling.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-16-physiological-addiction-cessation-timeline-dynamic.jpg" length="216777" type="image/jpeg" />
     </item>
   </channel>
 </rss>
