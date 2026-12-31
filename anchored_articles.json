@@ -5272,5 +5272,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2026-12-30-endogenous-ghrh-signaling-for-metabolic-remodeling.html",
     "anchored_at": "2026-12-30",
     "content_sha256": "49b75fde9f5e447e897b1a1b664984fea35fcc52864f7f6d91f9bcac318afac2"
+  },
+  "2026-12-31-asprey-mitochondrial-evolutionary-survival.html": {
+    "txid": "50d70e0026cdf45d28bdb6633ee6c8c2caf6c570c3518e43f794b1db902c0891",
+    "title": "Asprey Mitochondrial Evolutionary Survival",
+    "url": "https://hopes-and-dreams.ca/articles/2026-12-31-asprey-mitochondrial-evolutionary-survival.html",
+    "anchored_at": "2026-12-31",
+    "content_sha256": "b02fe5505ed9a4df0c73930922cf3345dd312f61036f17165d6edfc97d11a7cd"
   }
 }
