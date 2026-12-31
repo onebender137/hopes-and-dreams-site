@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>N-Acetylcysteine: Prodrug Mechanics and Biological Leverage</title>
+      <link>https://hopes-and-dreams.ca/articles/2026-12-31-n-acetylcysteine-prodrug-mechanics-and-biological-leverage.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-31-n-acetylcysteine-prodrug-mechanics-and-biological-leverage.html</guid>
+      <pubDate>Thu, 31 Dec 2026 16:11:33 +0000</pubDate>
+      <description>N-acetylcysteine (NAC) operates primarily through its thiol group, functioning as a small molecule that navigates complex metabolic pathways with specific chemical properties distinct from larger reducing agents like glutathione.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-31-nac.jpg" length="127242" type="image/jpeg" />
+    </item>
+    <item>
       <title>Asprey Mitochondrial Evolutionary Survival</title>
       <link>https://hopes-and-dreams.ca/articles/2026-12-31-asprey-mitochondrial-evolutionary-survival.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-31-asprey-mitochondrial-evolutionary-survival.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Fri, 18 Dec 2026 19:39:00 +0000</pubDate>
       <description>Training periodization is not merely the scheduling of workouts; it is the mathematical reconciliation of conflicting physiological goals through precise modulation of load and volume over specific timeframes.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-three-day-physiological-adaptation-cycle-analysis.jpg" length="183913" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Inonotus Obliquus: Modulating Immune Thresholds and Enzymatic Signaling</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-17-inonotus-obliquus-modulating-immune-thresholds-and-enzymatic-signaling.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-17-inonotus-obliquus-modulating-immune-thresholds-and-enzymatic-signaling.html</guid>
-      <pubDate>Thu, 17 Dec 2026 19:38:00 +0000</pubDate>
-      <description>The inflammatory cascade operates as a sophisticated receptor-level negotiation between innate immune triggers and adaptive responses.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-17-inonotus-obliquus-inflammation-and-allergy-applica.jpg" length="91912" type="image/jpeg" />
     </item>
   </channel>
 </rss>
