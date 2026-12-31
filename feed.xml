@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Optimizing Dopamine Dysregulation Through D1 Receptor Dynamics</title>
+      <link>https://hopes-and-dreams.ca/articles/2026-12-31-optimizing-dopamine-dysregulation-through-d1-receptor-dynamics.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-31-optimizing-dopamine-dysregulation-through-d1-receptor-dynamics.html</guid>
+      <pubDate>Thu, 31 Dec 2026 19:23:51 +0000</pubDate>
+      <description>Dopamine operates at the intersection of the catecholamine and phenethylamine families, serving as a primary neurotransmitter that drives rewarding and motivating behavior patterns across multiple brain systems.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-31-dopamine-dysregulation-syndrome-pathology.jpg" length="162016" type="image/jpeg" />
+    </item>
+    <item>
       <title>N-Acetylcysteine: Prodrug Mechanics and Biological Leverage</title>
       <link>https://hopes-and-dreams.ca/articles/2026-12-31-n-acetylcysteine-prodrug-mechanics-and-biological-leverage.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-31-n-acetylcysteine-prodrug-mechanics-and-biological-leverage.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
       <description>Methylation operates as the primary chemical unit added to cytosine bases within DNA, functioning as a silent switch that suppresses gene activation while leaving a permanent record of genetic activity.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-methylation-epigenetic-regulation-of-mitochondrial.jpg" length="184006" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Modulating Load Velocity: The 3:1 Periodization Paradigm for</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-18-modulating-load-velocity-the-3-1-periodization-paradigm-for.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-18-modulating-load-velocity-the-3-1-periodization-paradigm-for.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:39:00 +0000</pubDate>
-      <description>Training periodization is not merely the scheduling of workouts; it is the mathematical reconciliation of conflicting physiological goals through precise modulation of load and volume over specific timeframes.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-three-day-physiological-adaptation-cycle-analysis.jpg" length="183913" type="image/jpeg" />
     </item>
   </channel>
 </rss>
