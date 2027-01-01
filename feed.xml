@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Vagus Nerve Stimulation and Heart Rate Variability</title>
+      <link>https://hopes-and-dreams.ca/articles/2027-01-01-vagus-nerve-stimulation-and-heart-rate-variability.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-01-vagus-nerve-stimulation-and-heart-rate-variability.html</guid>
+      <pubDate>Fri, 01 Jan 2027 19:23:55 +0000</pubDate>
+      <description>Cardiac rhythm regulation is not a static process but a dynamic interplay between the sympathetic and parasympathetic divisions of the autonomic nervous system, mediated largely by the vagus nerve.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2027-01-01-vagus-nerve-stimulation-and-heart-rate-variability.jpg" length="261312" type="image/jpeg" />
+    </item>
+    <item>
       <title>Aging as Treatable Disease: Mechanisms and Leverage</title>
       <link>https://hopes-and-dreams.ca/articles/2027-01-01-aging-as-treatable-disease-mechanisms-and-leverage.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-01-aging-as-treatable-disease-mechanisms-and-leverage.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Sat, 19 Dec 2026 19:43:00 +0000</pubDate>
       <description>Trametes versicolor functions as a sophisticated immunomodulatory agent, distinguishing itself from blunt-force anti-inflammatories through its complex interaction with the innate immune system.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-19-trametes-versicolor-inflammation-and-allergy-mecha.jpg" length="274379" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Hydrostatic Adrenal Modulation via Supine Wall Inversion</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-19-hydrostatic-adrenal-modulation-via-supine-wall-inversion.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-19-hydrostatic-adrenal-modulation-via-supine-wall-inversion.html</guid>
-      <pubDate>Sat, 19 Dec 2026 19:42:00 +0000</pubDate>
-      <description>The Supine Wall Pose functions as more than a passive stretch; it is a direct mechanical intervention for the adrenal axis. By altering hydrostatic pressure distribution across the visceral cavity, this position creates a hemodynamic environment fundamentally distinct from upright posture.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-19-pre-waking-adrenal-stimulation-via-supine-wall-pos.jpg" length="270997" type="image/jpeg" />
     </item>
   </channel>
 </rss>
