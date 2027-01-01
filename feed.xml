@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Aging as Treatable Disease: Mechanisms and Leverage</title>
+      <link>https://hopes-and-dreams.ca/articles/2027-01-01-aging-as-treatable-disease-mechanisms-and-leverage.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-01-aging-as-treatable-disease-mechanisms-and-leverage.html</guid>
+      <pubDate>Fri, 01 Jan 2027 16:22:50 +0000</pubDate>
+      <description>The paradigm of aging is undergoing a fundamental restructuring, evolving from an inevitable biological decline into a treatable disease entity.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2027-01-01-aging-as-treatable-disease-paradigm.jpg" length="291694" type="image/jpeg" />
+    </item>
+    <item>
       <title>Agmatine Sulfate: Multimodal Neuroprotection and Mitochondrial Defense</title>
       <link>https://hopes-and-dreams.ca/articles/2027-01-01-agmatine-sulfate-multimodal-neuroprotection-and-mitochondrial-defense.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-01-agmatine-sulfate-multimodal-neuroprotection-and-mitochondrial-defense.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Sat, 19 Dec 2026 19:42:00 +0000</pubDate>
       <description>The Supine Wall Pose functions as more than a passive stretch; it is a direct mechanical intervention for the adrenal axis. By altering hydrostatic pressure distribution across the visceral cavity, this position creates a hemodynamic environment fundamentally distinct from upright posture.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-19-pre-waking-adrenal-stimulation-via-supine-wall-pos.jpg" length="270997" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Nootropic Modulation of Neuroinflammation and Metabolic Signaling</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-18-nootropic-modulation-of-neuroinflammation-and-metabolic-signaling.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:41:00 +0000</pubDate>
-      <description>Nootropics function as sophisticated catalysts within the central nervous system, targeting precise neurological pathways to amplify cognitive velocity and fortify structural integrity.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-nootropics-for-neurological-disease-repair-mechani.jpg" length="217246" type="image/jpeg" />
     </item>
   </channel>
 </rss>
