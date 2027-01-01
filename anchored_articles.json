@@ -5307,5 +5307,12 @@
     "url": "https://hopes-and-dreams.ca/articles/2027-01-01-aging-as-treatable-disease-mechanisms-and-leverage.html",
     "anchored_at": "2027-01-01",
     "content_sha256": "d330d1fd9144edf67099e67d0da8368ceda03932fa698485013b16867140ac36"
+  },
+  "2027-01-01-vagus-nerve-stimulation-and-heart-rate-variability.html": {
+    "txid": "32ee0d4c6b679a1a1e961aafb36779a131a8a9823076f0e7b6a12580c2f3c99b",
+    "title": "Vagus Nerve Stimulation and Heart Rate Variability",
+    "url": "https://hopes-and-dreams.ca/articles/2027-01-01-vagus-nerve-stimulation-and-heart-rate-variability.html",
+    "anchored_at": "2027-01-01",
+    "content_sha256": "cc68ce3c2faea1983c32d4874379cc651ce05a972255b6fa204ea70535e6812e"
   }
 }
