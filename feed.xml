@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Agmatine Sulfate: Multimodal Neuroprotection and Mitochondrial Defense</title>
+      <link>https://hopes-and-dreams.ca/articles/2027-01-01-agmatine-sulfate-multimodal-neuroprotection-and-mitochondrial-defense.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-01-agmatine-sulfate-multimodal-neuroprotection-and-mitochondrial-defense.html</guid>
+      <pubDate>Fri, 01 Jan 2027 11:21:19 +0000</pubDate>
+      <description>Agmatine operates as an endogenous polyamine derived from L-arginine, functioning as a potent neuromodulator and co-transmitter within the central nervous system.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2027-01-01-agmatine-sulfate-neuroprotection.jpg" length="182065" type="image/jpeg" />
+    </item>
+    <item>
       <title>Optimizing Dopamine Dysregulation Through D1 Receptor Dynamics</title>
       <link>https://hopes-and-dreams.ca/articles/2026-12-31-optimizing-dopamine-dysregulation-through-d1-receptor-dynamics.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-31-optimizing-dopamine-dysregulation-through-d1-receptor-dynamics.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Fri, 18 Dec 2026 19:41:00 +0000</pubDate>
       <description>Nootropics function as sophisticated catalysts within the central nervous system, targeting precise neurological pathways to amplify cognitive velocity and fortify structural integrity.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-nootropics-for-neurological-disease-repair-mechani.jpg" length="217246" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Methylation Epigenetic Regulation of Mitochondrial DNA</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-18-methylation-epigenetic-regulation-of-mitochondrial-dna.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-18-methylation-epigenetic-regulation-of-mitochondrial-dna.html</guid>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
-      <description>Methylation operates as the primary chemical unit added to cytosine bases within DNA, functioning as a silent switch that suppresses gene activation while leaving a permanent record of genetic activity.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-18-methylation-epigenetic-regulation-of-mitochondrial.jpg" length="184006" type="image/jpeg" />
     </item>
   </channel>
 </rss>
