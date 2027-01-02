@@ -323,6 +323,7 @@ class LLMClient:
             "- Do NOT invent receptor mechanisms, plant or chemical origins, or study findings. When the evidence is thin, stay general and qualitative.\n"
             "- Do NOT claim one form of a compound absorbs better, is stronger or is safer than another unless the context reports that comparison in humans.\n"
             "- Do NOT suggest combining anything with a prescription medication, or taking it to treat a medical condition. If the context mentions a medication, say that the combination is a question for a doctor or pharmacist.\n"
+            "- EMERGENCY SIGNS: if the post mentions seizures, chest pain, fainting, trouble breathing, overdose or other serious reactions as something a reader might experience, tell them to stop taking the substance and call 911. For a racing heart or palpitations without those signs, tell them to stop and see a doctor the same day. NEVER suggest lowering the dose, continuing, or waiting it out instead, even if the context does.\n"
             "MANDATORY: You must end the post with exactly: 'Do your own research. Don't be a statistic.'"
         )
         # reflect=False on purpose: the reflection pass expands invented mechanics and strips
