@@ -864,20 +864,35 @@ body.light-mode .article-container::before {
     transition: all 0.3s ease;
 }
 
+/* Subtitles: muted steel blue, no glow, so they don't burn on the black canvas.
+   This is the one place to restyle them: it beats the inline h2 rule baked into
+   every published article, and new bot articles pick it up too. */
 .article-container h2, .article-container h3, .article-container h4 {
-    color: #ffffff;
-    font-weight: 800;
-    margin-top: 60px;
-    margin-bottom: 25px;
+    color: #86aec6;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-top: 56px;
+    margin-bottom: 22px;
     text-transform: uppercase;
-    letter-spacing: 2px;
-    text-shadow: 0 0 15px var(--neon-blue), 0 0 5px #ffffff;
+    letter-spacing: 1.5px;
+    text-shadow: none;
     transition: all 0.3s ease;
 }
 
-.article-container h2 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
-.article-container h3 { font-size: clamp(1.4rem, 4vw, 2rem); }
-.article-container h4 { font-size: clamp(1.2rem, 3vw, 1.6rem); }
+.article-container h2 { font-size: clamp(1.25rem, 4vw, 1.6rem); }
+.article-container h3 { font-size: clamp(1.15rem, 3.5vw, 1.4rem); }
+.article-container h4 { font-size: clamp(1.05rem, 3vw, 1.2rem); }
+
+/* short, dim gold rule under each section title */
+.article-container h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 2px;
+    margin: 12px auto 0;
+    background: var(--neon-gold);
+    opacity: 0.45;
+}
 
 .article-container h1:hover, .article-container h2:hover, .article-container h3:hover, .article-container h4:hover {
     animation: glitch-anim 0.2s cubic-bezier(.25,.46,.45,.94) both;

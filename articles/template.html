@@ -77,14 +77,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
 
         h2 {
-            color: #ffffff;
-            font-size: clamp(1.6rem, 5vw, 2.4rem);
-            font-weight: 800;
-            margin-top: 60px;
-            margin-bottom: 25px;
+            /* fallback only: the live style is .article-container h2 in style.css */
+            color: #86aec6;
+            font-size: clamp(1.25rem, 4vw, 1.6rem);
+            font-weight: 700;
+            margin-top: 56px;
+            margin-bottom: 22px;
             text-transform: uppercase;
-            letter-spacing: 2px;
-            text-shadow: 0 0 15px var(--neon-blue), 0 0 5px #ffffff;
+            letter-spacing: 1.5px;
+            text-shadow: none;
         }
 
         p {
