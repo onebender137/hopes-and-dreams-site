@@ -7,6 +7,14 @@
     <language>en-ca</language>
     <atom:link href="https://hopes-and-dreams.ca/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Bioregulator Peptides: Organ-Specific Protein Preservation</title>
+      <link>https://hopes-and-dreams.ca/articles/2027-01-02-bioregulator-peptides-organ-specific-protein-preservation.html</link>
+      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-02-bioregulator-peptides-organ-specific-protein-preservation.html</guid>
+      <pubDate>Sat, 02 Jan 2027 16:13:10 +0000</pubDate>
+      <description>Bioregulator peptides originate from the gerontology laboratories of Vladimir Khavinson, categorized into two distinct classes: cytomaxes extracted directly from animal tissues, and cyogens synthesized de novo to mimic natural structures.</description>
+      <enclosure url="https://hopes-and-dreams.ca/media/general/2027-01-02-bioregulator-peptide-capsule-sixty-day-course.jpg" length="193163" type="image/jpeg" />
+    </item>
+    <item>
       <title>Kratom Dose-Dependent Adverse Effects Framework</title>
       <link>https://hopes-and-dreams.ca/articles/2027-01-02-kratom-dose-dependent-adverse-effects-framework.html</link>
       <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2027-01-02-kratom-dose-dependent-adverse-effects-framework.html</guid>
@@ -237,14 +245,6 @@
       <pubDate>Sun, 20 Dec 2026 19:45:00 +0000</pubDate>
       <description>N-acetylcysteine (NAC) operates not merely as an antioxidant but as a sophisticated small-molecule cysteine prodrug, leveraging a unique redox profile to modulate cellular environments with precision.</description>
       <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-20-nac.jpg" length="259232" type="image/jpeg" />
-    </item>
-    <item>
-      <title>5-HT2A Agonism and Cortical Signal Modulation in DMT</title>
-      <link>https://hopes-and-dreams.ca/articles/2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html</link>
-      <guid isPermaLink="true">https://hopes-and-dreams.ca/articles/2026-12-19-5-ht2a-agonism-and-cortical-signal-modulation-in-dmt.html</guid>
-      <pubDate>Sat, 19 Dec 2026 19:44:00 +0000</pubDate>
-      <description>The core mechanism of DMT operates through a precise modulation of cortical signaling, where the molecule acts primarily as an agonist at the 5-HT2A receptor. This activity effectively switches the brain’s reality channel, allowing access to hyperdimensional realms.</description>
-      <enclosure url="https://hopes-and-dreams.ca/media/general/2026-12-19-dmt-alternate-universe-perceptual-replacement-prot.jpg" length="165528" type="image/jpeg" />
     </item>
   </channel>
 </rss>
